@@ -791,12 +791,18 @@ def deliver_morning_report(report, state, report_date):
 def process_morning_report(posts, statuses, checked_at):
     local_now = checked_at.astimezone(KYIV)
     today_at_eight = local_now.replace(hour=8, minute=0, second=0, microsecond=0)
-    if local_now < today_at_eight:
+    morning_ready_at = today_at_eight + timedelta(minutes=10)
+    force_report = os.getenv("FORCE_MORNING_REPORT", "").lower() in {"1", "true", "yes"}
+
+    # Allow the normal scheduled run to collect after 08:00, but wait until
+    # 08:10 before preparing the morning report so the report uses a fresh
+    # post-08:00 collection. A manual FORCE_MORNING_REPORT bypasses this wait.
+    if local_now < morning_ready_at and not force_report:
         return
+
     state = read_alert_state()
     start_local, end_local, start_utc, end_utc = completed_report_window(checked_at)
     report_date = end_local.date().isoformat()
-    force_report = os.getenv("FORCE_MORNING_REPORT", "").lower() in {"1", "true", "yes"}
     send_enabled = os.getenv("SEND_MORNING_REPORT", "true").lower() in {"1", "true", "yes"}
     if state.get("last_daily_report") == report_date and not force_report:
         return
