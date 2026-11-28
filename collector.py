@@ -980,7 +980,7 @@ def write_outputs(posts, statuses, checked_at, previous_checked_at=None):
     for channel, state in statuses.items():
         if state.get("ok"):
             report_lines.append(
-                f"- @{channel}: доступ отримано; знайдено під час останнього обходу: "
+                f"- @{channel} ({'додаткове джерело для уточнення' if state.get('source_tier') == 'secondary' else 'основне джерело'}): доступ отримано; знайдено під час останнього обходу: "
                 f"{state.get('posts_found', 0)}; діапазон локального буфера UTC: "
                 f"{state.get('oldest_collected_at') or 'немає даних'} — "
                 f"{state.get('newest_collected_at') or 'немає даних'}."
