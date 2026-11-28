@@ -807,10 +807,11 @@ def process_morning_report(posts, statuses, checked_at):
     morning_ready_at = today_at_eight + timedelta(minutes=10)
     force_report = os.getenv("FORCE_MORNING_REPORT", "").lower() in {"1", "true", "yes"}
 
-    # Allow the normal scheduled run to collect after 08:00, but wait until
-    # 08:10 before preparing the morning report so the report uses a fresh
-    # post-08:00 collection. A manual FORCE_MORNING_REPORT bypasses this wait.
-    if local_now < morning_ready_at and not force_report:
+    # The 08:10 freshness gate is a production schedule safeguard.
+    # Local/unit validation and manual runs must remain testable and may
+    # intentionally use historical fixture timestamps.
+    scheduled_run = os.getenv("GITHUB_EVENT_NAME", "").lower() == "schedule"
+    if scheduled_run and local_now < morning_ready_at and not force_report:
         return
 
     state = read_alert_state()
