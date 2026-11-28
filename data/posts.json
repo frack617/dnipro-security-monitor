@@ -1,23 +1,5 @@
 [
   {
-    "key": "cek_info/4483",
-    "channel": "cek_info",
-    "post_id": 4483,
-    "published_at": "2026-11-25T20:08:08+00:00",
-    "url": "https://t.me/cek_info/4483",
-    "text": "📢\nШановні споживачі м. ДНІПРО\n‼️\nПовідомляємо про скасування ЕКСТРЕНИХ АВАРІЙНИХ ВІДКЛЮЧЕНЬ за розпорядженням диспетчерського центру НЕК \"Укренерго\"\n‼️\nПовертаємося до ГРАФІКА ПОГОДИННИХ ВІДКЛЮЧЕНЬ\n‼️",
-    "source_tier": "primary"
-  },
-  {
-    "key": "truexadnepr/102645",
-    "channel": "truexadnepr",
-    "post_id": 102645,
-    "published_at": "2026-11-25T20:20:16+00:00",
-    "url": "https://t.me/truexadnepr/102645",
-    "text": "«Чи дозволяєте ви собі радіти, попри війну?»,\n– опитування від «Труха».\nПишіть в коментарях, як самі вчиняєте?\nТруха\n⚡️\nДніпро у Tik-Tok\n👈\nТицяй, щоб підписатися\n🥳",
-    "source_tier": "secondary"
-  },
-  {
     "key": "truexadnepr/102646",
     "channel": "truexadnepr",
     "post_id": 102646,
@@ -5213,6 +5195,99 @@
     "published_at": "2026-11-28T20:00:11+00:00",
     "url": "https://t.me/truexadnepr/102941",
     "text": "💡\nГРАФІКИ ВІДКЛЮЧЕНЬ ЗАВЖДИ ПІД РУКОЮ!\n💥\nЧерез пошкодження енергетики графіки можуть змінюватися по кілька разів на день, а відключення тривати довше, ніж планувалося\n🥲\n⚡️\nБільше не потрібно постійно шукати інформацію в різних каналах і на сайтах, усе необхідне зібрано в одному місці.\n📲\nНовий\nдодаток\nдозволяє переглядати свою чергу, актуальні графіки та оперативно отримувати інформацію про зміни.\n#реклама",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "dnepr_operativ/118730",
+    "channel": "dnepr_operativ",
+    "post_id": 118730,
+    "published_at": "2026-11-28T20:18:00+00:00",
+    "url": "https://t.me/dnepr_operativ/118730",
+    "text": "🟡\nДніпровський район\n— повітряна тривога, жовтий рівень",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/102942",
+    "channel": "truexadnepr",
+    "post_id": 102942,
+    "published_at": "2026-11-28T20:18:11+00:00",
+    "url": "https://t.me/truexadnepr/102942",
+    "text": "❗️\nТРИВОГА\nМапа з рухом цілей для міста та області тут\n👉\n[ ЗАВАНТАЖИТИ КАРТУ ]",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/102943",
+    "channel": "truexadnepr",
+    "post_id": 102943,
+    "published_at": "2026-11-28T20:20:04+00:00",
+    "url": "https://t.me/truexadnepr/102943",
+    "text": "БпЛА курсом на Ігрень!\nТруха\n⚡️\nДніпро\n|\nНадіслати новину",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/102944",
+    "channel": "truexadnepr",
+    "post_id": 102944,
+    "published_at": "2026-11-28T20:21:09+00:00",
+    "url": "https://t.me/truexadnepr/102944",
+    "text": "Далі на Північний.\nТруха\n⚡️\nДніпро\n|\nНадіслати новину",
+    "reply_to": "truexadnepr/102943",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/102945",
+    "channel": "truexadnepr",
+    "post_id": 102945,
+    "published_at": "2026-11-28T20:26:15+00:00",
+    "url": "https://t.me/truexadnepr/102945",
+    "text": "Пішов на центр міста. Робоча/Дафі, уважно.\nТруха\n⚡️\nДніпро\n|\nНадіслати новину",
+    "reply_to": "truexadnepr/102944",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/102946",
+    "channel": "truexadnepr",
+    "post_id": 102946,
+    "published_at": "2026-11-28T20:27:40+00:00",
+    "url": "https://t.me/truexadnepr/102946",
+    "text": "Далі на Вокзали!\nТруха\n⚡️\nДніпро\n|\nНадіслати новину",
+    "reply_to": "truexadnepr/102945",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "dnepr_operativ/118731",
+    "channel": "dnepr_operativ",
+    "post_id": 118731,
+    "published_at": "2026-11-28T20:28:30+00:00",
+    "url": "https://t.me/dnepr_operativ/118731",
+    "text": "🔴\nДрон над Дніпром",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/102947",
+    "channel": "truexadnepr",
+    "post_id": 102947,
+    "published_at": "2026-11-28T20:28:43+00:00",
+    "url": "https://t.me/truexadnepr/102947",
+    "text": "Вибух.\nUPD 22:30:\nЧисто.\nТруха\n⚡️\nДніпро\n|\nНадіслати новину",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "dnepr_operativ/118732",
+    "channel": "dnepr_operativ",
+    "post_id": 118732,
+    "published_at": "2026-11-28T20:28:57+00:00",
+    "url": "https://t.me/dnepr_operativ/118732",
+    "text": "💥\nВибух",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/102948",
+    "channel": "truexadnepr",
+    "post_id": 102948,
+    "published_at": "2026-11-28T20:31:16+00:00",
+    "url": "https://t.me/truexadnepr/102948",
+    "text": "«Скільки разів цього місяця ви допомагали комусь, окрім рідних?»\n– опитування від Труха.\nЧерез блекаути в місті люди багато разів опинялися у скрутному становищі: то додому нічим доїхати, то треба підзарядитися.\nА чи допомагали оточуючим ви? Діліться добрими справами в коментарях.\nТруха\n⚡️\nДніпро у Tik-Tok\n👈\nТицяй, щоб підписатися\n🥳",
     "source_tier": "secondary"
   }
 ]
