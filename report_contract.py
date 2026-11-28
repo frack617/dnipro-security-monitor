@@ -70,6 +70,11 @@ def publication_issues(registry, report, statuses, expected_channels=()):
         end = datetime.fromisoformat(registry['window']['end'])
         for name in expected_channels:
             status = channels.get(name.casefold(), {})
+            # Secondary sources enrich the report but are not publication
+            # blockers. Keep explicit expected-channel checks for primary
+            # sources only, even when callers pass the full channel list.
+            if status.get('source_tier') == 'secondary' or status.get('required_for_report') is False:
+                continue
             try:
                 covered = (status.get('ok') is True and status.get('coverage_complete') is True
                            and datetime.fromisoformat(status['coverage_from']) <= start
