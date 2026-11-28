@@ -81,6 +81,7 @@ def make_record(post, section, text, *, scope=None, period=None, state='included
         'reporting_period': period, 'state': state, 'reason': reason,
         'source_refs': [key], 'display': None,
         'source_recap_day': post.get('source_recap_day', False),
+        'source_tier': post.get('source_tier', 'primary'),
     }
 
 
