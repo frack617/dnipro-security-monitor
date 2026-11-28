@@ -992,18 +992,26 @@ def write_outputs(posts, statuses, checked_at, previous_checked_at=None):
     if not report_posts:
         report_lines.append("У локальному буфері дописів для цього вікна немає.")
     else:
-        for post in sorted(report_posts, key=lambda item: item["published_at"]):
-            local_published = parse_datetime(post["published_at"]).astimezone(KYIV)
-            report_lines.extend(
-                [
-                    f"### @{post['channel']} — {local_published.strftime('%d.%m.%Y %H:%M')} за Києвом",
-                    "",
-                    post["text"],
-                    "",
-                    post["url"],
-                    "",
-                ]
-            )
+        for tier, title in (
+            ("primary", "Основні джерела"),
+            ("secondary", "Додаткові джерела для уточнення"),
+        ):
+            tier_posts = [p for p in report_posts if p.get("source_tier", "primary") == tier]
+            if not tier_posts:
+                continue
+            report_lines.extend([f"### {title}", ""])
+            for post in sorted(tier_posts, key=lambda item: item["published_at"]):
+                local_published = parse_datetime(post["published_at"]).astimezone(KYIV)
+                report_lines.extend(
+                    [
+                        f"#### @{post['channel']} — {local_published.strftime('%d.%m.%Y %H:%M')} за Києвом",
+                        "",
+                        post["text"],
+                        "",
+                        post["url"],
+                        "",
+                    ]
+                )
     REPORT_INPUT_FILE.write_text("\n".join(report_lines), encoding="utf-8")
 
     STATUS_FILE.write_text(
