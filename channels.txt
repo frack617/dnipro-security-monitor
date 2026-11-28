@@ -7,3 +7,7 @@ cek_info
 borys_filatovv
 dnipropetrovskaODA
 
+# Додаткові Telegram-джерела для уточнення; не прирівнюються до офіційних
+dnepr_operativ
+truexadnepr
+hyevuy_dnepr

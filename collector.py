@@ -27,9 +27,13 @@ MAX_PAGES = int(os.getenv("MAX_PAGES", "12"))
 PARSER_VERSION = 2
 KYIV = ZoneInfo("Europe/Kyiv")
 
+SECONDARY_CHANNELS = {
+    "dnepr_operativ", "truexadnepr", "hyevuy_dnepr",
+}
 LOCAL_CHANNELS = {
     "adm_dp", "dniprocityofficial", "gunpvdp", "cek_info",
     "borys_filatovv", "dnipropetrovskaoda",
+    *SECONDARY_CHANNELS,
 }
 REGION_TERMS = (
     "дніпр", "кривий ріг", "нікопол", "павлоград", "кам’янськ", "кам'янськ",
@@ -130,6 +134,10 @@ def load_channels():
         for line in CHANNELS_FILE.read_text(encoding="utf-8").splitlines()
         if line.strip() and not line.lstrip().startswith("#")
     ]
+
+
+def load_primary_channels():
+    return [channel for channel in load_channels() if channel not in SECONDARY_CHANNELS]
 
 
 def fetch(url, session):
@@ -313,6 +321,10 @@ def has_stopped_route(text):
 def is_resonant(post):
     text = post.get("text", "").lower()
     if not is_regional(post) or is_background_notice(text):
+        return False
+    # Secondary local media enrich the morning brief but do not generate
+    # standalone operational Telegram alerts.
+    if post.get("channel", "").lower() in SECONDARY_CHANNELS:
         return False
     if re.search(r"президент|головком|перемир|дипломат", text) and not re.search(
         r"дніпропетров|\bдніпр(?:о|і|у)\b|нікопол|синельник|криворі", text):
@@ -689,7 +701,8 @@ def build_morning_report(posts, statuses, checked_at, *, brief=False):
         if category and not is_historical_context(post, start_local):
             groups[category].append(post)
 
-    failed = [f"@{channel}" for channel, state in statuses.items() if not state.get("ok")]
+    failed = [f"@{channel}" for channel, state in statuses.items()
+              if not state.get("ok") and state.get("required_for_report", True)]
     if groups["2.1"]:
         general = "В області зафіксовано атаки та пошкодження цивільних об’єктів. Наслідки наведено у пункті 2.1."
     else:
@@ -839,7 +852,7 @@ def process_morning_report(posts, statuses, checked_at):
         registry = compile_registry(posts, statuses, checked_at)
         report = render_registry(registry)
         contract_issues = publication_issues(registry, report, statuses,
-                                           load_channels() if production else ())
+                                           load_primary_channels() if production else ())
         registry['publication_issues'] = contract_issues
         input_digest = review_input_digest(registry, report)
         if contract_issues:
@@ -967,7 +980,7 @@ def write_outputs(posts, statuses, checked_at, previous_checked_at=None):
     for channel, state in statuses.items():
         if state.get("ok"):
             report_lines.append(
-                f"- @{channel}: доступ отримано; знайдено під час останнього обходу: "
+                f"- @{channel} ({'додаткове джерело для уточнення' if state.get('source_tier') == 'secondary' else 'основне джерело'}): доступ отримано; знайдено під час останнього обходу: "
                 f"{state.get('posts_found', 0)}; діапазон локального буфера UTC: "
                 f"{state.get('oldest_collected_at') or 'немає даних'} — "
                 f"{state.get('newest_collected_at') or 'немає даних'}."
@@ -979,18 +992,26 @@ def write_outputs(posts, statuses, checked_at, previous_checked_at=None):
     if not report_posts:
         report_lines.append("У локальному буфері дописів для цього вікна немає.")
     else:
-        for post in sorted(report_posts, key=lambda item: item["published_at"]):
-            local_published = parse_datetime(post["published_at"]).astimezone(KYIV)
-            report_lines.extend(
-                [
-                    f"### @{post['channel']} — {local_published.strftime('%d.%m.%Y %H:%M')} за Києвом",
-                    "",
-                    post["text"],
-                    "",
-                    post["url"],
-                    "",
-                ]
-            )
+        for tier, title in (
+            ("primary", "Основні джерела"),
+            ("secondary", "Додаткові джерела для уточнення"),
+        ):
+            tier_posts = [p for p in report_posts if p.get("source_tier", "primary") == tier]
+            if not tier_posts:
+                continue
+            report_lines.extend([f"### {title}", ""])
+            for post in sorted(tier_posts, key=lambda item: item["published_at"]):
+                local_published = parse_datetime(post["published_at"]).astimezone(KYIV)
+                report_lines.extend(
+                    [
+                        f"#### @{post['channel']} — {local_published.strftime('%d.%m.%Y %H:%M')} за Києвом",
+                        "",
+                        post["text"],
+                        "",
+                        post["url"],
+                        "",
+                    ]
+                )
     REPORT_INPUT_FILE.write_text("\n".join(report_lines), encoding="utf-8")
 
     STATUS_FILE.write_text(
@@ -1053,6 +1074,7 @@ def main():
     parser_changed_keys = set()
 
     for channel in channels:
+        source_tier = "secondary" if channel in SECONDARY_CHANNELS else "primary"
         try:
             known_channel_dates = [
                 parse_datetime(post["published_at"])
@@ -1070,6 +1092,7 @@ def main():
 
             found = collect_channel(channel, session, channel_cutoff)
             for post in found:
+                post["source_tier"] = source_tier
                 previous = existing.get(post['key'])
                 if previous and previous.get('parser_recovered'):
                     post['parser_recovered'] = True
@@ -1088,6 +1111,8 @@ def main():
             window_start = completed_report_window(checked_at)[2]
             oldest, newest = channel_range(list(existing.values()), channel)
             statuses[channel] = {
+                "source_tier": source_tier,
+                "required_for_report": source_tier == "primary",
                 "ok": bool(found),
                 "coverage": coverage,
                 "coverage_from": coverage_from.isoformat() if coverage_from else None,
@@ -1105,6 +1130,12 @@ def main():
                 "error": f"{type(error).__name__}: {error}",
             }
             print(f"@{channel}: ERROR {type(error).__name__}: {error}")
+
+    for post in existing.values():
+        post.setdefault(
+            "source_tier",
+            "secondary" if post.get("channel", "").lower() in SECONDARY_CHANNELS else "primary",
+        )
 
     posts = [
         post
