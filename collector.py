@@ -833,7 +833,8 @@ def process_morning_report(posts, statuses, checked_at):
     # Local/unit validation and manual runs must remain testable and may
     # intentionally use historical fixture timestamps.
     scheduled_run = os.getenv("GITHUB_EVENT_NAME", "").lower() == "schedule"
-    if scheduled_run and local_now < morning_ready_at and not force_report:
+    production_monitor = os.getenv("PRODUCTION_MONITOR", "").lower() in {"1", "true", "yes"}
+    if (scheduled_run or production_monitor) and local_now < morning_ready_at and not force_report:
         return
 
     state = read_alert_state()
