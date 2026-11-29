@@ -1,14 +1,5 @@
 [
   {
-    "key": "truexadnepr/102709",
-    "channel": "truexadnepr",
-    "post_id": 102709,
-    "published_at": "2026-11-26T21:22:18+00:00",
-    "url": "https://t.me/truexadnepr/102709",
-    "text": "⚡️\nГрафіки відключень на завтра (27.11) для Дніпропетровщини.\nПовідом рідних та близьких!\nПеревірте час відсутності світла для своєї черги на\nDNIPRO.Energy-UA\n.\nТруха\n⚡️\nДніпро",
-    "source_tier": "secondary"
-  },
-  {
     "key": "cek_info/4488",
     "channel": "cek_info",
     "post_id": 4488,
@@ -6142,6 +6133,51 @@
     "published_at": "2026-11-29T21:05:01+00:00",
     "url": "https://t.me/truexadnepr/103050",
     "text": "Реактивний БпЛА курсом на Славгород.\nТруха\n⚡️\nДніпро\n|",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/103051",
+    "channel": "truexadnepr",
+    "post_id": 103051,
+    "published_at": "2026-11-29T21:09:02+00:00",
+    "url": "https://t.me/truexadnepr/103051",
+    "text": "Реактив на Солоне.\nТруха\n⚡️\nДніпро\n|",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/103052",
+    "channel": "truexadnepr",
+    "post_id": 103052,
+    "published_at": "2026-11-29T21:12:39+00:00",
+    "url": "https://t.me/truexadnepr/103052",
+    "text": "Реактив у бік міста.\nТруха\n⚡️\nДніпро\n|",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/103053",
+    "channel": "truexadnepr",
+    "post_id": 103053,
+    "published_at": "2026-11-29T21:27:37+00:00",
+    "url": "https://t.me/truexadnepr/103053",
+    "text": "Реактив на Кам'янське.\nТруха\n⚡️\nДніпро\n|",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/103054",
+    "channel": "truexadnepr",
+    "post_id": 103054,
+    "published_at": "2026-11-29T21:33:38+00:00",
+    "url": "https://t.me/truexadnepr/103054",
+    "text": "По 1 реактивному БпЛА на Синельникове, Солоне та Авіаторське.\nТруха\n⚡️\nДніпро\n|",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/103055",
+    "channel": "truexadnepr",
+    "post_id": 103055,
+    "published_at": "2026-11-29T21:36:56+00:00",
+    "url": "https://t.me/truexadnepr/103055",
+    "text": "3 реактива на місто.\nТруха\n⚡️\nДніпро\n|",
     "source_tier": "secondary"
   }
 ]
