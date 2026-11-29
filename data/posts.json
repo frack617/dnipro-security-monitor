@@ -1,42 +1,5 @@
 [
   {
-    "key": "dnepr_operativ/118569",
-    "channel": "dnepr_operativ",
-    "post_id": 118569,
-    "published_at": "2026-11-26T12:31:27+00:00",
-    "url": "https://t.me/dnepr_operativ/118569",
-    "text": "🔴\nДніпровський район\n— повітряна тривога, червоний рівень",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/102681",
-    "channel": "truexadnepr",
-    "post_id": 102681,
-    "published_at": "2026-11-26T12:31:59+00:00",
-    "url": "https://t.me/truexadnepr/102681",
-    "text": "Бандероль з півдня на місто.\nТруха\n⚡️\nДніпро\n|\nНадіслати новину",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "dnepr_operativ/118570",
-    "channel": "dnepr_operativ",
-    "post_id": 118570,
-    "published_at": "2026-11-26T12:36:46+00:00",
-    "url": "https://t.me/dnepr_operativ/118570",
-    "text": "🔴\nБандероль у напрямку Дніпра",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/102682",
-    "channel": "truexadnepr",
-    "post_id": 102682,
-    "published_at": "2026-11-26T12:44:17+00:00",
-    "url": "https://t.me/truexadnepr/102682",
-    "text": "Пролетіла Дніпро та Кам'янське на північ, наразі у бік міста не летить.\nАле може розвернутись, слідкуємо.\nТруха\n⚡️\nДніпро\n|\nНадіслати новину",
-    "reply_to": "truexadnepr/102681",
-    "source_tier": "secondary"
-  },
-  {
     "key": "dnipropetrovskaODA/33615",
     "channel": "dnipropetrovskaODA",
     "post_id": 33615,
@@ -5407,5 +5370,41 @@
     "url": "https://t.me/dsns_telegram/81924",
     "text": "❗️\n#Харківщина\n: внаслідок російського обстрілу поштового відділення постраждали щонайменше 9 людей, серед них — 2 дітей\nСьогодні близько полудня ворожі війська завдали ракетного удару по поштовому терміналу у Немишлянському районі Харкова.\nВнаслідок обстрілу виникла пожежа в будівлі терміналу та двох автомобілях.\nПідрозділи ДСНС оперативно ліквідували займання.\nПсихологи надавали постраждалим необхідну підтримку.\n🆘\nСайт\n•\nFb\n•\nX\n•\nIG\n•\nYT\n•\nTT",
     "source_tier": "primary"
+  },
+  {
+    "key": "truexadnepr/102989",
+    "channel": "truexadnepr",
+    "post_id": 102989,
+    "published_at": "2026-11-29T12:34:02+00:00",
+    "url": "https://t.me/truexadnepr/102989",
+    "text": "Бандероль на Дніпро з півдня.\nТруха\n⚡️\nДніпро\n|",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "dnepr_operativ/118772",
+    "channel": "dnepr_operativ",
+    "post_id": 118772,
+    "published_at": "2026-11-29T12:47:26+00:00",
+    "url": "https://t.me/dnepr_operativ/118772",
+    "text": "🔴\nДніпровський район\n— повітряна тривога, червоний рівень",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/102991",
+    "channel": "truexadnepr",
+    "post_id": 102991,
+    "published_at": "2026-11-29T12:47:32+00:00",
+    "url": "https://t.me/truexadnepr/102991",
+    "text": "❗️\nТРИВОГА\nМапа з рухом цілей для міста та області тут\n👉\n[ ЗАВАНТАЖИТИ КАРТУ ]",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/102992",
+    "channel": "truexadnepr",
+    "post_id": 102992,
+    "published_at": "2026-11-29T12:47:57+00:00",
+    "url": "https://t.me/truexadnepr/102992",
+    "text": "Бандеролі на Дніпро.\nТруха\n⚡️\nДніпро\n|",
+    "source_tier": "secondary"
   }
 ]
