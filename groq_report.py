@@ -69,6 +69,22 @@ def build_compact_prompt(posts, start_label, end_label, failed_sources, correcti
     communities = sorted({n for p in attacks for n in re.findall(COMMUNITY_NAME, p.get("text", ""))})
     counts = sorted(required_attack_counts(attacks))
     return f"""Write a factual Ukrainian security brief for Dnipropetrovsk oblast.
+
+STYLE — CONCRETE, NATURAL, HUMAN-READABLE SERVICE WRITING:
+- Write like an experienced editor of an operational security brief, not a fact-list generator.
+- Lead each episode with the most important fact (what happened and where), then naturally add casualties, damage, fires and other consequences.
+- Combine related consequences of the same attack into one coherent paragraph; do not split one episode into many mechanical short sentences.
+- Prefer concrete verbs and object names. Avoid bureaucratic filler such as “зафіксовано наслідки” or “зазнали пошкоджень” when a simpler concrete formulation is supported.
+- Vary sentence openings between neighboring geographic paragraphs without becoming literary or sensational.
+- Preserve geographic separation and episode boundaries. If several details belong to one attack, connect them naturally; if they are separate places or episodes, keep them separate.
+- When useful, present facts in natural event order: attack -> impact/fire -> damage -> casualties/consequences.
+- If the source names an object such as a private house, garage, workshop, enterprise, vehicles or warehouse, name that object; never invent its function.
+- Use secondary sources to add verified concrete detail to an established episode, never to create duplicate events.
+- No clickbait, emotional exaggeration or unsupported adjectives such as “massive” or “devastating”.
+- No generic connective phrases unless they introduce a concrete fact.
+- Keep 1.1 as a concise overview and 2.1 as the detailed episode layer; do not repeat the same fact unnecessarily.
+- Keep the tone calm, precise, service-oriented and natural.
+
 Window: {start_label} to {end_label}, Europe/Kyiv. Use ONLY the evidence below.
 cutoff_bulletin=true means an official retrospective 08:00 bulletin published
 slightly late: include its updates as of the cutoff, never new post-cutoff events.
