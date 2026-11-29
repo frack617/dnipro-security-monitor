@@ -163,6 +163,28 @@ def own_message_nodes(message, selector):
     return result
 
 
+TELEGRAM_NOISE_PATTERNS = (
+    r"^підписатись$", r"^підписатися$",
+    r"^надіслати(?: новину| інформацію)?$",
+    r"^труха дніпро$", r"^дніпро оперативний$",
+)
+
+def clean_telegram_text(text):
+    """Remove publisher call-to-action/footer noise before source analysis."""
+    lines, seen = [], set()
+    for raw in text.splitlines():
+        line = re.sub(r"\\s+", " ", raw).strip()
+        if not line or any(re.fullmatch(p, line, re.IGNORECASE) for p in TELEGRAM_NOISE_PATTERNS):
+            continue
+        key = re.sub(r"\\W+", " ", line.casefold()).strip()
+        if len(key) >= 40 and key in seen:
+            continue
+        if key:
+            seen.add(key)
+        lines.append(line)
+    return "\\n".join(lines).strip()
+
+
 def parse_page(channel, html):
     soup = BeautifulSoup(html, "html.parser")
     posts = []
@@ -187,7 +209,7 @@ def parse_page(channel, html):
 
         text_nodes = own_message_nodes(node, ".tgme_widget_message_text")
         text = "\n".join(n.get_text("\n", strip=True) for n in text_nodes) if text_nodes else "[Медіа без тексту]"
-        text = re.sub(r"[ \t]+", " ", text).strip()
+        text = clean_telegram_text(text)
 
         post_id = int(post_id_text)
         post = {
