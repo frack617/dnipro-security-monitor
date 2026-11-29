@@ -173,16 +173,16 @@ def clean_telegram_text(text):
     """Remove publisher call-to-action/footer noise before source analysis."""
     lines, seen = [], set()
     for raw in text.splitlines():
-        line = re.sub(r"\\s+", " ", raw).strip()
+        line = re.sub(r"\s+", " ", raw).strip()
         if not line or any(re.fullmatch(p, line, re.IGNORECASE) for p in TELEGRAM_NOISE_PATTERNS):
             continue
-        key = re.sub(r"\\W+", " ", line.casefold()).strip()
+        key = re.sub(r"\W+", " ", line.casefold()).strip()
         if len(key) >= 40 and key in seen:
             continue
         if key:
             seen.add(key)
         lines.append(line)
-    return "\\n".join(lines).strip()
+    return "\n".join(lines).strip()
 
 
 def parse_page(channel, html):
