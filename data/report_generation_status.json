@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-11-29T06:02:23.774978+00:00",
-  "report_date": "2026-11-29",
-  "run_id": "46231630362",
-  "report_sha256": "a09916227323b4218496749401da8e5c3d0853d7c0f839e004be1d910f9cb403",
+  "checked_at": "2026-11-30T06:17:27.017892+00:00",
+  "report_date": "2026-11-30",
+  "run_id": "46365171903",
+  "report_sha256": "06bf33f4e358c03e718892d22f69c5a27b766edc2a2631ac93490fc53db1088b",
   "report_kind": "source_core",
   "author_failure_type": null,
-  "prepared_posts": 49,
-  "report_words": 740,
+  "prepared_posts": 85,
+  "report_words": 1058,
   "sending_enabled": true,
   "length_policy": "advisory",
   "editorial_warnings": [
@@ -14,8 +14,8 @@
   ],
   "budget_plan": {
     "limit": 500,
-    "initial_words": 737,
-    "final_words": 717,
+    "initial_words": 1078,
+    "final_words": 1058,
     "operations": [
       "short_editorial_overview",
       "compact_editorial_geography",
@@ -24,18 +24,16 @@
     "status": "overflow"
   },
   "review": {
-    "state": "local_contract",
+    "state": "disabled",
     "requests": 0,
     "provider": null,
     "issues": []
   },
-  "review_required": true,
+  "review_required": false,
   "delivery_policy": "draft_then_human_review",
   "report_kind_detail": "source_core",
-  "review_input_sha256": "a5aef972a7e9708021c76207b4e3b5ce97971e8ebbab8cd0dffaba7828b545b5",
-  "publication_issues": [
-    "unverified_community_spelling"
-  ],
+  "review_input_sha256": "a175dc0bb96896b7dc2a378e180650319f06ba23b66b005ccf8d692b60b1bc73",
+  "publication_issues": [],
   "coverage_complete": true,
   "delivery_state": "confirmed"
 }
