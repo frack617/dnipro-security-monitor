@@ -39,7 +39,7 @@
     "dnipropetrovskaODA/33692",
     "dsns_telegram/81895",
     "dsns_telegram/81945",
-    "gunpvdp/38435",
+    "dsns_telegram/82049",
     "gunpvdp/38468",
     "gunpvdp/38490",
     "gunpvdp/38506",
@@ -48,7 +48,7 @@
     "gunpvdp/38530"
   ],
   "last_daily_report": "2026-11-30",
-  "last_alert_scan_at": "2026-11-30T16:57:13.489010+00:00",
+  "last_alert_scan_at": "2026-11-30T17:27:33.173917+00:00",
   "pending_alert_keys": [],
   "last_daily_delivery": {
     "date": "2026-11-30",
