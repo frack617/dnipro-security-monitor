@@ -6520,8 +6520,26 @@
     "post_id": 103189,
     "published_at": "2026-12-01T01:21:47+00:00",
     "url": "https://t.me/truexadnepr/103189",
-    "text": "Далі в область.\nТруха\n⚡️\nДніпро\n|",
+    "text": "Далі в область.\nUPD 03:54:\nвідбій.\nТруха\n⚡️\nДніпро\n|",
     "reply_to": "truexadnepr/103188",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "dnepr_operativ/118915",
+    "channel": "dnepr_operativ",
+    "post_id": 118915,
+    "published_at": "2026-12-01T01:54:17+00:00",
+    "url": "https://t.me/dnepr_operativ/118915",
+    "text": "🟢\nДніпровський район\n— відбій повітряної тривоги",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/103190",
+    "channel": "truexadnepr",
+    "post_id": 103190,
+    "published_at": "2026-12-01T01:54:51+00:00",
+    "url": "https://t.me/truexadnepr/103190",
+    "text": "Відбій тривоги\n✅",
     "source_tier": "secondary"
   }
 ]
