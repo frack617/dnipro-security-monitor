@@ -572,14 +572,6 @@ def render_registry(registry):
               '2.2': [tidy(t) for t in sections['2.3']],
               '2.3': [tidy(t) for t in sections['2.4']],
               '3.1': transport or [EMPTY]}
-    start = datetime.fromisoformat(registry['window']['start'])
-    lines += ['', f'Огляд за період {start:%d.%m.%Y %H:%M} — {end:%d.%m.%Y %H:%M}.']
-    if registry['failed_sources']:
-        lines.append('Обмеження перевірки: не отримано актуальні дані з '+', '.join('@'+n for n in registry['failed_sources'])+'.')
-    elif registry['coverage_unproven']:
-        lines.append('Повнота охоплення всіх повідомлень каналів не підтверджена.')
-    if registry['review_required']:
-        lines.append('Є розбіжності між джерелами; автоматична довідка потребує подальшої вичитки.')
     result = '\n'.join(lines).strip()
     if result:
         # Second pass removes repeated editorial labels only. All source
