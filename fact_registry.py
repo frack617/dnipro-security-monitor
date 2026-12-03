@@ -572,6 +572,13 @@ def render_registry(registry):
               '2.2': [tidy(t) for t in sections['2.3']],
               '2.3': [tidy(t) for t in sections['2.4']],
               '3.1': transport or [EMPTY]}
+    for group, heading in ((1, 'ЗАГАЛЬНА СИТУАЦІЯ У МІСТІ/РАЙОНАХ'),
+                           (2, 'ІНШІ ПОДІЇ У СФЕРІ БЕЗПЕКИ'),
+                           (3, 'ІНШЕ')):
+        lines += ['', f'{group}. {heading}']
+        for key, title in PUBLIC_TITLES.items():
+            if key.startswith(str(group)+'.'):
+                lines += ['', (key+'. '+title).rstrip(), '\n\n'.join(public[key]) or EMPTY]
     result = '\n'.join(lines).strip()
     if result:
         # Second pass removes repeated editorial labels only. All source
