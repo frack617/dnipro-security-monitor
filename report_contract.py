@@ -29,7 +29,7 @@ def publication_issues(registry, report, statuses, expected_channels=()):
     from brief_policy import public_utilities, POWER_SUMMARY
     if POWER_SUMMARY in public_utilities(registry) and POWER_SUMMARY not in report:
         issues.append('lost_service_schedule')
-    if re.findall(r'(?m)^([12]\.[1-4])\.', report) != ['1.1','1.2','2.1','2.2','2.3']:
+    if re.findall(r'(?m)^([123]\\.[1-4])\\.', report) != ['1.1','1.2','2.1','2.2','2.3','3.1']:
         issues.append('public_format')
     if re.search(r'Шановні\s+(?:споживачі|мешканці)|Перепрошуємо за тимчасові', report, re.I):
         issues.append('raw_address_to_readers')
