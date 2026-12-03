@@ -135,7 +135,7 @@ def render_report(text, start_label, end_label, checked_label):
     military_transport = []
     if sections['1.2'] != EMPTY:
         for paragraph in sections['1.2'].split('\n\n'):
-            if re.search(r'обстріл|атак\w*|повітрян\\w*\\s+тривог|повітрян\\w*\\s+небезпек|знеструмлен|відключен\w*\\s+(?:електро|тягов)|тягов\\w*\\s+підстанц|пошкоджен\w*\\s+(?:дорог|мост|колі|інфраструктур)|наслідк\w*\\s+(?:атак|обстріл)', paragraph, re.I):
+            if re.search(r'обстріл|атак\w*|повітрян\\w*\s+тривог|повітрян\\w*\s+небезпек|знеструмлен|відключен\w*\s+(?:електро|тягов)|тягов\\w*\s+підстанц|пошкоджен\w*\s+(?:дорог|мост|колі|інфраструктур)|наслідк\w*\s+(?:атак|обстріл)', paragraph, re.I):
                 military_transport.append(paragraph)
     public = {
         '1.1': '\n\n'.join(general),
