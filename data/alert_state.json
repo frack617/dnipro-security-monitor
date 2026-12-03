@@ -17,6 +17,7 @@
     "adm_dp/46867",
     "adm_dp/46869",
     "adm_dp/46882",
+    "adm_dp/46892",
     "borys_filatovv/3905",
     "dnipropetrovskaODA/33690",
     "dnipropetrovskaODA/33692",
@@ -36,10 +37,11 @@
     "gunpvdp/38556",
     "gunpvdp/38572",
     "gunpvdp/38578",
-    "gunpvdp/38616"
+    "gunpvdp/38616",
+    "gunpvdp/38660"
   ],
   "last_daily_report": "2026-12-03",
-  "last_alert_scan_at": "2026-12-03T10:12:40.286134+00:00",
+  "last_alert_scan_at": "2026-12-03T10:42:26.728370+00:00",
   "pending_alert_keys": [],
   "last_daily_delivery": {
     "date": "2026-12-03",
