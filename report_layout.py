@@ -134,16 +134,16 @@ def render_report(text, start_label, end_label, checked_label):
         general.append(utility)
     military_transport = []
     if sections['1.2'] != EMPTY:
-        for paragraph in sections['1.2'].split('\\n\\n'):
+        for paragraph in sections['1.2'].split('\n\n'):
             if re.search(r'обстріл|атак\\w*|повітрян\\w*\\s+тривог|повітрян\\w*\\s+небезпек|знеструмлен|відключен\\w*\\s+(?:електро|тягов)|тягов\\w*\\s+підстанц|пошкоджен\\w*\\s+(?:дорог|мост|колі|інфраструктур)|наслідк\\w*\\s+(?:атак|обстріл)', paragraph, re.I):
                 military_transport.append(paragraph)
     public = {
-        '1.1': '\\n\\n'.join(general),
+        '1.1': '\n\n'.join(general),
         '1.2': formatted['2.1'] if formatted['2.1'] != EMPTY else (formatted['1.3'] if sections['1.3'] != EMPTY else EMPTY),
         '2.1': formatted['2.2'],
         '2.2': formatted['2.3'],
         '2.3': formatted['2.4'],
-        '3.1': '\\n\\n'.join(military_transport) if military_transport else EMPTY,
+        '3.1': '\n\n'.join(military_transport) if military_transport else EMPTY,
     }
     for group, heading in ((1, 'ЗАГАЛЬНА СИТУАЦІЯ У МІСТІ/РАЙОНАХ'),
                            (2, 'ІНШІ ПОДІЇ У СФЕРІ БЕЗПЕКИ'),
