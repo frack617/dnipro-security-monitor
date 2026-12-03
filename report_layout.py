@@ -102,10 +102,11 @@ def polish_body(body, key):
 
 PUBLIC_TITLES = {
     '1.1': '',
-    '1.2': 'Сповіщення про проведення військових тренувань, навчань чи вибухонебезпечних робіт',
-    '2.1': 'Обстріли, ракетні атаки та атаки БпЛА',
-    '2.2': 'Незаконне поводження зі зброєю та вибухівкою / Резонансні правоохоронні операції',
+    '1.2': 'Обстріли, ракетні атаки та атаки БпЛА',
+    '2.1': 'Незаконне поводження зі зброєю та вибухівкою / Резонансні правоохоронні операції',
+    '2.2': 'Повідомлення про мінування об’єктів цивільної інфраструктури',
     '2.3': 'Виявлення вибухонебезпечних предметів (ВНП)',
+    '3.1': 'Транспорт, перекриття доріг',
 }
 EMPTY = 'У перевірених джерелах повідомлень за звітний період не виявлено.'
 
@@ -127,26 +128,26 @@ def render_report(text, start_label, end_label, checked_label):
         if words(result) != words(edited):
             raise ValueError('Report layout changed facts in '+key)
         formatted[key] = result
+    utility = formatted['1.4'] if sections['1.4'] != EMPTY else ''
     general = [formatted['1.1']]
-    for key, label in (('1.2', 'Транспорт і дороги'),
-                       ('1.4', 'Комунальні послуги та інші практичні фактори')):
-        if sections[key] != EMPTY:
-            general.append(label+':\n'+formatted[key])
-    law = [formatted['2.2']]
-    if sections['2.3'] != EMPTY:
-        # Keep the absence statement scoped to weapons when bomb threats exist.
-        if sections['2.2'] == EMPTY:
-            law = ['Зброя та правоохоронні операції:\n'+formatted['2.2']]
-        law.append('Повідомлення про мінування:\n'+formatted['2.3'])
+    if utility:
+        general.append(utility)
+    military_transport = []
+    if sections['1.2'] != EMPTY:
+        for paragraph in sections['1.2'].split('\n\n'):
+            if re.search(r'обстріл|атак\w*|повітрян\\w*\s+тривог|повітрян\\w*\s+небезпек|знеструмлен|відключен\w*\s+(?:електро|тягов)|тягов\\w*\s+підстанц|пошкоджен\w*\s+(?:дорог|мост|колі|інфраструктур)|наслідк\w*\s+(?:атак|обстріл)', paragraph, re.I):
+                military_transport.append(paragraph)
     public = {
         '1.1': '\n\n'.join(general),
-        '1.2': formatted['1.3'],
-        '2.1': formatted['2.1'],
-        '2.2': '\n\n'.join(law),
+        '1.2': formatted['2.1'] if formatted['2.1'] != EMPTY else (formatted['1.3'] if sections['1.3'] != EMPTY else EMPTY),
+        '2.1': formatted['2.2'],
+        '2.2': formatted['2.3'],
         '2.3': formatted['2.4'],
+        '3.1': '\n\n'.join(military_transport) if military_transport else EMPTY,
     }
-    for group, heading in ((1, 'ЗАГАЛЬНА СИТУАЦІЯ В ОБЛАСТІ (РАЙОНІ)'),
-                           (2, 'ПОДІЇ У СФЕРІ БЕЗПЕКИ')):
+    for group, heading in ((1, 'ЗАГАЛЬНА СИТУАЦІЯ У МІСТІ/РАЙОНАХ'),
+                           (2, 'ІНШІ ПОДІЇ У СФЕРІ БЕЗПЕКИ'),
+                           (3, 'ІНШЕ')):
         lines += ['', f'{group}. {heading}']
         for key, title in PUBLIC_TITLES.items():
             if not key.startswith(str(group)+'.'):

@@ -561,23 +561,24 @@ def render_registry(registry):
     from event_brief import tidy
     from brief_editor import transport_prose
     from brief_policy import public_utilities
-    general = [registry['public_projection']['overview']] + [transport_prose(t) for t in sections['1.2']] + public_utilities(registry)
+    general = [registry['public_projection']['overview']] + public_utilities(registry)
     general = [t.replace('змінено підчерги для окремих адрес', 'змінено підчерги електропостачання для окремих адрес') for t in general]
-    public = {'1.1': general, '1.2': sections['1.3'], '2.1': public_attack_paragraphs(registry),
-              '2.2': [tidy(t) for t in sections['2.2']+sections['2.3']], '2.3': [tidy(t) for t in sections['2.4']]}
-    for group, heading in ((1, 'ЗАГАЛЬНА СИТУАЦІЯ В ОБЛАСТІ (РАЙОНІ)'), (2, 'ПОДІЇ У СФЕРІ БЕЗПЕКИ')):
+    transport = []
+    for t in sections['1.2']:
+        if re.search(r'обстріл|атак\w*|повітрян\\w*\s+тривог|повітрян\\w*\s+небезпек|знеструмлен|відключен\w*\s+(?:електро|тягов)|тягов\\w*\s+підстанц|пошкоджен\w*\s+(?:дорог|мост|колі|інфраструктур)|наслідк\w*\s+(?:атак|обстріл)', t, re.I):
+            transport.append(transport_prose(t))
+    public = {'1.1': general, '1.2': public_attack_paragraphs(registry),
+              '2.1': [tidy(t) for t in sections['2.2']],
+              '2.2': [tidy(t) for t in sections['2.3']],
+              '2.3': [tidy(t) for t in sections['2.4']],
+              '3.1': transport or [EMPTY]}
+    for group, heading in ((1, 'ЗАГАЛЬНА СИТУАЦІЯ У МІСТІ/РАЙОНАХ'),
+                           (2, 'ІНШІ ПОДІЇ У СФЕРІ БЕЗПЕКИ'),
+                           (3, 'ІНШЕ')):
         lines += ['', f'{group}. {heading}']
         for key, title in PUBLIC_TITLES.items():
             if key.startswith(str(group)+'.'):
                 lines += ['', (key+'. '+title).rstrip(), '\n\n'.join(public[key]) or EMPTY]
-    start = datetime.fromisoformat(registry['window']['start'])
-    lines += ['', f'Огляд за період {start:%d.%m.%Y %H:%M} — {end:%d.%m.%Y %H:%M}.']
-    if registry['failed_sources']:
-        lines.append('Обмеження перевірки: не отримано актуальні дані з '+', '.join('@'+n for n in registry['failed_sources'])+'.')
-    elif registry['coverage_unproven']:
-        lines.append('Повнота охоплення всіх повідомлень каналів не підтверджена.')
-    if registry['review_required']:
-        lines.append('Є розбіжності між джерелами; автоматична довідка потребує подальшої вичитки.')
     result = '\n'.join(lines).strip()
     if result:
         # Second pass removes repeated editorial labels only. All source

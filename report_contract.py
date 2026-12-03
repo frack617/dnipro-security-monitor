@@ -29,7 +29,7 @@ def publication_issues(registry, report, statuses, expected_channels=()):
     from brief_policy import public_utilities, POWER_SUMMARY
     if POWER_SUMMARY in public_utilities(registry) and POWER_SUMMARY not in report:
         issues.append('lost_service_schedule')
-    if re.findall(r'(?m)^([12]\.[1-4])\.', report) != ['1.1','1.2','2.1','2.2','2.3']:
+    if re.findall(r'(?m)^([123]\\.[1-4])\\.', report) != ['1.1','1.2','2.1','2.2','2.3','3.1']:
         issues.append('public_format')
     if re.search(r'Шановні\s+(?:споживачі|мешканці)|Перепрошуємо за тимчасові', report, re.I):
         issues.append('raw_address_to_readers')
@@ -46,7 +46,7 @@ def publication_issues(registry, report, statuses, expected_channels=()):
         if any(r['section']=='2.1' and r.get('display') and r['state'] not in {'mirror','excluded','review'}
                and r['id'] not in accounted for r in registry['records']):
             issues.append('unaccounted_attack_fact')
-        attack=report.split('2.1. Обстріли',1)[-1].split('2.2. Незаконне',1)[0]
+        attack=report.split('1.2. Обстріли',1)[-1].split('2.1. Незаконне',1)[0]
         if re.search(r'Повідомлення від|За зведенням на|сьогоднішньої атаки|області області',attack,re.I):
             issues.append('source_feed_prose')
     if projection is not None:
