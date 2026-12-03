@@ -409,23 +409,23 @@ def normalize_completed_morning_forecast(text, end_date_label, posts=None):
 
 
 def enforce_report_frame(text, start_label, end_label, checked_label):
-    # Punctuation is formatting: repair only an unambiguous ordered set of
-    # eight existing points. Never invent missing points or discard duplicates.
-    points = re.findall(r"(?m)^([12]\.[1-4])\.?[ \t]+", text or "")
+    # Repair only an unambiguous ordered set of six public points.
+    points = re.findall(r"(?m)^([123]\\.[1-4])\\.?[ \\t]+", text or "")
     expected = [point.rstrip(".") for point in REQUIRED_SECTIONS]
     if points == expected:
-        text = re.sub(r"(?m)^([12]\.[1-4])[ \t]+", r"\1. ", text)
-    body_match = re.search(r"(?m)^1\.(?: Загальна ситуація в області:)?[ \t]*$", text or "")
+        text = re.sub(r"(?m)^([123]\\.[1-4])[ \\t]+", r"\\1. ", text)
+    body_match = re.search(r"(?m)^1\\.\\s+ЗАГАЛЬНА СИТУАЦІЯ У МІСТІ/РАЙОНАХ[ \\t]*$", text or "")
     if not body_match:
         return text
     body = text[body_match.start():].lstrip()
-    body = re.sub(r"(?m)^1\.[ \t]*$", "1. Загальна ситуація в області:", body)
-    body = re.sub(r"(?m)^2\.[ \t]*$", "2. Події:", body)
+    body = re.sub(r"(?m)^1\\.[ \\t]*$", "1. ЗАГАЛЬНА СИТУАЦІЯ У МІСТІ/РАЙОНАХ", body)
+    body = re.sub(r"(?m)^2\\.[ \\t]*$", "2. ІНШІ ПОДІЇ У СФЕРІ БЕЗПЕКИ", body)
+    body = re.sub(r"(?m)^3\\.[ \\t]*$", "3. ІНШЕ", body)
     return (
-        "Доброго дня.\n\n"
-        f"Звіт по Дніпропетровській області станом на {end_label}.\n"
-        f"Звітний період: з {start_label} до {end_label}, за Києвом.\n"
-        f"Фактичний час автоматичної перевірки: {checked_label}.\n\n"
+        "Доброго дня.\\n\\n"
+        f"Звіт по Дніпропетровській області станом на {end_label}.\\n"
+        f"Звітний період: з {start_label} до {end_label}, за Києвом.\\n"
+        f"Фактичний час автоматичної перевірки: {checked_label}.\\n\\n"
         + body
     )
 
