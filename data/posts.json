@@ -5520,5 +5520,23 @@
     "url": "https://t.me/hyevuy_dnepr/104147",
     "text": "У Дніпрі водійка збила дитину та втекла з місця ДТП.\nШукають свідків\n➡\n️Надіслати інформацію",
     "source_tier": "secondary"
+  },
+  {
+    "key": "dnepr_operativ/119124",
+    "channel": "dnepr_operativ",
+    "post_id": 119124,
+    "published_at": "2026-12-04T13:50:07+00:00",
+    "url": "https://t.me/dnepr_operativ/119124",
+    "text": "🟢\nДніпровський район\n— відбій повітряної тривоги",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/103484",
+    "channel": "truexadnepr",
+    "post_id": 103484,
+    "published_at": "2026-12-04T13:50:22+00:00",
+    "url": "https://t.me/truexadnepr/103484",
+    "text": "Відбій тривоги\n✅",
+    "source_tier": "secondary"
   }
 ]
