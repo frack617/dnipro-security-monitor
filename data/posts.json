@@ -1,32 +1,5 @@
 [
   {
-    "key": "DniproCityOfficial/16884",
-    "channel": "DniproCityOfficial",
-    "post_id": 16884,
-    "published_at": "2026-12-01T04:47:01+00:00",
-    "url": "https://t.me/DniproCityOfficial/16884",
-    "text": "РАНОК У ДНІПРІ\n🏙\nЗа прогнозами синоптиків очікується сонячна погода.\nТемпература повітря протягом дня від -6° до -2°.\nСхід сонця сьогодні відбудеться о 07:08, а захід очікується о 15:48.\nТривалість дня – 08 год. 39 хв.",
-    "source_tier": "primary"
-  },
-  {
-    "key": "truexadnepr/103193",
-    "channel": "truexadnepr",
-    "post_id": 103193,
-    "published_at": "2026-12-01T04:50:42+00:00",
-    "url": "https://t.me/truexadnepr/103193",
-    "text": "❗️\nТРИВОГА\nМапа з рухом цілей для міста та області тут\n👉\n[ ЗАВАНТАЖИТИ КАРТУ ]",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "dnepr_operativ/118918",
-    "channel": "dnepr_operativ",
-    "post_id": 118918,
-    "published_at": "2026-12-01T04:50:44+00:00",
-    "url": "https://t.me/dnepr_operativ/118918",
-    "text": "🔴\nДніпровський район\n— повітряна тривога, червоний рівень",
-    "source_tier": "secondary"
-  },
-  {
     "key": "DniproCityOfficial/16885",
     "channel": "DniproCityOfficial",
     "post_id": 16885,
@@ -5933,5 +5906,23 @@
     "url": "https://t.me/dnepr_operativ/119091",
     "text": "🟢\nДніпровський район\n— відбій повітряної тривоги",
     "source_tier": "secondary"
+  },
+  {
+    "key": "DniproCityOfficial/17047",
+    "channel": "DniproCityOfficial",
+    "post_id": 17047,
+    "published_at": "2026-12-04T04:46:01+00:00",
+    "url": "https://t.me/DniproCityOfficial/17047",
+    "text": "РАНОК У ДНІПРІ\n🏙\nЗа прогнозами синоптиків у Дніпрі, Дніпропетровська область очікується\nхмарна погода, можливий невеликий сніг.\nТемпература повітря протягом дня\nвід -4° до 0°.\nСхід сонця відбудеться о 07:13, а захід — о 15:46.\nТривалість дня –\n08 год. 33 хв.",
+    "source_tier": "primary"
+  },
+  {
+    "key": "DniproCityOfficial/17048",
+    "channel": "DniproCityOfficial",
+    "post_id": 17048,
+    "published_at": "2026-12-04T04:51:01+00:00",
+    "url": "https://t.me/DniproCityOfficial/17048",
+    "text": "❗️\nОЖЕЛЕДИЦЯ\n❗️\n4 та 5 грудня у м. Дніпро та області очікується ожеледиця - повідомляє Дніпропетровський РЦМГ.\n⛸\nожеледиця\n🟡\nрівень небезпеки - жовтий\nБудьте уважні та обережні\n🩶",
+    "source_tier": "primary"
   }
 ]
