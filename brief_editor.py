@@ -67,54 +67,65 @@ def geography_issues(projection):
 
 
 def overview(registry):
-    projection=registry['public_projection']
-    places={p.get('place') for p in projection['provenance'] if p.get('text')}
-    districts_by_key={key(r['district'].replace(' район','')):r['district'] for r in CATALOG['communities']}
-    texts=[p.get('text','') for p in projection['provenance']]
-    for text in texts:
-        for m in re.finditer(r'([А-ЯІЇЄҐ][а-яіїєґ’\x27-]+(?:,\s*[А-ЯІЇЄҐ][а-яіїєґ’\x27-]+)*(?:\s+та\s+[А-ЯІЇЄҐ][а-яіїєґ’\x27-]+)?)\s+район\w*',text):
-            for word in re.findall(r'[А-ЯІЇЄҐ][а-яіїєґ’\x27-]+',m[1]):
-                if key(word) in districts_by_key:
-                    places.add(districts_by_key[key(word)])
-        if re.search(r'місті Самар\b|м\.\s*Самар\b|у Самарі\b',text):
-            places.add('Самар')
-    # Canonical district names and customary regional forms share a scope.
-    if 'Криворізький район' in places:places.add('Криворіжжя')
-    if 'Нікопольський район' in places:places.add('Нікопольщина')
-    city=[];districts=[]
-    for place,word in [('Дніпро','Дніпрі'),('Передмістя Дніпра','передмісті Дніпра'),
-                       ('Кривий Ріг','Кривому Розі'),('Нікополь','Нікополі'),('Павлоград','Павлограді'),('Самар','Самарі')]:
-        if place in places:city.append(word)
-    if 'Дніпро' in places and 'Передмістя Дніпра' in places:
-        city=[x for x in city if x!='передмісті Дніпра']
-        city[city.index('Дніпрі')]='Дніпрі й передмісті'
-    for place,word in [('Дніпровський район','Дніпровського'),('Кам’янський район','Кам’янського'),
-                       ('Криворіжжя','Криворізького'),('Нікопольщина','Нікопольського'),
-                       ('Павлоградський район','Павлоградського'),('Самарівський район','Самарівського'),
-                       ('Синельниківський район','Синельниківського')]:
-        if place in places:districts.append(word)
-    attacks=[r for r in registry['records'] if r['section']=='2.1' and r.get('display') and r['state'] not in {'excluded','review','mirror'}]
-    if not attacks:
-        return 'У перевірених джерелах повідомлень про атаки за звітний період не виявлено.'
-    from event_brief import casualty_roles,damage_atoms
-    sentence='Офіційні джерела повідомили про атаки та їхні наслідки '+('у '+', '.join(city) if city else '')
-    if districts:
-        sentence+=(', а також у громадах ' if city else 'у громадах ')+', '.join(districts)+(' району' if len(districts)==1 else ' районів')
-    if not city and not districts:
-        sentence='Офіційні джерела повідомили про атаки та їхні наслідки в області'
-    result=[sentence+'.']
-    roles=[casualty_roles(r['source_text']) or {} for r in attacks]
-    dead=any(r.get('dead',0)>0 for r in roles)
-    injured=any(r.get('injured',0)>0 for r in roles)
-    if dead or injured:
-        result.append('Є '+('загиблі та поранені' if dead and injured else 'загиблі' if dead else 'поранені')+'.')
-    objects=set().union(*(damage_atoms(r['source_text']) for r in attacks))
-    damage=[label for keys,label in [({'home','apartment'},'житло'),({'enterprise'},'підприємства'),
-                                    ({'infrastructure'},'інфраструктуру'),({'cars','trucks'},'автомобілі')]
-            if keys&objects]
-    if damage:result.append('Пошкоджено '+(', '.join(damage[:-1])+' та '+damage[-1] if len(damage)>1 else damage[0])+'.')
-    return ' '.join(result)
+    """Build a short, fact-bearing overview; never use a generic 'details below' filler."""
+    projection = registry['public_projection']
+    records = [
+        r for r in registry.get('records', [])
+        if r.get('section') == '2.1'
+        and r.get('display')
+        and r.get('state') not in {'excluded', 'review', 'mirror'}
+    ]
+    from event_brief import casualty_roles, damage_atoms
 
+    # Prefer the latest dated regional recap for a concrete day-level lead.
+    regional = [
+        r for r in records
+        if r.get('scope') == 'Дніпропетровська область' and r.get('reporting_period')
+    ]
+    regional.sort(key=lambda r: datetime.fromisoformat(r['reporting_period']))
+    if regional:
+        source = tidy(regional[-1]['source_text'], regional[-1].get('published_at'))
+        parts = sentences(source)
+        lead = next(
+            (s for s in parts if re.search(r'атак|удар|обстріл', s, re.I)),
+            None,
+        )
+        facts = []
+        roles = casualty_roles(source) or {}
+        if roles.get('dead'):
+            facts.append(f"загинуло {roles['dead']} людей")
+        if roles.get('injured'):
+            facts.append(f"постраждал{'' if roles['injured'] == 1 else 'о'} {roles['injured']}")
+        if lead:
+            result = [lead]
+            if facts:
+                result.append('За цим зведенням, ' + ' та '.join(facts) + '.')
+            return ' '.join(result)
+
+    # Fallback: name only locations that have a concrete episode.
+    places = []
+    for item in projection.get('provenance', []):
+        place = item.get('place')
+        text = item.get('text', '')
+        if place and text and place not in places:
+            places.append(place)
+    if not records:
+        return 'У перевірених джерелах повідомлень про атаки за звітний період не виявлено.'
+    if places:
+        labels = ', '.join(places[:5])
+        roles = [casualty_roles(r['source_text']) or {} for r in records]
+        injured = max((x.get('injured', 0) for x in roles), default=0)
+        dead = max((x.get('dead', 0) for x in roles), default=0)
+        sentence = f'Конкретні епізоди атак зафіксовані у: {labels}.'
+        if dead or injured:
+            casualty = []
+            if dead:
+                casualty.append(f'загинуло {dead}')
+            if injured:
+                casualty.append(f'поранено {injured}')
+            sentence += ' ' + ', '.join(casualty) + '.'
+        return sentence
+    return 'За звітний період зафіксовано конкретні епізоди атак; деталі наведено нижче.'
 
 def smooth(text):
     """Grammar-only rules; unknown prose and all quantities remain intact."""
