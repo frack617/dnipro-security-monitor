@@ -1,50 +1,5 @@
 [
   {
-    "key": "dnepr_operativ/118913",
-    "channel": "dnepr_operativ",
-    "post_id": 118913,
-    "published_at": "2026-12-01T00:54:25+00:00",
-    "url": "https://t.me/dnepr_operativ/118913",
-    "text": "🟢\nДніпровський район\n— відбій повітряної тривоги",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/103186",
-    "channel": "truexadnepr",
-    "post_id": 103186,
-    "published_at": "2026-12-01T00:54:53+00:00",
-    "url": "https://t.me/truexadnepr/103186",
-    "text": "Відбій тривоги\n✅",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "dnepr_operativ/118914",
-    "channel": "dnepr_operativ",
-    "post_id": 118914,
-    "published_at": "2026-12-01T01:15:16+00:00",
-    "url": "https://t.me/dnepr_operativ/118914",
-    "text": "🔴\nДніпровський район\n— повітряна тривога, червоний рівень",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/103187",
-    "channel": "truexadnepr",
-    "post_id": 103187,
-    "published_at": "2026-12-01T01:15:33+00:00",
-    "url": "https://t.me/truexadnepr/103187",
-    "text": "❗️\nТРИВОГА\nМапа з рухом цілей для міста та області тут\n👉\n[ ЗАВАНТАЖИТИ КАРТУ ]",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/103188",
-    "channel": "truexadnepr",
-    "post_id": 103188,
-    "published_at": "2026-12-01T01:16:42+00:00",
-    "url": "https://t.me/truexadnepr/103188",
-    "text": "Дрон на місто\n.\nТруха\n⚡️\nДніпро\n|",
-    "source_tier": "secondary"
-  },
-  {
     "key": "truexadnepr/103189",
     "channel": "truexadnepr",
     "post_id": 103189,
@@ -6014,6 +5969,24 @@
     "published_at": "2026-12-04T00:02:05+00:00",
     "url": "https://t.me/dnepr_operativ/119089",
     "text": "🟢\nДніпровський район\n— відбій повітряної тривоги",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "dnepr_operativ/119090",
+    "channel": "dnepr_operativ",
+    "post_id": 119090,
+    "published_at": "2026-12-04T01:15:26+00:00",
+    "url": "https://t.me/dnepr_operativ/119090",
+    "text": "🔴\nДніпровський район\n— повітряна тривога, червоний рівень",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/103457",
+    "channel": "truexadnepr",
+    "post_id": 103457,
+    "published_at": "2026-12-04T01:15:32+00:00",
+    "url": "https://t.me/truexadnepr/103457",
+    "text": "❗️\nТРИВОГА\nМапа з рухом цілей для міста та області тут\n👉\n[ ЗАВАНТАЖИТИ КАРТУ ]",
     "source_tier": "secondary"
   }
 ]
