@@ -561,7 +561,15 @@ def render_registry(registry):
     from event_brief import tidy
     from brief_editor import transport_prose
     from brief_policy import public_utilities
-    general = [registry['public_projection']['overview']] + public_utilities(registry)
+    utility_facts = public_utilities(registry)
+    utility_facts = [
+        item for item in utility_facts
+        if not (
+            re.search(r'гуртожит|коледж|університет', item, re.I)
+            and not re.search(r'обстріл|атак\w*|пошкодж|знеструмлен|аварійн\w*\s+відключ|газопостач|водопостач', item, re.I)
+        )
+    ]
+    general = [registry['public_projection']['overview']] + utility_facts
     general = [t.replace('змінено підчерги для окремих адрес', 'змінено підчерги електропостачання для окремих адрес') for t in general]
     transport = []
     for t in sections['1.2']:
