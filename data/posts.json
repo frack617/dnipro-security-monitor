@@ -5007,5 +5007,59 @@
     "url": "https://t.me/cek_info/4551",
     "text": "📢\nПовідомляємо про зміни в ГПВ 06 ГРУДНЯ, за розпорядженням диспетчерського центру НЕК \"Укренерго\" з 00: 00 додатково застосовується відлючення черги 1.1 та з 03:30 до 06:00 черга 2.1\n‼️",
     "source_tier": "primary"
+  },
+  {
+    "key": "dnepr_operativ/119187",
+    "channel": "dnepr_operativ",
+    "post_id": 119187,
+    "published_at": "2026-12-05T22:39:36+00:00",
+    "url": "https://t.me/dnepr_operativ/119187",
+    "text": "🔴\nДніпровський район\n— повітряна тривога, червоний рівень",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/103566",
+    "channel": "truexadnepr",
+    "post_id": 103566,
+    "published_at": "2026-12-05T22:39:42+00:00",
+    "url": "https://t.me/truexadnepr/103566",
+    "text": "❗️\nТРИВОГА\nМапа з рухом цілей для міста та області тут\n👉\n[ ЗАВАНТАЖИТИ КАРТУ ]",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/103567",
+    "channel": "truexadnepr",
+    "post_id": 103567,
+    "published_at": "2026-12-05T22:40:58+00:00",
+    "url": "https://t.me/truexadnepr/103567",
+    "text": "Реактив біля Токмаківки.\nТруха\n⚡️\nДніпро\n|",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/103568",
+    "channel": "truexadnepr",
+    "post_id": 103568,
+    "published_at": "2026-12-05T22:42:25+00:00",
+    "url": "https://t.me/truexadnepr/103568",
+    "text": "Реактивний БпЛА курсом на Солоне.\nТруха\n⚡️\nДніпро\n|",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/103569",
+    "channel": "truexadnepr",
+    "post_id": 103569,
+    "published_at": "2026-12-05T22:46:30+00:00",
+    "url": "https://t.me/truexadnepr/103569",
+    "text": "1 реактивний БпЛА на Карнаухівку.\n1 БпЛА на Радушне, 2 БпЛА на Шахтарське.\nТруха\n⚡️\nДніпро\n|",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/103570",
+    "channel": "truexadnepr",
+    "post_id": 103570,
+    "published_at": "2026-12-05T22:51:12+00:00",
+    "url": "https://t.me/truexadnepr/103570",
+    "text": "Реактивний БпЛА курсом на Дніпро.\nРеактивний БпЛА курсом на Солоне.\nТруха\n⚡️\nДніпро\n|",
+    "source_tier": "secondary"
   }
 ]
