@@ -1,41 +1,5 @@
 [
   {
-    "key": "cek_info/4531",
-    "channel": "cek_info",
-    "post_id": 4531,
-    "published_at": "2026-12-02T23:21:45+00:00",
-    "url": "https://t.me/cek_info/4531",
-    "text": "📢\nПовідомляємо про зміни в ГПВ 03 ГРУДНЯ, за розпорядженням диспетчерського центру НЕК \"Укренерго\" з 01:15 до 06:00 додатково застосовується відлючення черги 1.1, 1.2 та 2.2\n‼️",
-    "source_tier": "primary"
-  },
-  {
-    "key": "truexadnepr/103378",
-    "channel": "truexadnepr",
-    "post_id": 103378,
-    "published_at": "2026-12-02T23:25:22+00:00",
-    "url": "https://t.me/truexadnepr/103378",
-    "text": "❗️\nТРИВОГА\nМапа з рухом цілей для міста та області тут\n👉\n[ ЗАВАНТАЖИТИ КАРТУ ]",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "dnepr_operativ/119037",
-    "channel": "dnepr_operativ",
-    "post_id": 119037,
-    "published_at": "2026-12-02T23:25:26+00:00",
-    "url": "https://t.me/dnepr_operativ/119037",
-    "text": "🔴\nДніпровський район\n— повітряна тривога, червоний рівень",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/103379",
-    "channel": "truexadnepr",
-    "post_id": 103379,
-    "published_at": "2026-12-02T23:25:36+00:00",
-    "url": "https://t.me/truexadnepr/103379",
-    "text": "Загроза балістики з Криму.\nUPD 01:48:\nвідбій.\nТруха\n⚡️\nДніпро\n|",
-    "source_tier": "secondary"
-  },
-  {
     "key": "dnepr_operativ/119038",
     "channel": "dnepr_operativ",
     "post_id": 119038,
@@ -5060,6 +5024,33 @@
     "published_at": "2026-12-05T22:51:12+00:00",
     "url": "https://t.me/truexadnepr/103570",
     "text": "Реактивний БпЛА курсом на Дніпро.\nРеактивний БпЛА курсом на Солоне.\nТруха\n⚡️\nДніпро\n|",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/103571",
+    "channel": "truexadnepr",
+    "post_id": 103571,
+    "published_at": "2026-12-05T23:07:38+00:00",
+    "url": "https://t.me/truexadnepr/103571",
+    "text": "По 1 реактиву на Камʼянське, Жовті Води.\nТруха\n⚡️\nДніпро\n|",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/103572",
+    "channel": "truexadnepr",
+    "post_id": 103572,
+    "published_at": "2026-12-05T23:11:06+00:00",
+    "url": "https://t.me/truexadnepr/103572",
+    "text": "По 1 реактиву курсом на Дніпро, Пʼятихатки.\nUPD 01:13:\nдорозвідка.\nUPD 01:18:\nвідбій.\nТруха\n⚡️\nДніпро\n|",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "dnepr_operativ/119188",
+    "channel": "dnepr_operativ",
+    "post_id": 119188,
+    "published_at": "2026-12-05T23:18:30+00:00",
+    "url": "https://t.me/dnepr_operativ/119188",
+    "text": "🟢\nДніпровський район\n— відбій повітряної тривоги",
     "source_tier": "secondary"
   }
 ]
