@@ -1,14 +1,5 @@
 [
   {
-    "key": "dnepr_operativ/118991",
-    "channel": "dnepr_operativ",
-    "post_id": 118991,
-    "published_at": "2026-12-02T03:29:03+00:00",
-    "url": "https://t.me/dnepr_operativ/118991",
-    "text": "🟢\nДніпровський район\n— відбій повітряної тривоги",
-    "source_tier": "secondary"
-  },
-  {
     "key": "dnepr_operativ/118992",
     "channel": "dnepr_operativ",
     "post_id": 118992,
@@ -5532,5 +5523,14 @@
     "url": "https://t.me/truexadnepr/103528",
     "text": "2 реактивних на Юріївку та 1 на Перещепине.\nТруха\n⚡️\nДніпро\n|",
     "source_tier": "secondary"
+  },
+  {
+    "key": "cek_info/4541",
+    "channel": "cek_info",
+    "post_id": 4541,
+    "published_at": "2026-12-05T03:12:56+00:00",
+    "url": "https://t.me/cek_info/4541",
+    "text": "📢\nШановні споживачі\n‼️\nПовідомляємо про скасування ГРАФІКА ПОГОДИННИХ ВІДКЛЮЧЕНЬ до окремого розпорядження диспетчерського центру НЕК \"Укренерго\"\n‼️",
+    "source_tier": "primary"
   }
 ]
