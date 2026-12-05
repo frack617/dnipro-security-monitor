@@ -5460,5 +5460,23 @@
     "text": "Камʼянське.\nТруха\n⚡️\nДніпро\n|",
     "reply_to": "truexadnepr/103519",
     "source_tier": "secondary"
+  },
+  {
+    "key": "dnepr_operativ/119146",
+    "channel": "dnepr_operativ",
+    "post_id": 119146,
+    "published_at": "2026-12-05T00:05:55+00:00",
+    "url": "https://t.me/dnepr_operativ/119146",
+    "text": "🟢\nДніпровський район\n— відбій повітряної тривоги",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/103521",
+    "channel": "truexadnepr",
+    "post_id": 103521,
+    "published_at": "2026-12-05T00:09:33+00:00",
+    "url": "https://t.me/truexadnepr/103521",
+    "text": "Відбій тривоги\n✅",
+    "source_tier": "secondary"
   }
 ]
