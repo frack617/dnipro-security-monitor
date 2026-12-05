@@ -1,128 +1,5 @@
 [
   {
-    "key": "truexadnepr/103325",
-    "channel": "truexadnepr",
-    "post_id": 103325,
-    "published_at": "2026-12-02T09:19:41+00:00",
-    "url": "https://t.me/truexadnepr/103325",
-    "text": "🚎\nДо 16:00 відновиться рух трамваїв і тролейбусів у Дніпрі,\n– Дептранс.\nОскільки деякі маршрути не курсували понад тиждень, фахівцям може знадобитися додатковий час для очищення колій, перевірки та регулювання контактної мережі.\nТруха\n⚡️\nДніпро\n|",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "hyevuy_dnepr/104096",
-    "channel": "hyevuy_dnepr",
-    "post_id": 104096,
-    "published_at": "2026-12-02T09:20:01+00:00",
-    "url": "https://t.me/hyevuy_dnepr/104096",
-    "text": "Просто бізнес, нічого особистого\n➡\n️Надіслати інформацію",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/103326",
-    "channel": "truexadnepr",
-    "post_id": 103326,
-    "published_at": "2026-12-02T09:21:56+00:00",
-    "url": "https://t.me/truexadnepr/103326",
-    "text": "1 бандероль на Обухівку. Дніпро, уважно!\nЩе одна на Камʼянське.\nТруха\n⚡️\nДніпро\n|",
-    "reply_to": "truexadnepr/103324",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/103327",
-    "channel": "truexadnepr",
-    "post_id": 103327,
-    "published_at": "2026-12-02T09:23:00+00:00",
-    "url": "https://t.me/truexadnepr/103327",
-    "text": "Бандероль взяла курс на Вокзал/Новокодацький!\nТруха\n⚡️\nДніпро\n|",
-    "reply_to": "truexadnepr/103326",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/103328",
-    "channel": "truexadnepr",
-    "post_id": 103328,
-    "published_at": "2026-12-02T09:24:17+00:00",
-    "url": "https://t.me/truexadnepr/103328",
-    "text": "Пішла на Самар.\nТруха\n⚡️\nДніпро\n|",
-    "reply_to": "truexadnepr/103327",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "hyevuy_dnepr/104097",
-    "channel": "hyevuy_dnepr",
-    "post_id": 104097,
-    "published_at": "2026-12-02T09:24:19+00:00",
-    "url": "https://t.me/hyevuy_dnepr/104097",
-    "text": "Офісна будівля, яка постраждала внаслідок атаки вчора ввечері\n➡\n️Надіслати інформацію",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/103329",
-    "channel": "truexadnepr",
-    "post_id": 103329,
-    "published_at": "2026-12-02T09:24:49+00:00",
-    "url": "https://t.me/truexadnepr/103329",
-    "text": "💔\nТак виглядає офіс «Київстару», який постраждав внаслідок атаки вчора,\n– ЗМІ.\nТруха\n⚡️\nДніпро\n|",
-    "reply_to": "truexadnepr/103293",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/103330",
-    "channel": "truexadnepr",
-    "post_id": 103330,
-    "published_at": "2026-12-02T09:27:55+00:00",
-    "url": "https://t.me/truexadnepr/103330",
-    "text": "❗️\nНова Бандероль на Яворницьке.\nТруха\n⚡️\nДніпро\n|",
-    "reply_to": "truexadnepr/103328",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/103331",
-    "channel": "truexadnepr",
-    "post_id": 103331,
-    "published_at": "2026-12-02T09:30:41+00:00",
-    "url": "https://t.me/truexadnepr/103331",
-    "text": "Бандероль на Самарську затоку/Підгородне! Ще одна на Самар.\nТруха\n⚡️\nДніпро\n|",
-    "reply_to": "truexadnepr/103330",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "dnepr_operativ/119008",
-    "channel": "dnepr_operativ",
-    "post_id": 119008,
-    "published_at": "2026-12-02T09:33:47+00:00",
-    "url": "https://t.me/dnepr_operativ/119008",
-    "text": "💥\nВибух у Дніпрі",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/103332",
-    "channel": "truexadnepr",
-    "post_id": 103332,
-    "published_at": "2026-12-02T09:33:52+00:00",
-    "url": "https://t.me/truexadnepr/103332",
-    "text": "Вибух чутно у передмісті Дніпра.\nТруха\n⚡️\nДніпро\n|",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "dnepr_operativ/119009",
-    "channel": "dnepr_operativ",
-    "post_id": 119009,
-    "published_at": "2026-12-02T09:43:46+00:00",
-    "url": "https://t.me/dnepr_operativ/119009",
-    "text": "🟢\nДніпровський район\n— відбій повітряної тривоги",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/103333",
-    "channel": "truexadnepr",
-    "post_id": 103333,
-    "published_at": "2026-12-02T09:44:12+00:00",
-    "url": "https://t.me/truexadnepr/103333",
-    "text": "Відбій тривоги\n✅",
-    "source_tier": "secondary"
-  },
-  {
     "key": "dnipropetrovskaODA/33705",
     "channel": "dnipropetrovskaODA",
     "post_id": 33705,
@@ -5367,6 +5244,24 @@
     "published_at": "2026-12-05T09:05:10+00:00",
     "url": "https://t.me/hyevuy_dnepr/104158",
     "text": "ДТП на Слобожанському проспекті в ройоні перетину з вулицею Василя Сухомлинського\n➡\n️Надіслати інформацію",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "dsns_telegram/82593",
+    "channel": "dsns_telegram",
+    "post_id": 82593,
+    "published_at": "2026-12-05T09:23:22+00:00",
+    "url": "https://t.me/dsns_telegram/82593",
+    "text": "Цієї ночі був масований російський удар по багатьох цілях в Україні. Росіяни застосували 123 ударні дрони, 25 крилатих ракет і балістику. Важливо, що вдалося збити всі крилаті ракети та більшість дронів. Дякую авіації – нашим пілотам F-16, зенітним ракетним військам і мобільним вогневим групам. Молодці!\nНа жаль, досі складно з балістикою. Потрібні ракети до «петріотів», щоб у нас була можливість захищати життя від цього балістичного терору. І важливо, щоб партнери нам продовжували допомагати. Цієї ночі та протягом ранку були влучання у Києві та Каневі. На жаль, є жертви. Чотири людини вбила Росія своєю атакою. Мої співчуття всім, хто втратив рідних і близьких. Зараз усюди, де дозволяє безпекова ситуація, тривають відновлювальні роботи. Робимо все, щоб якнайшвидше ліквідувати наслідки цієї атаки. І важливо надалі підтримувати наші Сили оборони України та всіх наших воїнів.",
+    "source_tier": "primary"
+  },
+  {
+    "key": "dnepr_operativ/119158",
+    "channel": "dnepr_operativ",
+    "post_id": 119158,
+    "published_at": "2026-12-05T09:27:53+00:00",
+    "url": "https://t.me/dnepr_operativ/119158",
+    "text": "👮‍♂️\nУ Дніпрі оштрафували водійку Ford, яка залишила авто прямо на смузі руху на проспекті Олександра Поля\n.\nЖінка пояснила, що поспішала, а вільних місць для паркування не було\n🤷‍♂️\nПатрульні встановили її особу та винесли постанову за порушення правил зупинки й стоянки. Штраф — 340 грн.\n❤\nInstagram\n🟥\n👇\n@dnepr_operativbot",
     "source_tier": "secondary"
   }
 ]
