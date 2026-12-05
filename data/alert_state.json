@@ -1,7 +1,6 @@
 {
   "initialized": true,
   "alerted_keys": [
-    "DniproCityOfficial/16944",
     "DniproCityOfficial/16996",
     "DniproCityOfficial/17023",
     "DniproCityOfficial/17035",
@@ -34,7 +33,7 @@
     "gunpvdp/38707"
   ],
   "last_daily_report": "2026-12-05",
-  "last_alert_scan_at": "2026-12-05T15:22:54.226395+00:00",
+  "last_alert_scan_at": "2026-12-05T15:52:54.806913+00:00",
   "pending_alert_keys": [],
   "last_daily_delivery": {
     "date": "2026-12-05",
