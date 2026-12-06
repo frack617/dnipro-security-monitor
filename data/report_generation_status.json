@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-05T06:18:00.956195+00:00",
-  "report_date": "2026-12-05",
-  "run_id": "47488072394",
-  "report_sha256": "23fa04c940f3aacf68f5e82b80128909ddf6f504a3b7447fd2e85eb747a589f3",
+  "checked_at": "2026-12-06T06:18:02.524312+00:00",
+  "report_date": "2026-12-06",
+  "run_id": "47617092447",
+  "report_sha256": "787a7742d7ab49dd5fe96efc9250f4a6cb531f279a952d7ada8a57865953d567",
   "report_kind": "source_core",
   "author_failure_type": null,
   "prepared_posts": 0,
-  "report_words": 4817,
+  "report_words": 4045,
   "sending_enabled": true,
   "length_policy": "advisory",
   "editorial_warnings": [
