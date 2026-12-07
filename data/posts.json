@@ -1,23 +1,5 @@
 [
   {
-    "key": "DniproCityOfficial/17047",
-    "channel": "DniproCityOfficial",
-    "post_id": 17047,
-    "published_at": "2026-12-04T04:46:01+00:00",
-    "url": "https://t.me/DniproCityOfficial/17047",
-    "text": "РАНОК У ДНІПРІ\n🏙\nЗа прогнозами синоптиків у Дніпрі, Дніпропетровська область очікується\nхмарна погода, можливий невеликий сніг.\nТемпература повітря протягом дня\nвід -4° до 0°.\nСхід сонця відбудеться о 07:13, а захід — о 15:46.\nТривалість дня –\n08 год. 33 хв.",
-    "source_tier": "primary"
-  },
-  {
-    "key": "DniproCityOfficial/17048",
-    "channel": "DniproCityOfficial",
-    "post_id": 17048,
-    "published_at": "2026-12-04T04:51:01+00:00",
-    "url": "https://t.me/DniproCityOfficial/17048",
-    "text": "❗️\nОЖЕЛЕДИЦЯ\n❗️\n4 та 5 грудня у м. Дніпро та області очікується ожеледиця - повідомляє Дніпропетровський РЦМГ.\n⛸\nожеледиця\n🟡\nрівень небезпеки - жовтий\nБудьте уважні та обережні\n🩶",
-    "source_tier": "primary"
-  },
-  {
     "key": "DniproCityOfficial/17049",
     "channel": "DniproCityOfficial",
     "post_id": 17049,
@@ -4519,6 +4501,80 @@
     "published_at": "2026-12-07T04:17:32+00:00",
     "url": "https://t.me/truexadnepr/103636",
     "text": "❗️\nТРИВОГА\nМапа з рухом цілей для міста та області тут\n👉\n[ ЗАВАНТАЖИТИ КАРТУ ]",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "dnipropetrovskaODA/33800",
+    "channel": "dnipropetrovskaODA",
+    "post_id": 33800,
+    "published_at": "2026-12-07T04:40:18+00:00",
+    "url": "https://t.me/dnipropetrovskaODA/33800",
+    "text": "❗️\nПоранено шестеро людей внаслідок російської атаки на Кривий Ріг.\nРосіяни атакували місто ударними безпілотниками. Після влучання виникла пожежа у п'ятиповерхому будинку.\nНаразі 63-річний чоловік перебуває у важкому стані. Інші постраждалі отримали травми середнього ступеню.",
+    "source_tier": "primary"
+  },
+  {
+    "key": "truexadnepr/103637",
+    "channel": "truexadnepr",
+    "post_id": 103637,
+    "published_at": "2026-12-07T04:41:26+00:00",
+    "url": "https://t.me/truexadnepr/103637",
+    "text": "6 людей поранено внаслідок атаки на Кривий Ріг\n, – ОВА.\nТруха\n⚡️\nДніпро\n|",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "dnepr_operativ/119224",
+    "channel": "dnepr_operativ",
+    "post_id": 119224,
+    "published_at": "2026-12-07T04:44:21+00:00",
+    "url": "https://t.me/dnepr_operativ/119224",
+    "text": "🟢\nДніпровський район\n— відбій повітряної тривоги",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "DniproCityOfficial/17185",
+    "channel": "DniproCityOfficial",
+    "post_id": 17185,
+    "published_at": "2026-12-07T04:45:57+00:00",
+    "url": "https://t.me/DniproCityOfficial/17185",
+    "text": "РАНОК У ДНІПРІ\n🏙\nЗа прогнозами синоптиків очікується\nхмарна погода, без істотних опадів.\nТемпература повітря протягом дня\nвід -16° до -6°.\nСхід сонця відбудеться о 07:17, а захід — о 15:45.\nТривалість дня –\n08 год. 28 хв.",
+    "source_tier": "primary"
+  },
+  {
+    "key": "dnipropetrovskaODA/33801",
+    "channel": "dnipropetrovskaODA",
+    "post_id": 33801,
+    "published_at": "2026-12-07T04:50:00+00:00",
+    "url": "https://t.me/dnipropetrovskaODA/33801",
+    "text": "❗\nУнаслідок російської атаки на Кривий Ріг загинула одна людина.",
+    "reply_to": "dnipropetrovskaODA/33800",
+    "source_tier": "primary"
+  },
+  {
+    "key": "adm_dp/46997",
+    "channel": "adm_dp",
+    "post_id": 46997,
+    "published_at": "2026-12-07T04:50:59+00:00",
+    "url": "https://t.me/adm_dp/46997",
+    "text": "❗️\nПоранено шестеро людей внаслідок російської атаки на Кривий Ріг.\nРосіяни атакували місто ударними безпілотниками. Після влучання виникла пожежа у п'ятиповерхому будинку.\nНаразі 63-річний чоловік перебуває у важкому стані. Інші постраждалі отримали травми середнього ступеню.",
+    "source_tier": "primary"
+  },
+  {
+    "key": "adm_dp/46998",
+    "channel": "adm_dp",
+    "post_id": 46998,
+    "published_at": "2026-12-07T04:51:15+00:00",
+    "url": "https://t.me/adm_dp/46998",
+    "text": "❗\nУнаслідок російської атаки на Кривий Ріг загинула одна людина.",
+    "source_tier": "primary"
+  },
+  {
+    "key": "truexadnepr/103639",
+    "channel": "truexadnepr",
+    "post_id": 103639,
+    "published_at": "2026-12-07T04:52:42+00:00",
+    "url": "https://t.me/truexadnepr/103639",
+    "text": "Також є 1 загиблий внаслідок атаки на місто\n, – ОВА.\nТруха\n⚡️\nДніпро\n|",
+    "reply_to": "truexadnepr/103637",
     "source_tier": "secondary"
   }
 ]
