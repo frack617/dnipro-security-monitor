@@ -334,17 +334,17 @@ def normalize_completed_morning_forecast(text, end_date_label, posts=None):
 
 def enforce_report_frame(text, start_label, end_label, checked_label):
     # Repair only an unambiguous ordered set of six public points.
-    points = re.findall(r"(?m)^([123]\\.[1-4])\\.?[ \\t]+", text or "")
+    points = re.findall(r"(?m)^([123]\.[1-4])\.?[ \t]+", text or "")
     expected = [point.rstrip(".") for point in REQUIRED_SECTIONS]
     if points == expected:
-        text = re.sub(r"(?m)^([123]\\.[1-4])[ \\t]+", r"\\1. ", text)
-    body_match = re.search(r"(?m)^1\\.\\s+ЗАГАЛЬНА СИТУАЦІЯ У МІСТІ/РАЙОНАХ[ \\t]*$", text or "")
+        text = re.sub(r"(?m)^([123]\.[1-4])[ \t]+", r"\1. ", text)
+    body_match = re.search(r"(?m)^1\.\s+ЗАГАЛЬНА СИТУАЦІЯ У МІСТІ/РАЙОНАХ[ \t]*$", text or "")
     if not body_match:
         return text
     body = text[body_match.start():].lstrip()
-    body = re.sub(r"(?m)^1\\.[ \\t]*$", "1. ЗАГАЛЬНА СИТУАЦІЯ У МІСТІ/РАЙОНАХ", body)
-    body = re.sub(r"(?m)^2\\.[ \\t]*$", "2. ІНШІ ПОДІЇ У СФЕРІ БЕЗПЕКИ", body)
-    body = re.sub(r"(?m)^3\\.[ \\t]*$", "3. ІНШЕ", body)
+    body = re.sub(r"(?m)^1\.[ \t]*$", "1. ЗАГАЛЬНА СИТУАЦІЯ У МІСТІ/РАЙОНАХ", body)
+    body = re.sub(r"(?m)^2\.[ \t]*$", "2. ІНШІ ПОДІЇ У СФЕРІ БЕЗПЕКИ", body)
+    body = re.sub(r"(?m)^3\.[ \t]*$", "3. ІНШЕ", body)
     return (
         "Доброго дня.\\n\\n"
         f"Звіт по Дніпропетровській області станом на {end_label}.\\n"
@@ -397,7 +397,7 @@ def validate_report(text, end_date_label, linked_locations=(), posts=None):
     section_11 = re.search(r"(?ms)^1\.1\.\s+(.*?)(?=^1\.2\.)", stripped)
     if section_11 and len(re.findall(r"\b[\w’'-]+\b", section_11.group(1))) > 130:
         problems.append("section 1.1 too long")
-    section_31 = re.search(r"(?ms)^3\\.1\\.\\s+(.*?)(?=\\Z)", stripped)
+    section_31 = re.search(r"(?ms)^3\.1\.\s+(.*?)(?=\Z)", stripped)
     weather_pattern = r"туман|ожелед|видиміст|гроз|погодн\w*\s+умов|погіршення\s+погод|сильн\w*\s+(?:дощ|сніг|вітер)"
     if (
         section_11
@@ -406,7 +406,7 @@ def validate_report(text, end_date_label, linked_locations=(), posts=None):
         and re.search(weather_pattern, section_31.group(1), re.IGNORECASE)
     ):
         problems.append("weather duplicated in sections 1.1 and 1.4")
-    section_23 = re.search(r"(?ms)^2\\.3\\.\\s+(.*?)(?=^3\\.1\\.)", stripped)
+    section_23 = re.search(r"(?ms)^2\.3\.\s+(.*?)(?=^3\.1\.)", stripped)
     if section_23:
         section_23_text = section_23.group(1)
         no_reports = "у перевірених джерелах повідомлень за звітний період не виявлено"
