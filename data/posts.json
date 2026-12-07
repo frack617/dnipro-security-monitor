@@ -1,23 +1,5 @@
 [
   {
-    "key": "dnepr_operativ/119144",
-    "channel": "dnepr_operativ",
-    "post_id": 119144,
-    "published_at": "2026-12-04T20:45:20+00:00",
-    "url": "https://t.me/dnepr_operativ/119144",
-    "text": "🟢\nДніпровський район\n— відбій повітряної тривоги",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/103515",
-    "channel": "truexadnepr",
-    "post_id": 103515,
-    "published_at": "2026-12-04T20:45:42+00:00",
-    "url": "https://t.me/truexadnepr/103515",
-    "text": "Відбій тривоги\n✅",
-    "source_tier": "secondary"
-  },
-  {
     "key": "dsns_telegram/82563",
     "channel": "dsns_telegram",
     "post_id": 82563,
