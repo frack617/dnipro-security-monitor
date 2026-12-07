@@ -1,51 +1,5 @@
 [
   {
-    "key": "cek_info/4540",
-    "channel": "cek_info",
-    "post_id": 4540,
-    "published_at": "2026-12-04T22:45:42+00:00",
-    "url": "https://t.me/cek_info/4540",
-    "text": "📢\nШановні споживачі м. ДНІПРО та м.ПАВЛОГРАД\n‼️\nПовідомляємо, що за командою диспетчерського центру НЕК \"Укренерго\" скасовуються ЕКСТРЕНІ АВАРІЙНІ ВІДКЛЮЧЕННЯ\n‼️\nПовертаємося до ГРАФІКІВ ПОГОДИННИХ ВІДКЛЮЧЕНЬ\n‼️",
-    "source_tier": "primary"
-  },
-  {
-    "key": "dnepr_operativ/119145",
-    "channel": "dnepr_operativ",
-    "post_id": 119145,
-    "published_at": "2026-12-04T23:00:11+00:00",
-    "url": "https://t.me/dnepr_operativ/119145",
-    "text": "🔴\nДніпровський район\n— повітряна тривога, червоний рівень",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/103517",
-    "channel": "truexadnepr",
-    "post_id": 103517,
-    "published_at": "2026-12-04T23:00:12+00:00",
-    "url": "https://t.me/truexadnepr/103517",
-    "text": "❗️\nТРИВОГА\nМапа з рухом цілей для міста та області тут\n👉\n[ ЗАВАНТАЖИТИ КАРТУ ]",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/103518",
-    "channel": "truexadnepr",
-    "post_id": 103518,
-    "published_at": "2026-12-04T23:01:56+00:00",
-    "url": "https://t.me/truexadnepr/103518",
-    "text": "Реактивний курсом на Самар.\nТруха\n⚡️\nДніпро\n|",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/103519",
-    "channel": "truexadnepr",
-    "post_id": 103519,
-    "published_at": "2026-12-04T23:06:51+00:00",
-    "url": "https://t.me/truexadnepr/103519",
-    "text": "На Дніпро.\nТруха\n⚡️\nДніпро\n|",
-    "reply_to": "truexadnepr/103518",
-    "source_tier": "secondary"
-  },
-  {
     "key": "truexadnepr/103520",
     "channel": "truexadnepr",
     "post_id": 103520,
@@ -4885,6 +4839,24 @@
     "url": "https://t.me/truexadnepr/103710",
     "text": "🎄\nБезкоштовним зроблять вхід на станцію метро «Вокзальна» на період свят,\n–\nміськрада\n.\nКожен зможе подивитися на ялинку та святкову ілюмінацію на станції з\n16 грудня\nпо\n18 січня\n.\n«Міськсвітло» з 16 грудня має прикрасити також такі локації:\n▪️\nбульварна частина вулиць Короленка, Воскресенської,\n▪️\nМихайла Грушевського, Січових стрільців;\n▪️\nвулиця Яворницького;\n▪️\nплоща Успенська;\n▪️\nсквер Олексія Хільського.\nТруха\n⚡️\nДніпро\n|",
     "reply_to": "truexadnepr/103394",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "dnepr_operativ/119292",
+    "channel": "dnepr_operativ",
+    "post_id": 119292,
+    "published_at": "2026-12-07T22:43:38+00:00",
+    "url": "https://t.me/dnepr_operativ/119292",
+    "text": "🔴\nДніпровський район\n— повітряна тривога, червоний рівень",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/103711",
+    "channel": "truexadnepr",
+    "post_id": 103711,
+    "published_at": "2026-12-07T22:43:43+00:00",
+    "url": "https://t.me/truexadnepr/103711",
+    "text": "❗️\nТРИВОГА\nМапа з рухом цілей для міста та області тут\n👉\n[ ЗАВАНТАЖИТИ КАРТУ ]",
     "source_tier": "secondary"
   }
 ]
