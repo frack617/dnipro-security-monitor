@@ -121,8 +121,8 @@ Preserve these independent bulletin counts in 2.1 with source periods and qualif
 Attack fires and their liquidation belong in the same episode in 2.1.
 One short practical note per relevant section at most; no speculation.
 300-450 Ukrainian words total. No links, channel names, hashtags, emoji, bullets or tables.
-Return ONLY a JSON object with EXACTLY eight keys:
-"1.1", "1.2", "1.3", "1.4", "2.1", "2.2", "2.3", "2.4".
+Return ONLY a JSON object with EXACTLY six keys:
+"1.1", "1.2", "2.1", "2.2", "2.3", "3.1".
 Values: Ukrainian content, no section numbers/category captions; 2.1 may have
 source-backed place headings and paragraphs.
 The program supplies category captions, greeting, dates and closing. Do not add them.
@@ -145,7 +145,7 @@ def estimated_tokens(text):
 def render_groq_sections(text, start_label, end_label, checked_label):
     from ai_report import enforce_report_frame
     sections = json.loads(text)
-    expected = {f"{group}.{item}" for group in (1, 2) for item in range(1, 5)}
+    expected = {"1.1", "1.2", "2.1", "2.2", "2.3", "3.1"}
     if not isinstance(sections, dict) or set(sections) != expected:
         raise ValueError("Groq JSON must contain exactly eight section keys")
     paragraphs = {}
@@ -154,11 +154,9 @@ def render_groq_sections(text, start_label, end_label, checked_label):
             raise ValueError("Groq JSON section must be a nonempty string: " + key)
         paragraphs[key] = '\n'.join(re.sub(r"[ \t]+", " ", line).strip()
                                     for line in value.splitlines()).strip()
-    body = "1. Загальна ситуація в області:\n" + "\n\n".join(
-        f"1.{item}. {paragraphs[f'1.{item}']}" for item in range(1, 5))
-    body += "\n\n2. Події:\n" + "\n\n".join(
-        f"2.{item}. {paragraphs[f'2.{item}']}" for item in range(1, 5))
-    body += f"\n\nЦе огляд станом на {end_label}. Для негайних дій слід стежити за офіційними сповіщеннями про повітряну тривогу."
+    body = "1. ЗАГАЛЬНА СИТУАЦІЯ У МІСТІ/РАЙОНАХ\n\n" + "\n\n".join([f"1.1. {paragraphs['1.1']}", f"1.2. {paragraphs['1.2']}"])
+    body += "\n\n2. ІНШІ ПОДІЇ У СФЕРІ БЕЗПЕКИ\n\n" + "\n\n".join([f"2.1. {paragraphs['2.1']}", f"2.2. {paragraphs['2.2']}", f"2.3. {paragraphs['2.3']}"])
+    body += "\n\n3. ІНШЕ\n\n3.1. " + paragraphs["3.1"]
     return enforce_report_frame(body, start_label, end_label, checked_label)
 
 
