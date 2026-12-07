@@ -306,7 +306,7 @@ def normalize_completed_morning_forecast(text, end_date_label, posts=None):
     end_date_words = _date_words(end_date_label)
     if not end_date_words:
         return text
-    section_match = re.search(r"(?ms)^1\.4\.\s+(.*?)(?=^2\.\s+Події:)", text or "")
+    section_match = re.search(r"(?ms)^3\.1\.\s+(.*?)(?=\Z)", text or "")
     if not section_match:
         return text
     section_text = section_match.group(1)
@@ -346,10 +346,10 @@ def enforce_report_frame(text, start_label, end_label, checked_label):
     body = re.sub(r"(?m)^2\.[ \t]*$", "2. ІНШІ ПОДІЇ У СФЕРІ БЕЗПЕКИ", body)
     body = re.sub(r"(?m)^3\.[ \t]*$", "3. ІНШЕ", body)
     return (
-        "Доброго дня.\\n\\n"
-        f"Звіт по Дніпропетровській області станом на {end_label}.\\n"
-        f"Звітний період: з {start_label} до {end_label}, за Києвом.\\n"
-        f"Фактичний час автоматичної перевірки: {checked_label}.\\n\\n"
+        "Доброго дня.\n\n"
+        f"Звіт по Дніпропетровській області станом на {end_label}.\n"
+        f"Звітний період: з {start_label} до {end_label}, за Києвом.\n"
+        f"Фактичний час автоматичної перевірки: {checked_label}.\n\n"
         + body
     )
 
