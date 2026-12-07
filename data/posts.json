@@ -1,15 +1,5 @@
 [
   {
-    "key": "truexadnepr/103520",
-    "channel": "truexadnepr",
-    "post_id": 103520,
-    "published_at": "2026-12-04T23:12:26+00:00",
-    "url": "https://t.me/truexadnepr/103520",
-    "text": "Камʼянське.\nТруха\n⚡️\nДніпро\n|",
-    "reply_to": "truexadnepr/103519",
-    "source_tier": "secondary"
-  },
-  {
     "key": "dnepr_operativ/119146",
     "channel": "dnepr_operativ",
     "post_id": 119146,
@@ -4857,6 +4847,33 @@
     "published_at": "2026-12-07T22:43:43+00:00",
     "url": "https://t.me/truexadnepr/103711",
     "text": "❗️\nТРИВОГА\nМапа з рухом цілей для міста та області тут\n👉\n[ ЗАВАНТАЖИТИ КАРТУ ]",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/103712",
+    "channel": "truexadnepr",
+    "post_id": 103712,
+    "published_at": "2026-12-07T23:23:16+00:00",
+    "url": "https://t.me/truexadnepr/103712",
+    "text": "Реактивний на Богуслав.\nТруха\n⚡️\nДніпро\n|",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "dnepr_operativ/119293",
+    "channel": "dnepr_operativ",
+    "post_id": 119293,
+    "published_at": "2026-12-07T23:33:02+00:00",
+    "url": "https://t.me/dnepr_operativ/119293",
+    "text": "🟢\nДніпровський район\n— відбій повітряної тривоги",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/103713",
+    "channel": "truexadnepr",
+    "post_id": 103713,
+    "published_at": "2026-12-07T23:34:22+00:00",
+    "url": "https://t.me/truexadnepr/103713",
+    "text": "Відбій тривоги\n✅",
     "source_tier": "secondary"
   }
 ]
