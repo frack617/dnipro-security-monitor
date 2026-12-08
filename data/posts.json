@@ -1,50 +1,5 @@
 [
   {
-    "key": "dnepr_operativ/119148",
-    "channel": "dnepr_operativ",
-    "post_id": 119148,
-    "published_at": "2026-12-05T03:48:27+00:00",
-    "url": "https://t.me/dnepr_operativ/119148",
-    "text": "🟢\nДніпровський район\n— відбій повітряної тривоги",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "dnepr_operativ/119149",
-    "channel": "dnepr_operativ",
-    "post_id": 119149,
-    "published_at": "2026-12-05T03:51:39+00:00",
-    "url": "https://t.me/dnepr_operativ/119149",
-    "text": "🔴\nДніпровський район\n— повітряна тривога, червоний рівень",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "cek_info/4542",
-    "channel": "cek_info",
-    "post_id": 4542,
-    "published_at": "2026-12-05T03:54:54+00:00",
-    "url": "https://t.me/cek_info/4542",
-    "text": "📢\nШановні споживачі\n‼️\nПовідомляємо про застосування ГРАФІКА ПОГОДИННИХ ВІДКЛЮЧЕНЬ до окремого розпорядження диспетчерського центру НЕК \"Укренерго\"\n‼️",
-    "source_tier": "primary"
-  },
-  {
-    "key": "dnepr_operativ/119150",
-    "channel": "dnepr_operativ",
-    "post_id": 119150,
-    "published_at": "2026-12-05T03:58:18+00:00",
-    "url": "https://t.me/dnepr_operativ/119150",
-    "text": "🟢\nДніпровський район\n— відбій повітряної тривоги",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/103532",
-    "channel": "truexadnepr",
-    "post_id": 103532,
-    "published_at": "2026-12-05T03:58:53+00:00",
-    "url": "https://t.me/truexadnepr/103532",
-    "text": "Відбій тривоги\n✅",
-    "source_tier": "secondary"
-  },
-  {
     "key": "DniproCityOfficial/17103",
     "channel": "DniproCityOfficial",
     "post_id": 17103,
