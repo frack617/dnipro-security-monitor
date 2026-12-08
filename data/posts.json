@@ -1,59 +1,5 @@
 [
   {
-    "key": "dnepr_operativ/119187",
-    "channel": "dnepr_operativ",
-    "post_id": 119187,
-    "published_at": "2026-12-05T22:39:36+00:00",
-    "url": "https://t.me/dnepr_operativ/119187",
-    "text": "🔴\nДніпровський район\n— повітряна тривога, червоний рівень",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/103566",
-    "channel": "truexadnepr",
-    "post_id": 103566,
-    "published_at": "2026-12-05T22:39:42+00:00",
-    "url": "https://t.me/truexadnepr/103566",
-    "text": "❗️\nТРИВОГА\nМапа з рухом цілей для міста та області тут\n👉\n[ ЗАВАНТАЖИТИ КАРТУ ]",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/103567",
-    "channel": "truexadnepr",
-    "post_id": 103567,
-    "published_at": "2026-12-05T22:40:58+00:00",
-    "url": "https://t.me/truexadnepr/103567",
-    "text": "Реактив біля Токмаківки.\nТруха\n⚡️\nДніпро\n|",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/103568",
-    "channel": "truexadnepr",
-    "post_id": 103568,
-    "published_at": "2026-12-05T22:42:25+00:00",
-    "url": "https://t.me/truexadnepr/103568",
-    "text": "Реактивний БпЛА курсом на Солоне.\nТруха\n⚡️\nДніпро\n|",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/103569",
-    "channel": "truexadnepr",
-    "post_id": 103569,
-    "published_at": "2026-12-05T22:46:30+00:00",
-    "url": "https://t.me/truexadnepr/103569",
-    "text": "1 реактивний БпЛА на Карнаухівку.\n1 БпЛА на Радушне, 2 БпЛА на Шахтарське.\nТруха\n⚡️\nДніпро\n|",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/103570",
-    "channel": "truexadnepr",
-    "post_id": 103570,
-    "published_at": "2026-12-05T22:51:12+00:00",
-    "url": "https://t.me/truexadnepr/103570",
-    "text": "Реактивний БпЛА курсом на Дніпро.\nРеактивний БпЛА курсом на Солоне.\nТруха\n⚡️\nДніпро\n|",
-    "source_tier": "secondary"
-  },
-  {
     "key": "truexadnepr/103571",
     "channel": "truexadnepr",
     "post_id": 103571,
@@ -5081,7 +5027,43 @@
     "post_id": 103783,
     "published_at": "2026-12-08T21:27:21+00:00",
     "url": "https://t.me/truexadnepr/103783",
-    "text": "Загроза РБпЛА.\nТруха\n⚡️\nДніпро\n|",
+    "text": "Загроза РБпЛА.\nUPD 00:30:\nвідбій.\nТруха\n⚡️\nДніпро\n|",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "dnepr_operativ/119353",
+    "channel": "dnepr_operativ",
+    "post_id": 119353,
+    "published_at": "2026-12-08T22:30:23+00:00",
+    "url": "https://t.me/dnepr_operativ/119353",
+    "text": "🟢\nДніпровський район\n— відбій повітряної тривоги",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "dnepr_operativ/119354",
+    "channel": "dnepr_operativ",
+    "post_id": 119354,
+    "published_at": "2026-12-08T22:49:01+00:00",
+    "url": "https://t.me/dnepr_operativ/119354",
+    "text": "🔴\nДніпровський район\n— повітряна тривога, червоний рівень",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/103785",
+    "channel": "truexadnepr",
+    "post_id": 103785,
+    "published_at": "2026-12-08T22:49:12+00:00",
+    "url": "https://t.me/truexadnepr/103785",
+    "text": "❗️\nТРИВОГА\nМапа з рухом цілей для міста та області тут\n👉\n[ ЗАВАНТАЖИТИ КАРТУ ]",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/103786",
+    "channel": "truexadnepr",
+    "post_id": 103786,
+    "published_at": "2026-12-08T22:49:38+00:00",
+    "url": "https://t.me/truexadnepr/103786",
+    "text": "Загроза балістики з Ростову.\nТруха\n⚡️\nДніпро\n|",
     "source_tier": "secondary"
   }
 ]
