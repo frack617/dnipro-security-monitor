@@ -438,11 +438,16 @@ def compile_registry(posts, statuses, checked_at):
                     selected.append(rec)
                 else:
                     rec['state'], rec['reason'] = 'supplement', 'warehouse_facts_in_dated_bulletin'
-            elif selected and supplementary_covered(text, selected):
-                # Periodic bulletins form the synopsis. The supplementary post
-                # remains auditable and is not silently declared the same event.
-                rec['state'], rec['reason'] = 'supplement', 'not_independently_merged_with_bulletin'
-                rec['display'] = None
+            elif (selected and supplementary_covered(text, selected)
+                  and post.get('source_tier', 'primary') != 'secondary'):
+                # Primary periodic bulletins may suppress a fully covered
+                # duplicate. Secondary local channels are different: they are
+                # explicitly collected to enrich an already-established event
+                # with location, timing, object, damage and consequence details.
+                # Keep the secondary record so resolve_updates() can remove
+                # only clauses actually covered by the dated primary account;
+                # unique clarification survives into the public episode.
+                rec['state'], rec['reason'] = 'included', 'secondary_detail_enrichment'
             else:
                 body = clean_lines(text)
                 from operational_facts import official_damage_excerpt
