@@ -1,23 +1,5 @@
 [
   {
-    "key": "dsns_telegram/82614",
-    "channel": "dsns_telegram",
-    "post_id": 82614,
-    "published_at": "2026-12-05T16:02:37+00:00",
-    "url": "https://t.me/dsns_telegram/82614",
-    "text": "Удари росіян по\n#Рівненщині\n: попередньо, загинули двоє людей, ще двоє - травмовані\nЗафіксовані влучання у Сервісний центр у Рівному та в житловий сектор с. Квасилів.\nНа місцях працювали рятувальники ДСНС та інші екстрені служби. Наразі всі роботи з ліквідації наслідків завершено.\n🆘\nСайт\n•\nFb\n•\nX\n•\nIG\n•\nYT\n•\nTT",
-    "source_tier": "primary"
-  },
-  {
-    "key": "DniproCityOfficial/17135",
-    "channel": "DniproCityOfficial",
-    "post_id": 17135,
-    "published_at": "2026-12-05T16:27:01+00:00",
-    "url": "https://t.me/DniproCityOfficial/17135",
-    "text": "Christmas vibes у Дніпрі\n🏙\n🎄\nвідео:\nНаше Місто",
-    "source_tier": "primary"
-  },
-  {
     "key": "dnipropetrovskaODA/33769",
     "channel": "dnipropetrovskaODA",
     "post_id": 33769,
@@ -4944,5 +4926,41 @@
     "url": "https://t.me/dsns_telegram/82764",
     "text": "Рятувальники і рятувальниці - люди, які щодня приходять на допомогу, ризикують собою заради інших і борються за кожне життя\nЗа кожним обличчям - своя історія служби, непрості рішення, випробування, втома і незмінна готовність бути там, де потрібна допомога. Для них це більше, ніж професія. Це покликання, якому вони залишаються вірними за будь-яких обставин.\nДякуємо, наші Надзвичайні!\n🧡\n🆘\nСайт\n•\nFb\n•\nX\n•\nIG\n•\nYT\n•\nTT",
     "source_tier": "primary"
+  },
+  {
+    "key": "dnepr_operativ/119333",
+    "channel": "dnepr_operativ",
+    "post_id": 119333,
+    "published_at": "2026-12-08T16:04:31+00:00",
+    "url": "https://t.me/dnepr_operativ/119333",
+    "text": "🔴\nДніпровський район\n— повітряна тривога, червоний рівень",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "cek_info/4567",
+    "channel": "cek_info",
+    "post_id": 4567,
+    "published_at": "2026-12-08T16:13:45+00:00",
+    "url": "https://t.me/cek_info/4567",
+    "text": "📢\nШановні споживачі м. ДНІПРО\n‼️\nПрипинилася подача електроенергії на енергообладнання ПрАТ \"ПЕЕМ \"ЦЕК\" з мереж суміжного ліцензіата.\nОчікуємо на відновлення напруги найближчим часом.",
+    "source_tier": "primary"
+  },
+  {
+    "key": "dnepr_operativ/119334",
+    "channel": "dnepr_operativ",
+    "post_id": 119334,
+    "published_at": "2026-12-08T16:15:16+00:00",
+    "url": "https://t.me/dnepr_operativ/119334",
+    "text": "🟢\nДніпровський район\n— відбій повітряної тривоги",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/103771",
+    "channel": "truexadnepr",
+    "post_id": 103771,
+    "published_at": "2026-12-08T16:15:43+00:00",
+    "url": "https://t.me/truexadnepr/103771",
+    "text": "Відбій тривоги\n✅",
+    "source_tier": "secondary"
   }
 ]
