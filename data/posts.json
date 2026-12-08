@@ -1,32 +1,5 @@
 [
   {
-    "key": "truexadnepr/103571",
-    "channel": "truexadnepr",
-    "post_id": 103571,
-    "published_at": "2026-12-05T23:07:38+00:00",
-    "url": "https://t.me/truexadnepr/103571",
-    "text": "По 1 реактиву на Камʼянське, Жовті Води.\nТруха\n⚡️\nДніпро\n|",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/103572",
-    "channel": "truexadnepr",
-    "post_id": 103572,
-    "published_at": "2026-12-05T23:11:06+00:00",
-    "url": "https://t.me/truexadnepr/103572",
-    "text": "По 1 реактиву курсом на Дніпро, Пʼятихатки.\nUPD 01:13:\nдорозвідка.\nUPD 01:18:\nвідбій.\nТруха\n⚡️\nДніпро\n|",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "dnepr_operativ/119188",
-    "channel": "dnepr_operativ",
-    "post_id": 119188,
-    "published_at": "2026-12-05T23:18:30+00:00",
-    "url": "https://t.me/dnepr_operativ/119188",
-    "text": "🟢\nДніпровський район\n— відбій повітряної тривоги",
-    "source_tier": "secondary"
-  },
-  {
     "key": "cek_info/4552",
     "channel": "cek_info",
     "post_id": 4552,
@@ -5063,7 +5036,25 @@
     "post_id": 103786,
     "published_at": "2026-12-08T22:49:38+00:00",
     "url": "https://t.me/truexadnepr/103786",
-    "text": "Загроза балістики з Ростову.\nТруха\n⚡️\nДніпро\n|",
+    "text": "Загроза балістики з Ростову.\nUPD 01:26:\nвідбій.\nТруха\n⚡️\nДніпро\n|",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "dnepr_operativ/119355",
+    "channel": "dnepr_operativ",
+    "post_id": 119355,
+    "published_at": "2026-12-08T23:26:39+00:00",
+    "url": "https://t.me/dnepr_operativ/119355",
+    "text": "🟢\nДніпровський район\n— відбій повітряної тривоги",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/103787",
+    "channel": "truexadnepr",
+    "post_id": 103787,
+    "published_at": "2026-12-08T23:26:53+00:00",
+    "url": "https://t.me/truexadnepr/103787",
+    "text": "Відбій тривоги\n✅",
     "source_tier": "secondary"
   }
 ]
