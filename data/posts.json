@@ -1,14 +1,5 @@
 [
   {
-    "key": "truexadnepr/103529",
-    "channel": "truexadnepr",
-    "post_id": 103529,
-    "published_at": "2026-12-05T03:32:30+00:00",
-    "url": "https://t.me/truexadnepr/103529",
-    "text": "Борти Ту-160 здійснили пусковий маневр.\nРакети в ППУ очікуємо о 6:30-7:30.\nТруха\n⚡️\nДніпро\n|",
-    "source_tier": "secondary"
-  },
-  {
     "key": "dnepr_operativ/119148",
     "channel": "dnepr_operativ",
     "post_id": 119148,
@@ -4875,6 +4866,15 @@
     "published_at": "2026-12-08T02:41:42+00:00",
     "url": "https://t.me/truexadnepr/103721",
     "text": "Гучно.\nТруха\n⚡️\nДніпро\n|",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "dnepr_operativ/119297",
+    "channel": "dnepr_operativ",
+    "post_id": 119297,
+    "published_at": "2026-12-08T03:23:10+00:00",
+    "url": "https://t.me/dnepr_operativ/119297",
+    "text": "🟢\nДніпровський район\n— відбій повітряної тривоги",
     "source_tier": "secondary"
   }
 ]
