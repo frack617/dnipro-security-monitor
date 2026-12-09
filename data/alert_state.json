@@ -20,6 +20,7 @@
     "adm_dp/47078",
     "adm_dp/47083",
     "adm_dp/47096",
+    "adm_dp/47121",
     "borys_filatovv/3917",
     "borys_filatovv/3921",
     "borys_filatovv/3923",
@@ -46,7 +47,7 @@
     "gunpvdp/38878"
   ],
   "last_daily_report": "2026-12-09",
-  "last_alert_scan_at": "2026-12-09T16:38:04.524605+00:00",
+  "last_alert_scan_at": "2026-12-09T17:08:14.719579+00:00",
   "pending_alert_keys": [],
   "last_daily_delivery": {
     "date": "2026-12-09",
