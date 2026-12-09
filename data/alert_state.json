@@ -43,10 +43,11 @@
     "gunpvdp/38777",
     "gunpvdp/38830",
     "gunpvdp/38844",
-    "gunpvdp/38866"
+    "gunpvdp/38866",
+    "gunpvdp/38878"
   ],
   "last_daily_report": "2026-12-09",
-  "last_alert_scan_at": "2026-12-09T15:07:56.745111+00:00",
+  "last_alert_scan_at": "2026-12-09T15:37:57.027708+00:00",
   "pending_alert_keys": [],
   "last_daily_delivery": {
     "date": "2026-12-09",
