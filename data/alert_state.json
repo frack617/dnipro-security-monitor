@@ -8,6 +8,7 @@
     "DniproCityOfficial/17264",
     "SBUkr/19241",
     "SBUkr/19244",
+    "SBUkr/19252",
     "adm_dp/46993",
     "adm_dp/46997",
     "adm_dp/46998",
@@ -43,7 +44,7 @@
     "gunpvdp/38844"
   ],
   "last_daily_report": "2026-12-09",
-  "last_alert_scan_at": "2026-12-09T10:43:08.023330+00:00",
+  "last_alert_scan_at": "2026-12-09T11:13:09.285463+00:00",
   "pending_alert_keys": [],
   "last_daily_delivery": {
     "date": "2026-12-09",
