@@ -1,14 +1,5 @@
 [
   {
-    "key": "dnepr_operativ/119218",
-    "channel": "dnepr_operativ",
-    "post_id": 119218,
-    "published_at": "2026-12-06T21:26:51+00:00",
-    "url": "https://t.me/dnepr_operativ/119218",
-    "text": "🟢\nДніпровський район\n— відбій повітряної тривоги",
-    "source_tier": "secondary"
-  },
-  {
     "key": "cek_info/4555",
     "channel": "cek_info",
     "post_id": 4555,
@@ -5395,6 +5386,34 @@
     "published_at": "2026-12-09T21:02:52+00:00",
     "url": "https://t.me/truexadnepr/103854",
     "text": "❗️\nТРИВОГА\nМапа з рухом цілей для міста та області тут\n👉\n[ ЗАВАНТАЖИТИ КАРТУ ]",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/103855",
+    "channel": "truexadnepr",
+    "post_id": 103855,
+    "published_at": "2026-12-09T21:08:43+00:00",
+    "url": "https://t.me/truexadnepr/103855",
+    "text": "Реактивний на Дніпро.\nUPD 23:16:\nчисто.\nТруха\n⚡️\nДніпро\n|",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/103856",
+    "channel": "truexadnepr",
+    "post_id": 103856,
+    "published_at": "2026-12-09T21:17:17+00:00",
+    "url": "https://t.me/truexadnepr/103856",
+    "text": "Вибух пролунав на околицях.\n😁\nЛюди масово перевіряють цю карту під час тривог\n— рух цілей по районах уже доступний онлайн:\n➡️\nhttps://t.me/+aAMA8Cq1LV9hNzhi",
+    "reply_to": "truexadnepr/103855",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "hyevuy_dnepr/104244",
+    "channel": "hyevuy_dnepr",
+    "post_id": 104244,
+    "published_at": "2026-12-09T21:22:33+00:00",
+    "url": "https://t.me/hyevuy_dnepr/104244",
+    "text": "СИТУАЦІЯ на набережній\n➡\n️Надіслати інформацію",
     "source_tier": "secondary"
   }
 ]
