@@ -5056,5 +5056,59 @@
     "url": "https://t.me/truexadnepr/103787",
     "text": "Відбій тривоги\n✅",
     "source_tier": "secondary"
+  },
+  {
+    "key": "dnepr_operativ/119356",
+    "channel": "dnepr_operativ",
+    "post_id": 119356,
+    "published_at": "2026-12-08T23:58:11+00:00",
+    "url": "https://t.me/dnepr_operativ/119356",
+    "text": "🔴\nДніпровський район\n— повітряна тривога, червоний рівень",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/103789",
+    "channel": "truexadnepr",
+    "post_id": 103789,
+    "published_at": "2026-12-08T23:58:25+00:00",
+    "url": "https://t.me/truexadnepr/103789",
+    "text": "Реактивний БпЛА курсом на Магдалинівку.\nТруха\n⚡️\nДніпро\n|",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/103790",
+    "channel": "truexadnepr",
+    "post_id": 103790,
+    "published_at": "2026-12-09T00:03:12+00:00",
+    "url": "https://t.me/truexadnepr/103790",
+    "text": "1 реактивний БпЛА на Верхньодніпровськ.\nТруха\n⚡️\nДніпро\n|",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/103791",
+    "channel": "truexadnepr",
+    "post_id": 103791,
+    "published_at": "2026-12-09T00:10:18+00:00",
+    "url": "https://t.me/truexadnepr/103791",
+    "text": "Реактивний БпЛА курсом на Пʼятихатки.\nUPD 02:23:\nвідбій.\nТруха\n⚡️\nДніпро\n|",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "dnepr_operativ/119357",
+    "channel": "dnepr_operativ",
+    "post_id": 119357,
+    "published_at": "2026-12-09T00:23:33+00:00",
+    "url": "https://t.me/dnepr_operativ/119357",
+    "text": "🟢\nДніпровський район\n— відбій повітряної тривоги",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/103792",
+    "channel": "truexadnepr",
+    "post_id": 103792,
+    "published_at": "2026-12-09T00:23:53+00:00",
+    "url": "https://t.me/truexadnepr/103792",
+    "text": "Відбій тривоги\n✅",
+    "source_tier": "secondary"
   }
 ]
