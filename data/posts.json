@@ -5442,5 +5442,24 @@
     "url": "https://t.me/truexadnepr/103862",
     "text": "Дрон на Солоне.\nТруха\n⚡️\nДніпро\n|",
     "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/103863",
+    "channel": "truexadnepr",
+    "post_id": 103863,
+    "published_at": "2026-12-10T02:51:33+00:00",
+    "url": "https://t.me/truexadnepr/103863",
+    "text": "Дрон на Павлоград\n.\nТруха\n⚡️\nДніпро\n|",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/103864",
+    "channel": "truexadnepr",
+    "post_id": 103864,
+    "published_at": "2026-12-10T02:55:03+00:00",
+    "url": "https://t.me/truexadnepr/103864",
+    "text": "Чисто\n.\nТруха\n⚡️\nДніпро\n|",
+    "reply_to": "truexadnepr/103863",
+    "source_tier": "secondary"
   }
 ]
