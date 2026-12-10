@@ -1,59 +1,5 @@
 [
   {
-    "key": "dnepr_operativ/119229",
-    "channel": "dnepr_operativ",
-    "post_id": 119229,
-    "published_at": "2026-12-07T06:49:07+00:00",
-    "url": "https://t.me/dnepr_operativ/119229",
-    "text": "😞\nУ ДСНС показали наслідки атаки по багатоповерхівці у Кривому Розі\nНагадаємо\n, там загинула одна людина, ще шестеро зазнали поранень.\n❤\nInstagram\n🟥\n👇\n@dnepr_operativbot",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "dnepr_operativ/119235",
-    "channel": "dnepr_operativ",
-    "post_id": 119235,
-    "published_at": "2026-12-07T06:56:21+00:00",
-    "url": "https://t.me/dnepr_operativ/119235",
-    "text": "😳\nТо світла немає взагалі, то отака срань з напругою в мережі\nПідписники скаржаться на надто низьку напругу у своїх оселях. Цього не вистачає навіть щоб запустити базові прилади.\nБудьте обережні під час перебоїв напруги, щоб не спалити вашу техніку в щі.\n❤\nInstagram\n🟥\n👇\n@dnepr_operativbot",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "dnepr_operativ/119236",
-    "channel": "dnepr_operativ",
-    "post_id": 119236,
-    "published_at": "2026-12-07T06:57:20+00:00",
-    "url": "https://t.me/dnepr_operativ/119236",
-    "text": "🟢\nДніпровський район\n— відбій повітряної тривоги",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/103645",
-    "channel": "truexadnepr",
-    "post_id": 103645,
-    "published_at": "2026-12-07T06:58:29+00:00",
-    "url": "https://t.me/truexadnepr/103645",
-    "text": "🍻\nСьогодні – День товариша по чарці\n.\nТи знаєш, кого привітати\n🙂‍↕️\nТруха\n⚡️\nДніпро\n|",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "DniproCityOfficial/17191",
-    "channel": "DniproCityOfficial",
-    "post_id": 17191,
-    "published_at": "2026-12-07T06:58:57+00:00",
-    "url": "https://t.me/DniproCityOfficial/17191",
-    "text": "09:00. Зупинись. Згадай.",
-    "source_tier": "primary"
-  },
-  {
-    "key": "adm_dp/47001",
-    "channel": "adm_dp",
-    "post_id": 47001,
-    "published_at": "2026-12-07T07:00:10+00:00",
-    "url": "https://t.me/adm_dp/47001",
-    "text": "Загальнонаціональна хвилина мовчання. Вшануймо пам'ять тих, чию долю обірвав ворог. Тих, хто віддав життя за Україну!",
-    "source_tier": "primary"
-  },
-  {
     "key": "cek_info/4556",
     "channel": "cek_info",
     "post_id": 4556,
@@ -5313,6 +5259,42 @@
     "published_at": "2026-12-10T06:41:00+00:00",
     "url": "https://t.me/hyevuy_dnepr/104245",
     "text": "ДТП за участю трьох вантажівок\n➡\n️Надіслати інформацію",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "dsns_telegram/82856",
+    "channel": "dsns_telegram",
+    "post_id": 82856,
+    "published_at": "2026-12-10T06:55:35+00:00",
+    "url": "https://t.me/dsns_telegram/82856",
+    "text": "#Чернігів\n: тривають роботи з ліквідації наслідків масованої ворожої атаки\nСтаном на 08:00 відомо про 1 загиблу людину та 35 постраждалих, серед них 7 дітей.\nНа місці влучання у торговельний центр рятувальники продовжують розбирати пошкоджені конструкції.\nПсихологи ДСНС надали допомогу 27 людям.\n#Чернігів\nПсихологи ДСНС надали допомогу 27 людям.",
+    "source_tier": "primary"
+  },
+  {
+    "key": "DniproCityOfficial/17324",
+    "channel": "DniproCityOfficial",
+    "post_id": 17324,
+    "published_at": "2026-12-10T06:58:57+00:00",
+    "url": "https://t.me/DniproCityOfficial/17324",
+    "text": "09:00. Зупинись. Згадай.",
+    "source_tier": "primary"
+  },
+  {
+    "key": "adm_dp/47125",
+    "channel": "adm_dp",
+    "post_id": 47125,
+    "published_at": "2026-12-10T07:00:09+00:00",
+    "url": "https://t.me/adm_dp/47125",
+    "text": "Загальнонаціональна хвилина мовчання. Вшануймо пам'ять тих, чию долю обірвав ворог. Тих, хто віддав життя за Україну!",
+    "source_tier": "primary"
+  },
+  {
+    "key": "hyevuy_dnepr/104246",
+    "channel": "hyevuy_dnepr",
+    "post_id": 104246,
+    "published_at": "2026-12-10T07:02:30+00:00",
+    "url": "https://t.me/hyevuy_dnepr/104246",
+    "text": "Вночі пограбували кав’ярню «Centrumkawy» на вулиці Петра Калнишевського\nЗа словами власників, невідомі розбили скло, зламали захисні ролети, винесли касу, а також розбили та викрали банківський термінал. Все сталося під час комендантської години.\n➡\n️Надіслати інформацію",
     "source_tier": "secondary"
   }
 ]
