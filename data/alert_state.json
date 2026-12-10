@@ -32,7 +32,6 @@
     "dnipropetrovskaODA/33861",
     "dnipropetrovskaODA/33874",
     "dnipropetrovskaODA/33876",
-    "dsns_telegram/82675",
     "dsns_telegram/82714",
     "dsns_telegram/82813",
     "gunpvdp/38830",
@@ -43,15 +42,15 @@
     "gunpvdp/38889",
     "gunpvdp/38891"
   ],
-  "last_daily_report": "2026-12-09",
-  "last_alert_scan_at": "2026-12-10T06:03:02.590246+00:00",
+  "last_daily_report": "2026-12-10",
+  "last_alert_scan_at": "2026-12-10T06:18:02.544504+00:00",
   "pending_alert_keys": [],
   "last_daily_delivery": {
-    "date": "2026-12-09",
-    "report_sha256": "f85a17e8b9f28f923cc2b3532af276712cc3223403af03724ea55f1910283a11",
-    "run_id": "48241787395",
-    "confirmed_parts": 12,
-    "confirmed_at": "2026-12-09T06:13:11.645015+00:00"
+    "date": "2026-12-10",
+    "report_sha256": "36a8794e4f1b8abbc0c04747ab8c6bad67e2e4bb557778cb61d87360eed1d964",
+    "run_id": "48486036209",
+    "confirmed_parts": 9,
+    "confirmed_at": "2026-12-10T06:18:09.525784+00:00"
   },
   "daily_report_block_notice": "2026-10-26"
 }
