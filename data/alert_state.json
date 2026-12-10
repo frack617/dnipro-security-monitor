@@ -9,7 +9,6 @@
     "SBUkr/19241",
     "SBUkr/19244",
     "SBUkr/19252",
-    "adm_dp/47000",
     "adm_dp/47003",
     "adm_dp/47018",
     "adm_dp/47031",
@@ -43,7 +42,7 @@
     "gunpvdp/38891"
   ],
   "last_daily_report": "2026-12-10",
-  "last_alert_scan_at": "2026-12-10T06:18:02.544504+00:00",
+  "last_alert_scan_at": "2026-12-10T06:47:53.321504+00:00",
   "pending_alert_keys": [],
   "last_daily_delivery": {
     "date": "2026-12-10",
