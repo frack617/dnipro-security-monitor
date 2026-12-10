@@ -1,59 +1,5 @@
 [
   {
-    "key": "truexadnepr/103661",
-    "channel": "truexadnepr",
-    "post_id": 103661,
-    "published_at": "2026-12-07T11:28:19+00:00",
-    "url": "https://t.me/truexadnepr/103661",
-    "text": "Задимлення видно після вибухів у Камʼянському,\n– ЗМІ.\nМісто весь ранок атакують реактивні БпЛА.\nUPD 13:28:\nВідбій.\nТруха\n⚡️\nДніпро\n|",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "dnepr_operativ/119246",
-    "channel": "dnepr_operativ",
-    "post_id": 119246,
-    "published_at": "2026-12-07T11:28:32+00:00",
-    "url": "https://t.me/dnepr_operativ/119246",
-    "text": "🟢\nДніпровський район\n— відбій повітряної тривоги",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "hyevuy_dnepr/104193",
-    "channel": "hyevuy_dnepr",
-    "post_id": 104193,
-    "published_at": "2026-12-07T11:35:09+00:00",
-    "url": "https://t.me/hyevuy_dnepr/104193",
-    "text": "Любитель солодкого прихопив 1 кг Nutella, але платити за нього не став\n😁\n➡\n️Надіслати інформацію",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "dnepr_operativ/119247",
-    "channel": "dnepr_operativ",
-    "post_id": 119247,
-    "published_at": "2026-12-07T11:47:09+00:00",
-    "url": "https://t.me/dnepr_operativ/119247",
-    "text": "🔴\nДніпровський район\n— повітряна тривога, червоний рівень",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/103664",
-    "channel": "truexadnepr",
-    "post_id": 103664,
-    "published_at": "2026-12-07T11:47:36+00:00",
-    "url": "https://t.me/truexadnepr/103664",
-    "text": "Реактив на Самар. Попередньо, курсом на Камʼянське.\nТруха\n⚡️\nДніпро\n|",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "dnepr_operativ/119248",
-    "channel": "dnepr_operativ",
-    "post_id": 119248,
-    "published_at": "2026-12-07T11:49:45+00:00",
-    "url": "https://t.me/dnepr_operativ/119248",
-    "text": "😨\n🔵\nУ Telegram виявлена нова вразливість:\nхакери можуть зламати ваш акаунт через звичайне голосове повідомлення\nЧерез вразливість під час відтворення аудіо хакери можуть запускати шкідливий код і отримати доступ до пристрою.\n❗️\nНе відкривайте підозрілі голосові від незнайомців. Перешліть це повідомлення друзям, щоб попередити їх про небезпеку.\n❤\nInstagram\n🟥\n👇\n@dnepr_operativbot",
-    "source_tier": "secondary"
-  },
-  {
     "key": "hyevuy_dnepr/104194",
     "channel": "hyevuy_dnepr",
     "post_id": 104194,
@@ -5278,5 +5224,23 @@
     "url": "https://t.me/dsns_telegram/82891",
     "text": "З відключеннями світла кожен перехід дороги може бути небезпечним. Адже у деяких місцях часом не працюють і світлофори\n☝️\nНагадайте собі та дітям, як правильно діяти, коли ви на переході та ще й у темний час доби.\nПрості поради та використання флікерів допоможуть всім безпечно дістатися на протилежний бік вулиці.\n🆘\nСайт\n•\nFb\n•\nX\n•\nIG\n•\nYT\n•\nTT",
     "source_tier": "primary"
+  },
+  {
+    "key": "truexadnepr/103884",
+    "channel": "truexadnepr",
+    "post_id": 103884,
+    "published_at": "2026-12-10T11:27:40+00:00",
+    "url": "https://t.me/truexadnepr/103884",
+    "text": "⚠️\nТуман та ожеледицю прогнозують у Дніпрі та області.\nВранці та до обіду 11 грудня\nвидимість\nчерез туман становитиме 200-500 метрів. З 11 до 13 грудня на дорогах області збережеться ожеледиця.\nТруха\n⚡️\nДніпро\n|",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "dnepr_operativ/119436",
+    "channel": "dnepr_operativ",
+    "post_id": 119436,
+    "published_at": "2026-12-10T11:30:25+00:00",
+    "url": "https://t.me/dnepr_operativ/119436",
+    "text": "💥\nУ Кривому Розі ворожий БпЛА атакував об’єкт інфраструктури.\nНа місці атаки проводять аварійно-рятувальну операцію.\n❤\nInstagram\n🟥\n👇\n@dnepr_operativbot",
+    "source_tier": "secondary"
   }
 ]
