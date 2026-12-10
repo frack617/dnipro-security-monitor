@@ -5222,5 +5222,50 @@
     "url": "https://t.me/cek_info/4582",
     "text": "📢\nПовідомляємо про зміни в ГПВ 11 ГРУДНЯ, за розпорядженням диспетчерського центру НЕК \"Укренерго\" з 00:00 до 06:00 додатково застосовується відлючення черги 2.1 та 2.2\n‼️",
     "source_tier": "primary"
+  },
+  {
+    "key": "cek_info/4583",
+    "channel": "cek_info",
+    "post_id": 4583,
+    "published_at": "2026-12-10T22:18:50+00:00",
+    "url": "https://t.me/cek_info/4583",
+    "text": "📢\nШановні споживачі м.Дніпро\n‼️\nЗа командою диспетчерського центру НЕК \"Укренерго\" застосовуються ЕКСТРЕНІ АВАРІЙНІ ВІДКЛЮЧЕННЯ\n‼️\nГРАФІКИ ПОГОДИННИХ ВІДКЛЮЧЕНЬ не діють\n‼️",
+    "source_tier": "primary"
+  },
+  {
+    "key": "cek_info/4584",
+    "channel": "cek_info",
+    "post_id": 4584,
+    "published_at": "2026-12-10T22:22:03+00:00",
+    "url": "https://t.me/cek_info/4584",
+    "text": "📢\nПовідомляємо про зміни в ГПВ 11 ГРУДНЯ, за розпорядженням диспетчерського центру НЕК \"Укренерго\" з 00:11 додатково застосовується відлючення черги 3.1 та 3.2\n‼️",
+    "source_tier": "primary"
+  },
+  {
+    "key": "truexadnepr/103928",
+    "channel": "truexadnepr",
+    "post_id": 103928,
+    "published_at": "2026-12-10T22:22:59+00:00",
+    "url": "https://t.me/truexadnepr/103928",
+    "text": "Екстрені відключення введені у Дніпрі\n, – ЦЕК.\nТруха\n⚡️\nДніпро\n|",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "dnepr_operativ/119481",
+    "channel": "dnepr_operativ",
+    "post_id": 119481,
+    "published_at": "2026-12-10T22:33:57+00:00",
+    "url": "https://t.me/dnepr_operativ/119481",
+    "text": "🟢\nДніпровський район\n— відбій повітряної тривоги",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/103929",
+    "channel": "truexadnepr",
+    "post_id": 103929,
+    "published_at": "2026-12-10T22:34:33+00:00",
+    "url": "https://t.me/truexadnepr/103929",
+    "text": "Відбій\n✅",
+    "source_tier": "secondary"
   }
 ]
