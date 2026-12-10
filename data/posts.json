@@ -1,24 +1,5 @@
 [
   {
-    "key": "truexadnepr/103633",
-    "channel": "truexadnepr",
-    "post_id": 103633,
-    "published_at": "2026-12-07T03:22:15+00:00",
-    "url": "https://t.me/truexadnepr/103633",
-    "text": "Дрон на Дніпро\n.\nТруха\n⚡️\nДніпро\n|",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/103634",
-    "channel": "truexadnepr",
-    "post_id": 103634,
-    "published_at": "2026-12-07T03:33:08+00:00",
-    "url": "https://t.me/truexadnepr/103634",
-    "text": "Чисто\n.\nUPD 06:01\n: відбій.\nТруха\n⚡️\nДніпро\n|",
-    "reply_to": "truexadnepr/103633",
-    "source_tier": "secondary"
-  },
-  {
     "key": "dnepr_operativ/119222",
     "channel": "dnepr_operativ",
     "post_id": 119222,
@@ -5460,6 +5441,15 @@
     "url": "https://t.me/truexadnepr/103864",
     "text": "Чисто\n.\nТруха\n⚡️\nДніпро\n|",
     "reply_to": "truexadnepr/103863",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "dnepr_operativ/119412",
+    "channel": "dnepr_operativ",
+    "post_id": 119412,
+    "published_at": "2026-12-10T03:09:03+00:00",
+    "url": "https://t.me/dnepr_operativ/119412",
+    "text": "🟢\nДніпровський район\n— відбій повітряної тривоги",
     "source_tier": "secondary"
   }
 ]
