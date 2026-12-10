@@ -5433,5 +5433,32 @@
     "url": "https://t.me/dnepr_operativ/119410",
     "text": "🟢\nДніпровський район\n— відбій повітряної тривоги",
     "source_tier": "secondary"
+  },
+  {
+    "key": "dnepr_operativ/119411",
+    "channel": "dnepr_operativ",
+    "post_id": 119411,
+    "published_at": "2026-12-10T01:41:51+00:00",
+    "url": "https://t.me/dnepr_operativ/119411",
+    "text": "🟡\nДніпровський район\n— повітряна тривога, жовтий рівень",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/103861",
+    "channel": "truexadnepr",
+    "post_id": 103861,
+    "published_at": "2026-12-10T01:41:52+00:00",
+    "url": "https://t.me/truexadnepr/103861",
+    "text": "❗️\nТРИВОГА\nМапа з рухом цілей для міста та області тут\n👉\n[ ЗАВАНТАЖИТИ КАРТУ ]",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/103862",
+    "channel": "truexadnepr",
+    "post_id": 103862,
+    "published_at": "2026-12-10T01:45:44+00:00",
+    "url": "https://t.me/truexadnepr/103862",
+    "text": "Дрон на Солоне.\nТруха\n⚡️\nДніпро\n|",
+    "source_tier": "secondary"
   }
 ]
