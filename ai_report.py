@@ -418,7 +418,7 @@ def validate_report(text, end_date_label, linked_locations=(), posts=None):
         and re.search(weather_pattern, section_11.group(1), re.IGNORECASE)
         and re.search(weather_pattern, section_31.group(1), re.IGNORECASE)
     ):
-        problems.append("weather duplicated in sections 1.1 and 1.4")
+        problems.append("weather duplicated in sections 1.1 and 3.1")
     section_23 = re.search(r"(?ms)^2\.3\.\s+(.*?)(?=^3\.1\.)", stripped)
     if section_23:
         section_23_text = section_23.group(1)

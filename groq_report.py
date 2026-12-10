@@ -107,8 +107,7 @@ An alert and its later culture-centre summary are one episode; publication clock
 do not establish a separate attack.
 Do not label an unspecified critical-infrastructure attack as night/evening.
 1.1 is a short regional overview without attack counts or detailed repeated consequences.
-Put secondary weather and electricity schedules ONLY in 1.4. Describe expired schedules
-in past tense. Warnings published before 08:00 but valid later today remain future risks.
+Put weather and electricity only in 1.1 when they have direct safety/humanitarian value.
 Keep latest power schedules, summarize restrictions rather than listing all queues.
 Don't invent queue ranges such as 1.1-2.2 from a list of separate queue numbers.
 Current transport restrictions stay current unless a source explicitly ends them.
@@ -126,9 +125,9 @@ Return ONLY a JSON object with EXACTLY six keys:
 Values: Ukrainian content, no section numbers/category captions; 2.1 may have
 source-backed place headings and paragraphs.
 The program supplies category captions, greeting, dates and closing. Do not add them.
-Category mapping (instructions, NOT output captions): overview=1.1; roads and transport=1.2;
-announced blasting ONLY=1.3; power/water, weather, non-attack accidents=1.4;
-attacks by location and episode=2.1; illegal weapons=2.2; bomb threats=2.3; discovered UXO=2.4.
+Category mapping (instructions, NOT output captions): overview=1.1; attacks by location and episode=1.2;
+illegal weapons/resonant police operations=2.1; bomb threats=2.2; discovered UXO=2.3;
+military-risk transport/roads and attack-related practical consequences=3.1.
 Empty sections: 'У перевірених джерелах повідомлень за звітний період не виявлено.'
 All values must be Ukrainian, no English labels or Markdown fences.
 Unavailable sources: {len(failed_sources)}; count in 1.1 if nonzero.
@@ -147,7 +146,7 @@ def render_groq_sections(text, start_label, end_label, checked_label):
     sections = json.loads(text)
     expected = {"1.1", "1.2", "2.1", "2.2", "2.3", "3.1"}
     if not isinstance(sections, dict) or set(sections) != expected:
-        raise ValueError("Groq JSON must contain exactly eight section keys")
+        raise ValueError("Groq JSON must contain exactly six section keys")
     paragraphs = {}
     for key, value in sections.items():
         if not isinstance(value, str) or not value.strip():
