@@ -1,23 +1,5 @@
 [
   {
-    "key": "dnepr_operativ/119355",
-    "channel": "dnepr_operativ",
-    "post_id": 119355,
-    "published_at": "2026-12-08T23:26:39+00:00",
-    "url": "https://t.me/dnepr_operativ/119355",
-    "text": "🟢\nДніпровський район\n— відбій повітряної тривоги",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/103787",
-    "channel": "truexadnepr",
-    "post_id": 103787,
-    "published_at": "2026-12-08T23:26:53+00:00",
-    "url": "https://t.me/truexadnepr/103787",
-    "text": "Відбій тривоги\n✅",
-    "source_tier": "secondary"
-  },
-  {
     "key": "dnepr_operativ/119356",
     "channel": "dnepr_operativ",
     "post_id": 119356,
@@ -6066,5 +6048,41 @@
     "url": "https://t.me/cek_info/4595",
     "text": "📢\nШановні споживачі м.Дніпро!\nПовідомляємо, що за командою диспетчерського центру НЕК \"Укренерго\" скасовуються ЕКСТРЕНІ АВАРІЙНІ ВІДКЛЮЧЕННЯ\n‼️\nПовертаємося до ГРАФІКІВ ПОГОДИННИХ ВІДКЛЮЧЕНЬ\n‼️",
     "source_tier": "primary"
+  },
+  {
+    "key": "cek_info/4596",
+    "channel": "cek_info",
+    "post_id": 4596,
+    "published_at": "2026-12-11T23:16:09+00:00",
+    "url": "https://t.me/cek_info/4596",
+    "text": "📢\nШановні споживачі м.Павлоград!\nПовідомляємо, що за командою диспетчерського центру НЕК \"Укренерго\" скасовуються ЕКСТРЕНІ АВАРІЙНІ ВІДКЛЮЧЕННЯ\n‼️\nПовертаємося до ГРАФІКІВ ПОГОДИННИХ ВІДКЛЮЧЕНЬ\n‼️",
+    "source_tier": "primary"
+  },
+  {
+    "key": "truexadnepr/104037",
+    "channel": "truexadnepr",
+    "post_id": 104037,
+    "published_at": "2026-12-11T23:28:31+00:00",
+    "url": "https://t.me/truexadnepr/104037",
+    "text": "Реактивний БпЛА курсом на Синельникове.\nТруха\n⚡️\nДніпро\n|",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "dnepr_operativ/119571",
+    "channel": "dnepr_operativ",
+    "post_id": 119571,
+    "published_at": "2026-12-11T23:30:48+00:00",
+    "url": "https://t.me/dnepr_operativ/119571",
+    "text": "🔴\nДніпровський район\n— повітряна тривога, червоний рівень",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/104038",
+    "channel": "truexadnepr",
+    "post_id": 104038,
+    "published_at": "2026-12-11T23:30:52+00:00",
+    "url": "https://t.me/truexadnepr/104038",
+    "text": "ПОВІТРЯНА ТРИВОГА\n📍\nВідкривайте онлайн мапу польоту БпЛА та ракет для Дніпра та області\n👇\n[ ВІДКРИТИ МАПУ ]",
+    "source_tier": "secondary"
   }
 ]
