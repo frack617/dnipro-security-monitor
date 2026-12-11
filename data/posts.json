@@ -5429,5 +5429,23 @@
     "text": "Попередньо, влучання в житловий будинок.\nОчікуємо на офіційну інформацію.\nТруха\n⚡️\nДніпро\n|",
     "reply_to": "truexadnepr/103949",
     "source_tier": "secondary"
+  },
+  {
+    "key": "dnepr_operativ/119498",
+    "channel": "dnepr_operativ",
+    "post_id": 119498,
+    "published_at": "2026-12-11T02:48:02+00:00",
+    "url": "https://t.me/dnepr_operativ/119498",
+    "text": "🟡\nДніпровський район\n— повітряна тривога, жовтий рівень",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/103952",
+    "channel": "truexadnepr",
+    "post_id": 103952,
+    "published_at": "2026-12-11T02:48:11+00:00",
+    "url": "https://t.me/truexadnepr/103952",
+    "text": "ПОВІТРЯНА ТРИВОГА\n📍\nВідкривайте онлайн мапу польоту БпЛА та ракет для Дніпра та області\n👇\n[ ВІДКРИТИ МАПУ ]",
+    "source_tier": "secondary"
   }
 ]
