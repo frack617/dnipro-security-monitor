@@ -42,15 +42,15 @@
     "gunpvdp/38889",
     "gunpvdp/38891"
   ],
-  "last_daily_report": "2026-12-10",
-  "last_alert_scan_at": "2026-12-11T06:03:03.361744+00:00",
+  "last_daily_report": "2026-12-11",
+  "last_alert_scan_at": "2026-12-11T06:18:08.916761+00:00",
   "pending_alert_keys": [],
   "last_daily_delivery": {
-    "date": "2026-12-10",
-    "report_sha256": "36a8794e4f1b8abbc0c04747ab8c6bad67e2e4bb557778cb61d87360eed1d964",
-    "run_id": "48486036209",
+    "date": "2026-12-11",
+    "report_sha256": "a8ab0e9b7c22fca7bdbcba2d7c9501007eaf5ab76442127d48df2a4e4487ed24",
+    "run_id": "48727020472",
     "confirmed_parts": 9,
-    "confirmed_at": "2026-12-10T06:18:09.525784+00:00"
+    "confirmed_at": "2026-12-11T06:18:19.518187+00:00"
   },
   "daily_report_block_notice": "2026-10-26"
 }
