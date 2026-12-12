@@ -1,32 +1,5 @@
 [
   {
-    "key": "dnepr_operativ/119356",
-    "channel": "dnepr_operativ",
-    "post_id": 119356,
-    "published_at": "2026-12-08T23:58:11+00:00",
-    "url": "https://t.me/dnepr_operativ/119356",
-    "text": "🔴\nДніпровський район\n— повітряна тривога, червоний рівень",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/103789",
-    "channel": "truexadnepr",
-    "post_id": 103789,
-    "published_at": "2026-12-08T23:58:25+00:00",
-    "url": "https://t.me/truexadnepr/103789",
-    "text": "Реактивний БпЛА курсом на Магдалинівку.\nТруха\n⚡️\nДніпро\n|",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/103790",
-    "channel": "truexadnepr",
-    "post_id": 103790,
-    "published_at": "2026-12-09T00:03:12+00:00",
-    "url": "https://t.me/truexadnepr/103790",
-    "text": "1 реактивний БпЛА на Верхньодніпровськ.\nТруха\n⚡️\nДніпро\n|",
-    "source_tier": "secondary"
-  },
-  {
     "key": "truexadnepr/103791",
     "channel": "truexadnepr",
     "post_id": 103791,
@@ -6083,6 +6056,24 @@
     "published_at": "2026-12-11T23:30:52+00:00",
     "url": "https://t.me/truexadnepr/104038",
     "text": "ПОВІТРЯНА ТРИВОГА\n📍\nВідкривайте онлайн мапу польоту БпЛА та ракет для Дніпра та області\n👇\n[ ВІДКРИТИ МАПУ ]",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/104039",
+    "channel": "truexadnepr",
+    "post_id": 104039,
+    "published_at": "2026-12-11T23:42:02+00:00",
+    "url": "https://t.me/truexadnepr/104039",
+    "text": "Реактив на Кам'янське.\nТруха\n⚡️\nДніпро\n|",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/104040",
+    "channel": "truexadnepr",
+    "post_id": 104040,
+    "published_at": "2026-12-11T23:48:01+00:00",
+    "url": "https://t.me/truexadnepr/104040",
+    "text": "По 1 реактивному БпЛА на Кам’янське та Зеленодольськ.\nТруха\n⚡️\nДніпро\n|",
     "source_tier": "secondary"
   }
 ]
