@@ -1,23 +1,5 @@
 [
   {
-    "key": "dnepr_operativ/119361",
-    "channel": "dnepr_operativ",
-    "post_id": 119361,
-    "published_at": "2026-12-09T04:26:31+00:00",
-    "url": "https://t.me/dnepr_operativ/119361",
-    "text": "🟢\nДніпровський район\n— відбій повітряної тривоги",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "DniproCityOfficial/17268",
-    "channel": "DniproCityOfficial",
-    "post_id": 17268,
-    "published_at": "2026-12-09T04:44:01+00:00",
-    "url": "https://t.me/DniproCityOfficial/17268",
-    "text": "РАНОК У ДНІПРІ\n🏙\nЗа прогнозами синоптиків\nочікується мінлива хмарність, сніг.\nТемпература повітря протягом дня\nвід -3° до +1°.\nСхід сонця відбудеться о 07:17, а захід — о 15:45.\nТривалість дня –\n08 год. 27 хв.",
-    "source_tier": "primary"
-  },
-  {
     "key": "DniproCityOfficial/17269",
     "channel": "DniproCityOfficial",
     "post_id": 17269,
@@ -6172,7 +6154,7 @@
     "post_id": 104059,
     "published_at": "2026-12-12T04:07:43+00:00",
     "url": "https://t.me/truexadnepr/104059",
-    "text": "Реактивний БпЛА на Пʼятихатки.\nТруха\n⚡️\nДніпро\n|",
+    "text": "Реактивний БпЛА на Пʼятихатки.\nUPD 06:20:\nвідбій.\nТруха\n⚡️\nДніпро\n|",
     "source_tier": "secondary"
   },
   {
@@ -6183,5 +6165,23 @@
     "url": "https://t.me/dnepr_operativ/119582",
     "text": "🟢\nДніпровський район\n— відбій повітряної тривоги",
     "source_tier": "secondary"
+  },
+  {
+    "key": "dnepr_operativ/119583",
+    "channel": "dnepr_operativ",
+    "post_id": 119583,
+    "published_at": "2026-12-12T04:29:17+00:00",
+    "url": "https://t.me/dnepr_operativ/119583",
+    "text": "❗️\nДніпро з самого ранку прокинувся під звуки вибухів.\nФіксуються як влучання, так і збиття повітряних цілей.\n❤\nInstagram\n🟥\n👇\n@dnepr_operativbot",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "DniproCityOfficial/17424",
+    "channel": "DniproCityOfficial",
+    "post_id": 17424,
+    "published_at": "2026-12-12T04:46:01+00:00",
+    "url": "https://t.me/DniproCityOfficial/17424",
+    "text": "РАНОК У ДНІПРІ\n🏙\nЗа прогнозами синоптиків очікується\nхмарна погода, без істотних опадів.\nТемпература повітря протягом дня\nвід -2° до +2°.\nСхід сонця відбудеться о 07:20, а захід очікується о 15:44.\nТривалість дня –\n08 год. 24 хв.",
+    "source_tier": "primary"
   }
 ]
