@@ -235,7 +235,7 @@ def save_debug(path, data, api_key):
 def correction_prompt(posts, start_label, end_label, failed_sources, raw_text, error):
     from ai_report import repair_actions
     actions = ("Correct the rejected JSON using original evidence. Return only the same "
-               "eight-key JSON object. Keep correct facts.\n" + repair_actions(error))
+               "six-key JSON object. Keep correct facts.\n" + repair_actions(error))
     with_draft = actions + "\nREJECTED JSON (not evidence):\n" + raw_text
     candidate = build_compact_prompt(posts, start_label, end_label, failed_sources, with_draft)
     # Omitting a previous draft is allowed; original source facts are never cut.
