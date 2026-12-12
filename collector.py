@@ -598,16 +598,16 @@ def classify_post(post):
     if is_background_notice(text):
         return None
     if contains_any(text, MINING_TERMS):
-        return "2.2"
+        return "2.3"
     from brief_policy import weapons_excerpt
     if weapons_excerpt(text) and contains_any(text, ENFORCEMENT_TERMS):
-        return "2.1"
+        return "2.2"
     if contains_any(text, UXO_TERMS) and contains_any(text, DISCOVERY_TERMS):
-        return "2.3"
+        return "2.4"
     if contains_any(text, NON_WEAPON_CRIME_TERMS):
         return None
     if contains_any(text, WEAPON_TERMS) and contains_any(text, ENFORCEMENT_TERMS):
-        return "2.1"
+        return "2.2"
     if contains_any(text, ATTACK_TERMS):
         return "2.1"
     if contains_any(text, BLAST_WORK_TERMS):
@@ -616,7 +616,7 @@ def classify_post(post):
     if contains_any(text, ROAD_TERMS) or has_stopped_route(text) or restored_routes(text):
         return "1.2"
     if contains_any(text, SERVICE_TERMS) or is_power_queue_change(post):
-        return "1.1"
+        return "1.4"
     return None
 
 
@@ -652,7 +652,7 @@ def practical_note(section, posts):
     if not posts:
         return ""
     combined_text = " ".join(post.get("text", "").lower() for post in posts)
-    if section == "1.1":
+    if section == "1.4":
         practical = []
         if contains_any(combined_text, ("туман", "видимість", "ожелед")):
             practical.append(
@@ -710,7 +710,7 @@ def build_morning_report(posts, statuses, checked_at, *, brief=False):
     from fallback_report import build_sections
     start_local, end_local, start_utc, end_utc = completed_report_window(checked_at)
     report_posts = report_window_posts(posts, checked_at)
-    groups = {key: [] for key in ("1.1", "1.2", "2.1", "2.2", "2.3", "3.1")}
+    groups = {key: [] for key in ("1.2", "1.3", "1.4", "2.1", "2.2", "2.3", "2.4")}
     for post in sorted(report_posts, key=lambda item: item["published_at"]):
         category = classify_post(post)
         if category and not is_historical_context(post, start_local):
