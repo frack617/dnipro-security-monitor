@@ -1,14 +1,5 @@
 [
   {
-    "key": "truexadnepr/103802",
-    "channel": "truexadnepr",
-    "post_id": 103802,
-    "published_at": "2026-12-09T03:48:43+00:00",
-    "url": "https://t.me/truexadnepr/103802",
-    "text": "Реактивний БпЛА курсом на Павлоград.\nUPD 06:19:\nдорозвідка.\nUPD 06:27:\nвідбій.\nТруха\n⚡️\nДніпро\n|",
-    "source_tier": "secondary"
-  },
-  {
     "key": "dnepr_operativ/119361",
     "channel": "dnepr_operativ",
     "post_id": 119361,
@@ -6173,6 +6164,24 @@
     "published_at": "2026-12-12T03:43:49+00:00",
     "url": "https://t.me/truexadnepr/104058",
     "text": "Реактив в бік Криничок.\nТруха\n⚡️\nДніпро\n|",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/104059",
+    "channel": "truexadnepr",
+    "post_id": 104059,
+    "published_at": "2026-12-12T04:07:43+00:00",
+    "url": "https://t.me/truexadnepr/104059",
+    "text": "Реактивний БпЛА на Пʼятихатки.\nТруха\n⚡️\nДніпро\n|",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "dnepr_operativ/119582",
+    "channel": "dnepr_operativ",
+    "post_id": 119582,
+    "published_at": "2026-12-12T04:16:32+00:00",
+    "url": "https://t.me/dnepr_operativ/119582",
+    "text": "🟢\nДніпровський район\n— відбій повітряної тривоги",
     "source_tier": "secondary"
   }
 ]
