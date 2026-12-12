@@ -1,68 +1,5 @@
 [
   {
-    "key": "DniproCityOfficial/17282",
-    "channel": "DniproCityOfficial",
-    "post_id": 17282,
-    "published_at": "2026-12-09T08:46:45+00:00",
-    "url": "https://t.me/DniproCityOfficial/17282",
-    "text": "✅\nВІДНОВЛЕННЯ РУХУ\n✅\n❕\nВідновлено рух тролейбуса 16,19,21 м-тів за звичними маршрутами.\nℹ️\nІнформує департамент транспорту та транспортної інфраструктури мерії Дніпра.",
-    "source_tier": "primary"
-  },
-  {
-    "key": "truexadnepr/103809",
-    "channel": "truexadnepr",
-    "post_id": 103809,
-    "published_at": "2026-12-09T08:53:11+00:00",
-    "url": "https://t.me/truexadnepr/103809",
-    "text": "Швидкісні цілі південніше Шахтарського.\nЗагроза для Павлограда.\nТруха\n⚡️\nДніпро\n|",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "dnepr_operativ/119377",
-    "channel": "dnepr_operativ",
-    "post_id": 119377,
-    "published_at": "2026-12-09T08:58:05+00:00",
-    "url": "https://t.me/dnepr_operativ/119377",
-    "text": "🔴\nДніпровський район\n— повітряна тривога, червоний рівень",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/103810",
-    "channel": "truexadnepr",
-    "post_id": 103810,
-    "published_at": "2026-12-09T08:58:12+00:00",
-    "url": "https://t.me/truexadnepr/103810",
-    "text": "❗️\nТРИВОГА\nМапа з рухом цілей для міста та області тут\n👉\n[ ЗАВАНТАЖИТИ КАРТУ ]",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/103811",
-    "channel": "truexadnepr",
-    "post_id": 103811,
-    "published_at": "2026-12-09T09:04:11+00:00",
-    "url": "https://t.me/truexadnepr/103811",
-    "text": "2 КАБи на Павлоград.\nТруха\n⚡️\nДніпро\n|",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/103812",
-    "channel": "truexadnepr",
-    "post_id": 103812,
-    "published_at": "2026-12-09T09:04:29+00:00",
-    "url": "https://t.me/truexadnepr/103812",
-    "text": "Ракета на Камʼянське.\nТруха\n⚡️\nДніпро\n|",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/103813",
-    "channel": "truexadnepr",
-    "post_id": 103813,
-    "published_at": "2026-12-09T09:08:38+00:00",
-    "url": "https://t.me/truexadnepr/103813",
-    "text": "[Медіа без тексту]",
-    "source_tier": "secondary"
-  },
-  {
     "key": "hyevuy_dnepr/104230",
     "channel": "hyevuy_dnepr",
     "post_id": 104230,
@@ -6486,6 +6423,34 @@
     "published_at": "2026-12-12T08:30:24+00:00",
     "url": "https://t.me/hyevuy_dnepr/104305",
     "text": "Кількість постраждалих внаслідок удару безпілотника по парковці у Дніпрі зросла до трьох людей\n47-річна жінка перебуває у важкому стані. Також травми отримали двоє чоловіків 40 та 60 років. Вогнем знищено чотири вантажівки.\n➡\n️",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "hyevuy_dnepr/104306",
+    "channel": "hyevuy_dnepr",
+    "post_id": 104306,
+    "published_at": "2026-12-12T08:52:21+00:00",
+    "url": "https://t.me/hyevuy_dnepr/104306",
+    "text": "Внаслідок ранкової атаки БпЛА пошкоджено стадіон «Дніпро-Арена»\n➡\n️Надіслати інформацію",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "dsns_telegram/83088",
+    "channel": "dsns_telegram",
+    "post_id": 83088,
+    "published_at": "2026-12-12T09:00:59+00:00",
+    "url": "https://t.me/dsns_telegram/83088",
+    "text": "Головні події тижня\n04.12 – 11.12.2026\nросійські війська вдарили по ТЦ у Чернігові: є загиблі та постраждалі\nЧернівці: вночі російські війська завдали масованого удару по місту, постраждала 1 людина\nДонеччина: російський FPV-дрон атакував рятувальників\nросійські війська цілеспрямовано вдарили по муніципальному автобусу в Запоріжжі: є багато загиблих, — Володимир Зеленський\n12 Пунктів надання допомоги розгорнула ДСНС у 4 областях України\nУ ДСНС України відбулася зустріч із представниками Посольства Швейцарії\nДСНС та ООН Жінки обговорили продовження співпраці у сфері гендерної рівності та розмінування\nГотуємося до свят безпечно: у святковий період від пожеж у житлі щодня гине в середньому 8 людей\nДСНС здобула 8 нагород Effie Awards Ukraine 2026 за спецпроєкт з мінної безпеки",
+    "source_tier": "primary"
+  },
+  {
+    "key": "dnepr_operativ/119609",
+    "channel": "dnepr_operativ",
+    "post_id": 119609,
+    "published_at": "2026-12-12T09:07:15+00:00",
+    "url": "https://t.me/dnepr_operativ/119609",
+    "text": "🔴\nНа вулиці Шевченка працюють ДСНС, поліція та комунальники\n. Попередньо, на дах будинку впав «шахед».\nІнцидент стався близько 03:40. Рух вулицею перекрито.\n❤\nInstagram\n🟥\n👇\n@dnepr_operativbot",
+    "reply_to": "dnepr_operativ/119587",
     "source_tier": "secondary"
   }
 ]
