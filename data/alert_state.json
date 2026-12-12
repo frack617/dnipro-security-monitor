@@ -3,6 +3,7 @@
   "alerted_keys": [
     "DniproCityOfficial/17364",
     "DniproCityOfficial/17377",
+    "DniproCityOfficial/17434",
     "SBUkr/19252",
     "adm_dp/47121",
     "adm_dp/47124",
@@ -54,7 +55,9 @@
   ],
   "last_daily_report": "2026-12-12",
   "last_alert_scan_at": "2026-12-12T09:42:51.118333+00:00",
-  "pending_alert_keys": [],
+  "pending_alert_keys": [
+    "DniproCityOfficial/17443"
+  ],
   "last_daily_delivery": {
     "date": "2026-12-12",
     "report_sha256": "2e97501844fd2c094aabdfd35af903b309b7b52cb55b1ffc658f9ff7147241db",
