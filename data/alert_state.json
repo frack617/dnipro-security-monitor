@@ -47,14 +47,13 @@
     "dsns_telegram/82940",
     "dsns_telegram/82960",
     "dsns_telegram/83081",
-    "gunpvdp/38888",
     "gunpvdp/38889",
     "gunpvdp/38891",
     "gunpvdp/38905",
     "gunpvdp/38955"
   ],
   "last_daily_report": "2026-12-12",
-  "last_alert_scan_at": "2026-12-12T17:12:48.607484+00:00",
+  "last_alert_scan_at": "2026-12-12T17:42:47.245071+00:00",
   "pending_alert_keys": [],
   "last_daily_delivery": {
     "date": "2026-12-12",
