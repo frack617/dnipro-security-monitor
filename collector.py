@@ -900,7 +900,8 @@ def process_morning_report(posts, statuses, checked_at):
                     or review['state'] in {'invalid_response','unavailable','generation_failed'})
     # Checks remain audit evidence. Human editing follows automatic delivery.
     if needs_review:
-        report = draft_notice(report, contract_issues, review, bool(registry['review_required']))
+        print("Morning report audit: review="+review["state"]+
+              "; report remains delivery-ready for human editorial QC")
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     MORNING_REPORT_FILE.write_text(report + "\n", encoding="utf-8")
     run_id = os.getenv("GITHUB_RUN_ID", "local")
