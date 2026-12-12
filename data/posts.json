@@ -1,32 +1,5 @@
 [
   {
-    "key": "dnepr_operativ/119367",
-    "channel": "dnepr_operativ",
-    "post_id": 119367,
-    "published_at": "2026-12-09T05:50:02+00:00",
-    "url": "https://t.me/dnepr_operativ/119367",
-    "text": "🟢\nДніпровський район\n— відбій повітряної тривоги",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/103805",
-    "channel": "truexadnepr",
-    "post_id": 103805,
-    "published_at": "2026-12-09T05:50:42+00:00",
-    "url": "https://t.me/truexadnepr/103805",
-    "text": "Відбій тривоги\n✅",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "dnepr_operativ/119368",
-    "channel": "dnepr_operativ",
-    "post_id": 119368,
-    "published_at": "2026-12-09T05:54:29+00:00",
-    "url": "https://t.me/dnepr_operativ/119368",
-    "text": "⚡️\n‼️\nЕкстрені відключення світла запровадили у Дніпрі, Нікополі, Марганці, частині Дніпровського та Самарівського районів.\n❤\nInstagram\n🟥\n👇\n@dnepr_operativbot",
-    "source_tier": "secondary"
-  },
-  {
     "key": "dnepr_operativ/119369",
     "channel": "dnepr_operativ",
     "post_id": 119369,
@@ -6328,6 +6301,33 @@
     "published_at": "2026-12-12T05:38:49+00:00",
     "url": "https://t.me/truexadnepr/104073",
     "text": "Дві людини постраждали під час атаки дронів на Дніпро\n, – ОВА.\nПошкоджено адмінбудівлю, спортивний об’єкт, гараж, авто та вікна багатоповерхівок. Після наступних ударів загорілися чотири вантажівки.\nТруха\n⚡️\nДніпро\n|",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "dsns_telegram/83071",
+    "channel": "dsns_telegram",
+    "post_id": 83071,
+    "published_at": "2026-12-12T05:59:21+00:00",
+    "url": "https://t.me/dsns_telegram/83071",
+    "text": "#Полтава\n: внаслідок російської атаки виникла пожежа в гіпермаркеті.\nНа місці працюють рятувальники ДСНС.\nІнформація про загиблих і постраждалих не надходила.\nМасштаби пошкоджень уточнюються.\n🆘\nСайт\n•\nFb\n•\nX\n•\nIG\n•\nYT\n•\nTT",
+    "source_tier": "primary"
+  },
+  {
+    "key": "dnepr_operativ/119594",
+    "channel": "dnepr_operativ",
+    "post_id": 119594,
+    "published_at": "2026-12-12T05:59:52+00:00",
+    "url": "https://t.me/dnepr_operativ/119594",
+    "text": "🔴\nДніпровський район\n— повітряна тривога, червоний рівень",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/104074",
+    "channel": "truexadnepr",
+    "post_id": 104074,
+    "published_at": "2026-12-12T05:59:52+00:00",
+    "url": "https://t.me/truexadnepr/104074",
+    "text": "ПОВІТРЯНА ТРИВОГА\n📍\nВідкривайте онлайн мапу польоту БпЛА та ракет для Дніпра та області\n👇\n[ ВІДКРИТИ МАПУ ]",
     "source_tier": "secondary"
   }
 ]
