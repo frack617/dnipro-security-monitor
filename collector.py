@@ -598,25 +598,25 @@ def classify_post(post):
     if is_background_notice(text):
         return None
     if contains_any(text, MINING_TERMS):
-        return "2.3"
+        return "2.2"
     from brief_policy import weapons_excerpt
     if weapons_excerpt(text) and contains_any(text, ENFORCEMENT_TERMS):
-        return "2.2"
+        return "2.1"
     if contains_any(text, UXO_TERMS) and contains_any(text, DISCOVERY_TERMS):
-        return "2.4"
+        return "2.3"
     if contains_any(text, NON_WEAPON_CRIME_TERMS):
         return None
     if contains_any(text, WEAPON_TERMS) and contains_any(text, ENFORCEMENT_TERMS):
-        return "2.2"
+        return "2.1"
     if contains_any(text, ATTACK_TERMS):
         return "2.1"
     if contains_any(text, BLAST_WORK_TERMS):
-        return "1.3"
+        return None
     from transport_state import restored_routes
     if contains_any(text, ROAD_TERMS) or has_stopped_route(text) or restored_routes(text):
         return "1.2"
     if contains_any(text, SERVICE_TERMS) or is_power_queue_change(post):
-        return "1.4"
+        return "1.1"
     return None
 
 
@@ -652,7 +652,7 @@ def practical_note(section, posts):
     if not posts:
         return ""
     combined_text = " ".join(post.get("text", "").lower() for post in posts)
-    if section == "1.4":
+    if section == "1.1":
         practical = []
         if contains_any(combined_text, ("туман", "видимість", "ожелед")):
             practical.append(
@@ -685,10 +685,6 @@ def practical_note(section, posts):
             "Практично: під час пересування враховувати лише підтверджені вище "
             "обмеження та передбачити додатковий час у дорозі."
         ),
-        "1.3": (
-            "Практично: не наближатися до місця оголошених робіт і виконувати "
-            "вказівки відповідальних служб."
-        ),
         "2.1": (
             "Практично: реагувати на сигнали тривоги, не наближатися до місць "
             "ударів та не публікувати роботу ППО або місця влучань."
@@ -699,9 +695,6 @@ def practical_note(section, posts):
         "2.3": (
             "Практично: виконувати вказівки адміністрації та поліції; не намагатися "
             "самостійно перевіряти підозрілий об’єкт."
-        ),
-        "2.4": (
-            "Практично: не торкатися знахідки, відійти на безпечну відстань і повідомити 101 або 102."
         ),
     }
     return notes.get(section, "")
@@ -717,7 +710,7 @@ def build_morning_report(posts, statuses, checked_at, *, brief=False):
     from fallback_report import build_sections
     start_local, end_local, start_utc, end_utc = completed_report_window(checked_at)
     report_posts = report_window_posts(posts, checked_at)
-    groups = {key: [] for key in ("1.2", "1.3", "1.4", "2.1", "2.2", "2.3", "2.4")}
+    groups = {key: [] for key in ("1.1", "1.2", "2.1", "2.2", "2.3", "3.1")}
     for post in sorted(report_posts, key=lambda item: item["published_at"]):
         category = classify_post(post)
         if category and not is_historical_context(post, start_local):
@@ -1177,7 +1170,7 @@ def main():
     process_morning_report(posts, statuses, checked_at)
     alert_failures = process_alerts(posts, checked_at, previous_checked_at, recovered_keys=recovered)
     if alert_failures:
-        raise RuntimeError("Operational messages remain pending; next run will retry")
+        print(f"Operational messages remain pending; next run will retry: {len(alert_failures)}")
 
 
 if __name__ == "__main__":
