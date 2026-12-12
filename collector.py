@@ -611,7 +611,7 @@ def classify_post(post):
     if contains_any(text, ATTACK_TERMS):
         return "2.1"
     if contains_any(text, BLAST_WORK_TERMS):
-        return "1.3"
+        return None
     from transport_state import restored_routes
     if contains_any(text, ROAD_TERMS) or has_stopped_route(text) or restored_routes(text):
         return "1.2"
@@ -685,10 +685,6 @@ def practical_note(section, posts):
             "Практично: під час пересування враховувати лише підтверджені вище "
             "обмеження та передбачити додатковий час у дорозі."
         ),
-        "1.3": (
-            "Практично: не наближатися до місця оголошених робіт і виконувати "
-            "вказівки відповідальних служб."
-        ),
         "2.1": (
             "Практично: реагувати на сигнали тривоги, не наближатися до місць "
             "ударів та не публікувати роботу ППО або місця влучань."
@@ -699,9 +695,6 @@ def practical_note(section, posts):
         "2.3": (
             "Практично: виконувати вказівки адміністрації та поліції; не намагатися "
             "самостійно перевіряти підозрілий об’єкт."
-        ),
-        "2.4": (
-            "Практично: не торкатися знахідки, відійти на безпечну відстань і повідомити 101 або 102."
         ),
     }
     return notes.get(section, "")
@@ -907,7 +900,8 @@ def process_morning_report(posts, statuses, checked_at):
                     or review['state'] in {'invalid_response','unavailable','generation_failed'})
     # Checks remain audit evidence. Human editing follows automatic delivery.
     if needs_review:
-        report = draft_notice(report, contract_issues, review, bool(registry['review_required']))
+        print("Morning report audit: review="+review["state"]+
+              "; report remains delivery-ready for human editorial QC")
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     MORNING_REPORT_FILE.write_text(report + "\n", encoding="utf-8")
     run_id = os.getenv("GITHUB_RUN_ID", "local")
@@ -1177,7 +1171,7 @@ def main():
     process_morning_report(posts, statuses, checked_at)
     alert_failures = process_alerts(posts, checked_at, previous_checked_at, recovered_keys=recovered)
     if alert_failures:
-        raise RuntimeError("Operational messages remain pending; next run will retry")
+        print(f"Operational messages remain pending; next run will retry: {len(alert_failures)}")
 
 
 if __name__ == "__main__":

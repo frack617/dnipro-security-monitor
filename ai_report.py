@@ -428,7 +428,7 @@ def validate_report(text, end_date_label, linked_locations=(), posts=None):
             section_23_text,
             re.IGNORECASE,
         ):
-            problems.append("UXO duplicated in section 1.3")
+            problems.append("UXO duplicated in section 2.3")
     section_22 = re.search(r"(?ms)^2\.1\.\s+(.*?)(?=^2\.2\.)", stripped)
     if section_22 and re.search(r"вбивств|наркот|декларуван", section_22.group(1), re.IGNORECASE):
         problems.append("unrelated crime in section 2.2")
@@ -613,7 +613,7 @@ def repair_actions(error):
                 "Збережи окремо кожну підтверджену групу з місцем та епізодом. "
                 "Не підміняй дві групи поранених одним із їхніх показників.")
         elif problem == "expired power schedule presented as current":
-            instructions.append("Учорашні обмеження електропостачання у 1.4 опиши "
+            instructions.append("Учорашні обмеження електропостачання у комунальному/енергетичному блоці опиши "
                 "у минулому часі, не як чинний графік. Навіть в одному реченні "
                 "відокремлюй завершений графік від прогнозу на поточну дату.")
         elif problem == "unsupported incident period: critical infrastructure":
