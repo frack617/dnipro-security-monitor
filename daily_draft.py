@@ -50,8 +50,8 @@ def reserve_report(posts, checked_at):
             category = c.classify_post(post)
             if not category:
                 continue
-            public = {'1.1':'1.1', '1.2':'1.2',
-                      '2.1':'1.2', '2.2':'2.1', '2.3':'2.3'}[category]
+            public = {'1.1':'1.1', '1.2':'1.1', '1.3':'1.2', '1.4':'1.1',
+                      '2.1':'1.2', '2.2':'2.1', '2.3':'2.2', '2.4':'2.3'}[category]
             if text in seen:
                 continue
             seen.add(text)
