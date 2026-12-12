@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-12T14:42:55.608430+00:00",
-  "previous_checked_at": "2026-12-12T14:12:51.579800+00:00",
-  "collection_gap_minutes": 30.1,
+  "checked_at": "2026-12-12T15:12:51.741496+00:00",
+  "previous_checked_at": "2026-12-12T14:42:55.608430+00:00",
+  "collection_gap_minutes": 29.9,
   "report_window": {
     "timezone": "Europe/Kyiv",
     "start": "2026-12-11T08:00:00+02:00",
@@ -20,7 +20,7 @@
         "stop_reason": "time_boundary"
       },
       "coverage_from": "2026-10-17T08:14:10.940103+00:00",
-      "coverage_until": "2026-12-12T14:42:55.608430+00:00",
+      "coverage_until": "2026-12-12T15:12:51.741496+00:00",
       "coverage_complete": true,
       "parser_version": 2,
       "posts_found": 9,
@@ -38,12 +38,12 @@
         "stop_reason": "time_boundary"
       },
       "coverage_from": "2026-10-17T08:14:10.940103+00:00",
-      "coverage_until": "2026-12-12T14:42:55.608430+00:00",
+      "coverage_until": "2026-12-12T15:12:51.741496+00:00",
       "coverage_complete": true,
       "parser_version": 2,
       "posts_found": 5,
       "oldest_collected_at": "2026-12-09T15:55:42+00:00",
-      "newest_collected_at": "2026-12-12T12:58:41+00:00"
+      "newest_collected_at": "2026-12-12T14:57:11+00:00"
     },
     "SBUkr": {
       "source_tier": "primary",
@@ -56,7 +56,7 @@
         "stop_reason": "time_boundary"
       },
       "coverage_from": "2026-11-13T23:17:26.847604+00:00",
-      "coverage_until": "2026-12-12T14:42:55.608430+00:00",
+      "coverage_until": "2026-12-12T15:12:51.741496+00:00",
       "coverage_complete": true,
       "parser_version": 2,
       "posts_found": 14,
@@ -74,12 +74,12 @@
         "stop_reason": "time_boundary"
       },
       "coverage_from": "2026-10-17T08:14:10.940103+00:00",
-      "coverage_until": "2026-12-12T14:42:55.608430+00:00",
+      "coverage_until": "2026-12-12T15:12:51.741496+00:00",
       "coverage_complete": true,
       "parser_version": 2,
-      "posts_found": 17,
-      "oldest_collected_at": "2026-12-09T14:57:07+00:00",
-      "newest_collected_at": "2026-12-12T11:53:51+00:00"
+      "posts_found": 18,
+      "oldest_collected_at": "2026-12-09T15:34:58+00:00",
+      "newest_collected_at": "2026-12-12T15:03:01+00:00"
     },
     "gunpvdp": {
       "source_tier": "primary",
@@ -92,11 +92,11 @@
         "stop_reason": "time_boundary"
       },
       "coverage_from": "2026-10-17T08:14:10.940103+00:00",
-      "coverage_until": "2026-12-12T14:42:55.608430+00:00",
+      "coverage_until": "2026-12-12T15:12:51.741496+00:00",
       "coverage_complete": true,
       "parser_version": 2,
       "posts_found": 4,
-      "oldest_collected_at": "2026-12-09T14:54:04+00:00",
+      "oldest_collected_at": "2026-12-09T15:24:48+00:00",
       "newest_collected_at": "2026-12-12T13:47:18+00:00"
     },
     "cek_info": {
@@ -110,7 +110,7 @@
         "stop_reason": "time_boundary"
       },
       "coverage_from": "2026-10-17T08:14:10.940103+00:00",
-      "coverage_until": "2026-12-12T14:42:55.608430+00:00",
+      "coverage_until": "2026-12-12T15:12:51.741496+00:00",
       "coverage_complete": true,
       "parser_version": 2,
       "posts_found": 20,
@@ -128,11 +128,11 @@
         "stop_reason": "time_boundary"
       },
       "coverage_from": "2026-10-17T08:14:10.940103+00:00",
-      "coverage_until": "2026-12-12T14:42:55.608430+00:00",
+      "coverage_until": "2026-12-12T15:12:51.741496+00:00",
       "coverage_complete": true,
       "parser_version": 2,
       "posts_found": 6,
-      "oldest_collected_at": "2026-12-09T14:56:42+00:00",
+      "oldest_collected_at": "2026-12-10T10:22:05+00:00",
       "newest_collected_at": "2026-12-12T11:19:05+00:00"
     },
     "dnipropetrovskaODA": {
@@ -146,7 +146,7 @@
         "stop_reason": "time_boundary"
       },
       "coverage_from": "2026-10-17T08:14:10.940103+00:00",
-      "coverage_until": "2026-12-12T14:42:55.608430+00:00",
+      "coverage_until": "2026-12-12T15:12:51.741496+00:00",
       "coverage_complete": true,
       "parser_version": 2,
       "posts_found": 9,
@@ -160,16 +160,16 @@
       "coverage": {
         "pages_read": 1,
         "boundary_reached": true,
-        "requested_cutoff": "2026-12-12T11:59:18+00:00",
+        "requested_cutoff": "2026-12-12T12:24:23+00:00",
         "stop_reason": "time_boundary"
       },
       "coverage_from": "2026-11-25T19:32:31.586777+00:00",
-      "coverage_until": "2026-12-12T14:42:55.608430+00:00",
+      "coverage_until": "2026-12-12T15:12:51.741496+00:00",
       "coverage_complete": true,
       "parser_version": 2,
-      "posts_found": 7,
-      "oldest_collected_at": "2026-12-09T15:02:12+00:00",
-      "newest_collected_at": "2026-12-12T14:24:23+00:00"
+      "posts_found": 8,
+      "oldest_collected_at": "2026-12-09T15:35:30+00:00",
+      "newest_collected_at": "2026-12-12T15:05:40+00:00"
     },
     "truexadnepr": {
       "source_tier": "secondary",
@@ -182,12 +182,12 @@
         "stop_reason": "time_boundary"
       },
       "coverage_from": "2026-11-25T19:32:31.586777+00:00",
-      "coverage_until": "2026-12-12T14:42:55.608430+00:00",
+      "coverage_until": "2026-12-12T15:12:51.741496+00:00",
       "coverage_complete": true,
       "parser_version": 2,
       "posts_found": 20,
-      "oldest_collected_at": "2026-12-09T14:56:36+00:00",
-      "newest_collected_at": "2026-12-12T13:51:37+00:00"
+      "oldest_collected_at": "2026-12-09T15:30:36+00:00",
+      "newest_collected_at": "2026-12-12T15:00:07+00:00"
     },
     "hyevuy_dnepr": {
       "source_tier": "secondary",
@@ -200,11 +200,11 @@
         "stop_reason": "time_boundary"
       },
       "coverage_from": "2026-11-25T19:32:31.586777+00:00",
-      "coverage_until": "2026-12-12T14:42:55.608430+00:00",
+      "coverage_until": "2026-12-12T15:12:51.741496+00:00",
       "coverage_complete": true,
       "parser_version": 2,
       "posts_found": 13,
-      "oldest_collected_at": "2026-12-09T15:01:41+00:00",
+      "oldest_collected_at": "2026-12-09T17:04:57+00:00",
       "newest_collected_at": "2026-12-12T14:07:30+00:00"
     }
   }
