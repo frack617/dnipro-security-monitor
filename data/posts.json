@@ -1,32 +1,5 @@
 [
   {
-    "key": "truexadnepr/103791",
-    "channel": "truexadnepr",
-    "post_id": 103791,
-    "published_at": "2026-12-09T00:10:18+00:00",
-    "url": "https://t.me/truexadnepr/103791",
-    "text": "Реактивний БпЛА курсом на Пʼятихатки.\nUPD 02:23:\nвідбій.\nТруха\n⚡️\nДніпро\n|",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "dnepr_operativ/119357",
-    "channel": "dnepr_operativ",
-    "post_id": 119357,
-    "published_at": "2026-12-09T00:23:33+00:00",
-    "url": "https://t.me/dnepr_operativ/119357",
-    "text": "🟢\nДніпровський район\n— відбій повітряної тривоги",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/103792",
-    "channel": "truexadnepr",
-    "post_id": 103792,
-    "published_at": "2026-12-09T00:23:53+00:00",
-    "url": "https://t.me/truexadnepr/103792",
-    "text": "Відбій тривоги\n✅",
-    "source_tier": "secondary"
-  },
-  {
     "key": "dnepr_operativ/119358",
     "channel": "dnepr_operativ",
     "post_id": 119358,
@@ -6073,7 +6046,16 @@
     "post_id": 104040,
     "published_at": "2026-12-11T23:48:01+00:00",
     "url": "https://t.me/truexadnepr/104040",
-    "text": "По 1 реактивному БпЛА на Кам’янське та Зеленодольськ.\nТруха\n⚡️\nДніпро\n|",
+    "text": "По 1 реактивному БпЛА на Кам’янське та Зеленодольськ.\nUPD 02:10:\nвідбій.\nТруха\n⚡️\nДніпро\n|",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "dnepr_operativ/119572",
+    "channel": "dnepr_operativ",
+    "post_id": 119572,
+    "published_at": "2026-12-12T00:09:21+00:00",
+    "url": "https://t.me/dnepr_operativ/119572",
+    "text": "🟢\nДніпровський район\n— відбій повітряної тривоги",
     "source_tier": "secondary"
   }
 ]
