@@ -1,23 +1,5 @@
 [
   {
-    "key": "truexadnepr/103800",
-    "channel": "truexadnepr",
-    "post_id": 103800,
-    "published_at": "2026-12-09T03:27:10+00:00",
-    "url": "https://t.me/truexadnepr/103800",
-    "text": "Реактивний БпЛА курсом на Томаківку.\nТруха\n⚡️\nДніпро\n|",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/103801",
-    "channel": "truexadnepr",
-    "post_id": 103801,
-    "published_at": "2026-12-09T03:39:06+00:00",
-    "url": "https://t.me/truexadnepr/103801",
-    "text": "Реактивний БпЛА курсом на Верхньодніпровськ.\nРеактивний БпЛА курсом на Васильківку.\nТруха\n⚡️\nДніпро\n|",
-    "source_tier": "secondary"
-  },
-  {
     "key": "truexadnepr/103802",
     "channel": "truexadnepr",
     "post_id": 103802,
@@ -6145,7 +6127,52 @@
     "post_id": 104055,
     "published_at": "2026-12-12T03:03:09+00:00",
     "url": "https://t.me/truexadnepr/104055",
-    "text": "Реактив в бік Жовтих Вод.\nТруха\n⚡️\nДніпро\n|",
+    "text": "Реактив в бік Жовтих Вод.\nUPD 05:39:\nвідбій.\nТруха\n⚡️\nДніпро\n|",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "dnepr_operativ/119580",
+    "channel": "dnepr_operativ",
+    "post_id": 119580,
+    "published_at": "2026-12-12T03:38:28+00:00",
+    "url": "https://t.me/dnepr_operativ/119580",
+    "text": "🟢\nДніпровський район\n— відбій повітряної тривоги",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/104056",
+    "channel": "truexadnepr",
+    "post_id": 104056,
+    "published_at": "2026-12-12T03:39:21+00:00",
+    "url": "https://t.me/truexadnepr/104056",
+    "text": "Відбій\n✅",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "dnepr_operativ/119581",
+    "channel": "dnepr_operativ",
+    "post_id": 119581,
+    "published_at": "2026-12-12T03:42:13+00:00",
+    "url": "https://t.me/dnepr_operativ/119581",
+    "text": "🔴\nДніпровський район\n— повітряна тривога, червоний рівень",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/104057",
+    "channel": "truexadnepr",
+    "post_id": 104057,
+    "published_at": "2026-12-12T03:42:21+00:00",
+    "url": "https://t.me/truexadnepr/104057",
+    "text": "ПОВІТРЯНА ТРИВОГА\n📍\nВідкривайте онлайн мапу польоту БпЛА та ракет для Дніпра та області\n👇\n[ ВІДКРИТИ МАПУ ]",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/104058",
+    "channel": "truexadnepr",
+    "post_id": 104058,
+    "published_at": "2026-12-12T03:43:49+00:00",
+    "url": "https://t.me/truexadnepr/104058",
+    "text": "Реактив в бік Криничок.\nТруха\n⚡️\nДніпро\n|",
     "source_tier": "secondary"
   }
 ]
