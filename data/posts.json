@@ -1,60 +1,5 @@
 [
   {
-    "key": "dnepr_operativ/119466",
-    "channel": "dnepr_operativ",
-    "post_id": 119466,
-    "published_at": "2026-12-10T19:00:18+00:00",
-    "url": "https://t.me/dnepr_operativ/119466",
-    "text": "🟢\nДніпровський район\n— відбій повітряної тривоги",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "cek_info/4579",
-    "channel": "cek_info",
-    "post_id": 4579,
-    "published_at": "2026-12-10T19:02:51+00:00",
-    "url": "https://t.me/cek_info/4579",
-    "text": "📢\nШановні мешканці м. ПАВЛОГРАД\n‼️\nГПВ на 11 ГРУДНЯ для споживачів міста, які тимчасово вимикаються за окремим графіком:\n📌\n2.2 черга:\n✔️\n01:00 - 06:00\n✔️\n11:00 - 16:00\n✔️\n21:00 - 24:00\n📌\n6.2 черга:\n✔️\n00:00 - 01:00\n✔️\n06:00 - 11:00\n✔️\n16:00 - 21:00\nДякуємо за розуміння та вибачаємося за тимчасові незручності\n‼️",
-    "source_tier": "primary"
-  },
-  {
-    "key": "dnipropetrovskaODA/33906",
-    "channel": "dnipropetrovskaODA",
-    "post_id": 33906,
-    "published_at": "2026-12-10T19:06:34+00:00",
-    "url": "https://t.me/dnipropetrovskaODA/33906",
-    "text": "Фахівці обстежили місця влучання після вечірньої ракетної атаки.\nНа щастя, інформація про займання багатоповерхвки не підтвердилася.\nПошкоджень зазнало підприємство.",
-    "source_tier": "primary"
-  },
-  {
-    "key": "hyevuy_dnepr/104263",
-    "channel": "hyevuy_dnepr",
-    "post_id": 104263,
-    "published_at": "2026-12-10T19:07:50+00:00",
-    "url": "https://t.me/hyevuy_dnepr/104263",
-    "text": "На щастя, інформація про займання багатоповерхвки не підтвердилася. Фахівці обстежили місця влучання після вечірньої ракетної атаки\nПошкоджень зазнало підприємство.",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "dnepr_operativ/119467",
-    "channel": "dnepr_operativ",
-    "post_id": 119467,
-    "published_at": "2026-12-10T19:09:06+00:00",
-    "url": "https://t.me/dnepr_operativ/119467",
-    "text": "Інформація про займання багатоповерхвки не підтвердилася\n— ДніпроОВА\nФахівці обстежили місця влучання після вечірньої ракетної атаки.\nПошкоджень зазнало підприємство\n.\n❤\nInstagram\n🟥\n👇\n@dnepr_operativbot",
-    "reply_to": "dnepr_operativ/119463",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "adm_dp/47186",
-    "channel": "adm_dp",
-    "post_id": 47186,
-    "published_at": "2026-12-10T19:09:16+00:00",
-    "url": "https://t.me/adm_dp/47186",
-    "text": "Фахівці обстежили місця влучання після вечірньої ракетної атаки.\nНа щастя, інформація про займання багатоповерхвки не підтвердилася.\nПошкоджень зазнало підприємство.",
-    "source_tier": "primary"
-  },
-  {
     "key": "dsns_telegram/82930",
     "channel": "dsns_telegram",
     "post_id": 82930,
@@ -6450,6 +6395,287 @@
     "url": "https://t.me/truexadnepr/104224",
     "text": "Вилітає з міста через лівий берег курсом на Самарівку.\nТруха\n⚡️\nДніпро\n|",
     "reply_to": "truexadnepr/104223",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/104225",
+    "channel": "truexadnepr",
+    "post_id": 104225,
+    "published_at": "2026-12-13T18:54:20+00:00",
+    "url": "https://t.me/truexadnepr/104225",
+    "text": "Повернувся і летить курсом на центр міста/воклали!\nТруха\n⚡️\nДніпро\n|",
+    "reply_to": "truexadnepr/104224",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/104226",
+    "channel": "truexadnepr",
+    "post_id": 104226,
+    "published_at": "2026-12-13T18:56:15+00:00",
+    "url": "https://t.me/truexadnepr/104226",
+    "text": "Вилетів з міста курсом на Самар. Новий реактив на Підгородне.\nТруха\n⚡️\nДніпро\n|",
+    "reply_to": "truexadnepr/104225",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/104227",
+    "channel": "truexadnepr",
+    "post_id": 104227,
+    "published_at": "2026-12-13T18:57:41+00:00",
+    "url": "https://t.me/truexadnepr/104227",
+    "text": "3 реактивний БпЛА на Підгородне/Караван!\nТруха\n⚡️\nДніпро\n|",
+    "reply_to": "truexadnepr/104226",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/104228",
+    "channel": "truexadnepr",
+    "post_id": 104228,
+    "published_at": "2026-12-13T18:58:47+00:00",
+    "url": "https://t.me/truexadnepr/104228",
+    "text": "1 реактив на вокзали.\nТруха\n⚡️\nДніпро\n|",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/104229",
+    "channel": "truexadnepr",
+    "post_id": 104229,
+    "published_at": "2026-12-13T18:59:23+00:00",
+    "url": "https://t.me/truexadnepr/104229",
+    "text": "Другий на Ігрень, третій на Амур.\nТруха\n⚡️\nДніпро\n|",
+    "reply_to": "truexadnepr/104228",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "dnepr_operativ/119722",
+    "channel": "dnepr_operativ",
+    "post_id": 119722,
+    "published_at": "2026-12-13T19:00:22+00:00",
+    "url": "https://t.me/dnepr_operativ/119722",
+    "text": "💥\nВибух",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/104230",
+    "channel": "truexadnepr",
+    "post_id": 104230,
+    "published_at": "2026-12-13T19:00:36+00:00",
+    "url": "https://t.me/truexadnepr/104230",
+    "text": "Вибухи чути у місті. Дорозвідка по БпЛА.\nТруха\n⚡️\nДніпро\n|",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "dnepr_operativ/119723",
+    "channel": "dnepr_operativ",
+    "post_id": 119723,
+    "published_at": "2026-12-13T19:01:18+00:00",
+    "url": "https://t.me/dnepr_operativ/119723",
+    "text": "💥\nСерія вибухів в місті, через атаку ворожих БпЛА.",
+    "reply_to": "dnepr_operativ/119722",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/104231",
+    "channel": "truexadnepr",
+    "post_id": 104231,
+    "published_at": "2026-12-13T19:03:42+00:00",
+    "url": "https://t.me/truexadnepr/104231",
+    "text": "Новий реактивний БпЛА на Дніпро/Самар.\nТруха\n⚡️\nДніпро\n|",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "hyevuy_dnepr/104338",
+    "channel": "hyevuy_dnepr",
+    "post_id": 104338,
+    "published_at": "2026-12-13T19:05:25+00:00",
+    "url": "https://t.me/hyevuy_dnepr/104338",
+    "text": "Пожежа у передмісті Дніпра\nпісля серії нещодавніх вибухів",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/104232",
+    "channel": "truexadnepr",
+    "post_id": 104232,
+    "published_at": "2026-12-13T19:05:53+00:00",
+    "url": "https://t.me/truexadnepr/104232",
+    "text": "Пожежа сталася у передмісті Дніпра після серії нещодавніх вибухів,\n– ЗМІ.\n🔴\nЕксклюзивний репортаж з місця подій!\nДоступно тут\n➡️\nhttps://t.me/+uL4auPrG8fY4NDgy",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/104233",
+    "channel": "truexadnepr",
+    "post_id": 104233,
+    "published_at": "2026-12-13T19:07:01+00:00",
+    "url": "https://t.me/truexadnepr/104233",
+    "text": "Реактивний БпЛА на Інтерпайп.\nТруха\n⚡️\nДніпро\n|",
+    "reply_to": "truexadnepr/104231",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "dnipropetrovskaODA/33978",
+    "channel": "dnipropetrovskaODA",
+    "post_id": 33978,
+    "published_at": "2026-12-13T19:07:29+00:00",
+    "url": "https://t.me/dnipropetrovskaODA/33978",
+    "text": "Дніпро під обстрілом. Перебувайте в безпечних місцях!",
+    "source_tier": "primary"
+  },
+  {
+    "key": "truexadnepr/104234",
+    "channel": "truexadnepr",
+    "post_id": 104234,
+    "published_at": "2026-12-13T19:08:36+00:00",
+    "url": "https://t.me/truexadnepr/104234",
+    "text": "Йде на центр.\nТруха\n⚡️\nДніпро\n|",
+    "reply_to": "truexadnepr/104233",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "hyevuy_dnepr/104339",
+    "channel": "hyevuy_dnepr",
+    "post_id": 104339,
+    "published_at": "2026-12-13T19:08:38+00:00",
+    "url": "https://t.me/hyevuy_dnepr/104339",
+    "text": "Дніпро під обстрілом!",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/104235",
+    "channel": "truexadnepr",
+    "post_id": 104235,
+    "published_at": "2026-12-13T19:09:02+00:00",
+    "url": "https://t.me/truexadnepr/104235",
+    "text": "Дніпро під обстрілом. Перебувайте в безпечних місцях,\n– ОВА.\nТруха\n⚡️\nДніпро\n|",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/104236",
+    "channel": "truexadnepr",
+    "post_id": 104236,
+    "published_at": "2026-12-13T19:09:20+00:00",
+    "url": "https://t.me/truexadnepr/104236",
+    "text": "Додалась загроза балістики з Криму!\nТруха\n⚡️\nДніпро\n|",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "dnepr_operativ/119724",
+    "channel": "dnepr_operativ",
+    "post_id": 119724,
+    "published_at": "2026-12-13T19:09:51+00:00",
+    "url": "https://t.me/dnepr_operativ/119724",
+    "text": "🟡\nДніпровський район\n— повітряна тривога, жовтий рівень",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "dnepr_operativ/119725",
+    "channel": "dnepr_operativ",
+    "post_id": 119725,
+    "published_at": "2026-12-13T19:09:54+00:00",
+    "url": "https://t.me/dnepr_operativ/119725",
+    "text": "🔴\nДніпровський район\n— повітряна тривога, червоний рівень",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/104237",
+    "channel": "truexadnepr",
+    "post_id": 104237,
+    "published_at": "2026-12-13T19:10:36+00:00",
+    "url": "https://t.me/truexadnepr/104237",
+    "text": "Реактив вилетів з міста на Краснопілля.\nТруха\n⚡️\nДніпро\n|",
+    "reply_to": "truexadnepr/104234",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/104238",
+    "channel": "truexadnepr",
+    "post_id": 104238,
+    "published_at": "2026-12-13T19:12:51+00:00",
+    "url": "https://t.me/truexadnepr/104238",
+    "text": "Повернувся на центр міста та далі на Інтерпайп.\nТруха\n⚡️\nДніпро\n|",
+    "reply_to": "truexadnepr/104237",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/104239",
+    "channel": "truexadnepr",
+    "post_id": 104239,
+    "published_at": "2026-12-13T19:14:54+00:00",
+    "url": "https://t.me/truexadnepr/104239",
+    "text": "Вилетів на Самар\n🫠\nТруха\n⚡️\nДніпро\n|",
+    "reply_to": "truexadnepr/104238",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "hyevuy_dnepr/104340",
+    "channel": "hyevuy_dnepr",
+    "post_id": 104340,
+    "published_at": "2026-12-13T19:15:27+00:00",
+    "url": "https://t.me/hyevuy_dnepr/104340",
+    "text": "Коротко про ситуацію на дорогах Дніпра – просто\nпіздец\n🥶\n➡\n️Надіслати інформацію",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/104240",
+    "channel": "truexadnepr",
+    "post_id": 104240,
+    "published_at": "2026-12-13T19:16:04+00:00",
+    "url": "https://t.me/truexadnepr/104240",
+    "text": "Новий реактив на Підгородне.\nТруха\n⚡️\nДніпро\n|",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "dnipropetrovskaODA/33979",
+    "channel": "dnipropetrovskaODA",
+    "post_id": 33979,
+    "published_at": "2026-12-13T19:17:55+00:00",
+    "url": "https://t.me/dnipropetrovskaODA/33979",
+    "text": "Ворог атакував офіс логістичної компанії в передмісті Дніпра. Зайнялась пожежа.\nНа місці працюють рятувальники.\nІнформація про постраждалих уточнюється.",
+    "source_tier": "primary"
+  },
+  {
+    "key": "truexadnepr/104241",
+    "channel": "truexadnepr",
+    "post_id": 104241,
+    "published_at": "2026-12-13T19:18:18+00:00",
+    "url": "https://t.me/truexadnepr/104241",
+    "text": "Ворог атакував офіс логістичної кампанії в передмісті Дніпра,\n– ОВА.\nЗайнялась пожежа. На місці працюють рятувальники.\nІнформація про постраждалих уточнюється.\nТруха\n⚡️\nДніпро\n|",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "dnepr_operativ/119726",
+    "channel": "dnepr_operativ",
+    "post_id": 119726,
+    "published_at": "2026-12-13T19:19:06+00:00",
+    "url": "https://t.me/dnepr_operativ/119726",
+    "text": "❗️\nВорог атакував офіс логістичної кампанії в передмісті Дніпра. Зайнялась пожежа\n. - ДніпроОВА\nНа місці працюють рятувальники.\nІнформація про постраждалих уточнюється.\n❤\nInstagram\n🟥\n👇\n@dnepr_operativbot",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "hyevuy_dnepr/104342",
+    "channel": "hyevuy_dnepr",
+    "post_id": 104342,
+    "published_at": "2026-12-13T19:19:10+00:00",
+    "url": "https://t.me/hyevuy_dnepr/104342",
+    "text": "Ворог атакував офіс логістичної кампанії в передмісті Дніпра. Зайнялась пожежа.",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "adm_dp/47280",
+    "channel": "adm_dp",
+    "post_id": 47280,
+    "published_at": "2026-12-13T19:19:29+00:00",
+    "url": "https://t.me/adm_dp/47280",
+    "text": "Ворог атакував офіс логістичної компанії в передмісті Дніпра. Зайнялась пожежа.\nНа місці працюють рятувальники.\nІнформація про постраждалих уточнюється.",
+    "source_tier": "primary"
+  },
+  {
+    "key": "truexadnepr/104242",
+    "channel": "truexadnepr",
+    "post_id": 104242,
+    "published_at": "2026-12-13T19:20:23+00:00",
+    "url": "https://t.me/truexadnepr/104242",
+    "text": "1 реактивний БпЛА на центр, інший на Калинову.\nТруха\n⚡️\nДніпро\n|",
+    "reply_to": "truexadnepr/104240",
     "source_tier": "secondary"
   }
 ]
