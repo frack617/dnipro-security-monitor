@@ -1,87 +1,5 @@
 [
   {
-    "key": "truexadnepr/103915",
-    "channel": "truexadnepr",
-    "post_id": 103915,
-    "published_at": "2026-12-10T20:43:27+00:00",
-    "url": "https://t.me/truexadnepr/103915",
-    "text": "Зліт 3 бортів Ту-22М3 з АЕ «Оленья».\nТруха\n⚡️\nДніпро\n|",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "dnepr_operativ/119474",
-    "channel": "dnepr_operativ",
-    "post_id": 119474,
-    "published_at": "2026-12-10T20:47:48+00:00",
-    "url": "https://t.me/dnepr_operativ/119474",
-    "text": "🔴\nДніпровський район\n— повітряна тривога, червоний рівень",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/103916",
-    "channel": "truexadnepr",
-    "post_id": 103916,
-    "published_at": "2026-12-10T20:47:53+00:00",
-    "url": "https://t.me/truexadnepr/103916",
-    "text": "ПОВІТРЯНА ТРИВОГА\n📍\nВідкривайте онлайн мапу польоту БпЛА та ракет для Дніпра та області\n👇\n[ ВІДКРИТИ МАПУ ]",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/103917",
-    "channel": "truexadnepr",
-    "post_id": 103917,
-    "published_at": "2026-12-10T20:49:37+00:00",
-    "url": "https://t.me/truexadnepr/103917",
-    "text": "2 балістики на Дніпро.\nТруха\n⚡️\nДніпро\n|",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "hyevuy_dnepr/104265",
-    "channel": "hyevuy_dnepr",
-    "post_id": 104265,
-    "published_at": "2026-12-10T20:49:58+00:00",
-    "url": "https://t.me/hyevuy_dnepr/104265",
-    "text": "Балістика на Дніпро",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "dnepr_operativ/119475",
-    "channel": "dnepr_operativ",
-    "post_id": 119475,
-    "published_at": "2026-12-10T20:50:29+00:00",
-    "url": "https://t.me/dnepr_operativ/119475",
-    "text": "💥\nВибух",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "hyevuy_dnepr/104266",
-    "channel": "hyevuy_dnepr",
-    "post_id": 104266,
-    "published_at": "2026-12-10T20:50:38+00:00",
-    "url": "https://t.me/hyevuy_dnepr/104266",
-    "text": "Серія вибухів",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/103918",
-    "channel": "truexadnepr",
-    "post_id": 103918,
-    "published_at": "2026-12-10T20:50:41+00:00",
-    "url": "https://t.me/truexadnepr/103918",
-    "text": "Загалом 4 ракети за цим курсом.\nТруха\n⚡️\nДніпро\n|",
-    "reply_to": "truexadnepr/103917",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "dnepr_operativ/119476",
-    "channel": "dnepr_operativ",
-    "post_id": 119476,
-    "published_at": "2026-12-10T20:50:50+00:00",
-    "url": "https://t.me/dnepr_operativ/119476",
-    "text": "‼️\nДніпро атакують балістикою",
-    "source_tier": "secondary"
-  },
-  {
     "key": "truexadnepr/103919",
     "channel": "truexadnepr",
     "post_id": 103919,
@@ -6822,6 +6740,52 @@
     "url": "https://t.me/truexadnepr/104257",
     "text": "Вилетів в область.\nТруха\n⚡️\nДніпро\n|",
     "reply_to": "truexadnepr/104256",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/104258",
+    "channel": "truexadnepr",
+    "post_id": 104258,
+    "published_at": "2026-12-13T20:25:12+00:00",
+    "url": "https://t.me/truexadnepr/104258",
+    "text": "Реактив на Північний!\nТруха\n⚡️\nДніпро\n|",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/104259",
+    "channel": "truexadnepr",
+    "post_id": 104259,
+    "published_at": "2026-12-13T20:31:08+00:00",
+    "url": "https://t.me/truexadnepr/104259",
+    "text": "Не фіксується.\nТруха\n⚡️\nДніпро\n|",
+    "reply_to": "truexadnepr/104258",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/104260",
+    "channel": "truexadnepr",
+    "post_id": 104260,
+    "published_at": "2026-12-13T20:31:14+00:00",
+    "url": "https://t.me/truexadnepr/104260",
+    "text": "Зіркою соцмереж став злий сніговик із «Мост-сіті»\n😁\nФото з цим персонажем, який передає стан українців в кінці року, розлетілися на меми.\n🧵\n: daria_albermah.\nТруха\n⚡️\nДніпро\n|",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "cek_info/4606",
+    "channel": "cek_info",
+    "post_id": 4606,
+    "published_at": "2026-12-13T20:33:08+00:00",
+    "url": "https://t.me/cek_info/4606",
+    "text": "📢\nШановні споживачі! Повідомляємо про зміни у ГПВ, за розпорядженням диспетчерського центру НЕК \"Укренерго\", на 14 ГРУДНЯ з 00:00 до 24:00 застосовуватимуться відключення наступних черг:\n🔹\nЧерга 1.1\n00:00-04:00\n07:30-14:30\n18:00-24:00\n🔹\nЧерга 1.2\n00:00-04:00\n07:30-14:30\n18:00-24:00\n🔹\nЧерга 2.1\n00:00-04:00\n07:30-14:30\n18:00-24:00\n🔹\nЧерга 2.2\n00:00-04:00\n07:30-14:30\n18:00-24:00\n🔹\nЧерга 3.1\n00:30-07:30\n11:00-18:00\n21:30-24:00\n🔹\nЧерга 3.2\n00:30-07:30\n11:00-18:00\n21:30-24:00\n🔹\nЧерга 4.1\n00:30-07:30\n11:00-18:00\n21:30-24:00\n🔹\nЧерга 4.2\n00:30-07:30\n11:00-18:00\n21:30-24:00\n🔹\nЧерга 5.1\n00:00-00:30\n04:00-11:00\n14:30-21:30\n🔹\nЧерга 5.2\n00:00-00:30\n04:00-11:00\n14:30-21:30\n🔹\nЧерга 6.1\n00:00-00:30\n04:00-11:00\n14:30-21:30\n🔹\nЧерга 6.2\n00:00-00:30\n04:00-11:00\n14:30-21:30\nПопереджаємо, що протягом доби, за розпорядженням НЕК \"Укренерго\", графік може змінюватися\n‼️",
+    "source_tier": "primary"
+  },
+  {
+    "key": "truexadnepr/104261",
+    "channel": "truexadnepr",
+    "post_id": 104261,
+    "published_at": "2026-12-13T20:49:16+00:00",
+    "url": "https://t.me/truexadnepr/104261",
+    "text": "Ігрень – уважно по руху БпЛА.\nТруха\n⚡️\nДніпро\n|",
     "source_tier": "secondary"
   }
 ]
