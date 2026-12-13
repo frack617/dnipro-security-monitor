@@ -1,32 +1,5 @@
 [
   {
-    "key": "dnepr_operativ/119411",
-    "channel": "dnepr_operativ",
-    "post_id": 119411,
-    "published_at": "2026-12-10T01:41:51+00:00",
-    "url": "https://t.me/dnepr_operativ/119411",
-    "text": "🟡\nДніпровський район\n— повітряна тривога, жовтий рівень",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/103861",
-    "channel": "truexadnepr",
-    "post_id": 103861,
-    "published_at": "2026-12-10T01:41:52+00:00",
-    "url": "https://t.me/truexadnepr/103861",
-    "text": "❗️\nТРИВОГА\nМапа з рухом цілей для міста та області тут\n👉\n[ ЗАВАНТАЖИТИ КАРТУ ]",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/103862",
-    "channel": "truexadnepr",
-    "post_id": 103862,
-    "published_at": "2026-12-10T01:45:44+00:00",
-    "url": "https://t.me/truexadnepr/103862",
-    "text": "Дрон на Солоне.\nТруха\n⚡️\nДніпро\n|",
-    "source_tier": "secondary"
-  },
-  {
     "key": "truexadnepr/103863",
     "channel": "truexadnepr",
     "post_id": 103863,
@@ -6098,5 +6071,14 @@
     "url": "https://t.me/dnepr_operativ/119656",
     "text": "🟢\nДніпровський район\n— відбій повітряної тривоги",
     "source_tier": "secondary"
+  },
+  {
+    "key": "dsns_telegram/83111",
+    "channel": "dsns_telegram",
+    "post_id": 83111,
+    "published_at": "2026-12-13T01:32:39+00:00",
+    "url": "https://t.me/dsns_telegram/83111",
+    "text": "Івано-Франківщина:\nрятувальники ліквідували пожежу, спричинену російською атакою\nВ Івано-Франківському районі внаслідок ворожого удару загорілося складське приміщення. Вогонь охопив близько 150 м.кв.\nРятувальники оперативно ліквідували пожежу.\nЗа попередньою інформацією, пошкоджено автомобілі та сусідні будівлі. Інформація щодо постраждалих уточнюється.\nІвано-Франківщина:",
+    "source_tier": "primary"
   }
 ]
