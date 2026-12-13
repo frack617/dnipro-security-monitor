@@ -7,7 +7,6 @@
     "DniproCityOfficial/17443",
     "DniproCityOfficial/17493",
     "DniproCityOfficial/17497",
-    "adm_dp/47169",
     "adm_dp/47173",
     "adm_dp/47184",
     "adm_dp/47186",
@@ -47,10 +46,11 @@
     "dsns_telegram/82960",
     "dsns_telegram/83081",
     "gunpvdp/38905",
-    "gunpvdp/38955"
+    "gunpvdp/38955",
+    "gunpvdp/38987"
   ],
   "last_daily_report": "2026-12-13",
-  "last_alert_scan_at": "2026-12-13T17:21:48.880301+00:00",
+  "last_alert_scan_at": "2026-12-13T17:51:42.527893+00:00",
   "pending_alert_keys": [],
   "last_daily_delivery": {
     "date": "2026-12-13",
