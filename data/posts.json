@@ -1,14 +1,5 @@
 [
   {
-    "key": "cek_info/4583",
-    "channel": "cek_info",
-    "post_id": 4583,
-    "published_at": "2026-12-10T22:18:50+00:00",
-    "url": "https://t.me/cek_info/4583",
-    "text": "📢\nШановні споживачі м.Дніпро\n‼️\nЗа командою диспетчерського центру НЕК \"Укренерго\" застосовуються ЕКСТРЕНІ АВАРІЙНІ ВІДКЛЮЧЕННЯ\n‼️\nГРАФІКИ ПОГОДИННИХ ВІДКЛЮЧЕНЬ не діють\n‼️",
-    "source_tier": "primary"
-  },
-  {
     "key": "cek_info/4584",
     "channel": "cek_info",
     "post_id": 4584,
@@ -6727,6 +6718,65 @@
     "published_at": "2026-12-13T21:46:13+00:00",
     "url": "https://t.me/truexadnepr/104272",
     "text": "Кружляє над Дніпром.\nТруха\n⚡️\nДніпро\n|",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/104273",
+    "channel": "truexadnepr",
+    "post_id": 104273,
+    "published_at": "2026-12-13T21:53:17+00:00",
+    "url": "https://t.me/truexadnepr/104273",
+    "text": "Дорозвідка.\nТруха\n⚡️\nДніпро\n|",
+    "reply_to": "truexadnepr/104272",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/104274",
+    "channel": "truexadnepr",
+    "post_id": 104274,
+    "published_at": "2026-12-13T21:53:44+00:00",
+    "url": "https://t.me/truexadnepr/104274",
+    "text": "Новий БпЛА з Харківщини у бік Дніпра.\nТруха\n⚡️\nДніпро\n|",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/104275",
+    "channel": "truexadnepr",
+    "post_id": 104275,
+    "published_at": "2026-12-13T21:58:45+00:00",
+    "url": "https://t.me/truexadnepr/104275",
+    "text": "Над лівим вже.\nТруха\n⚡️\nДніпро\n|",
+    "reply_to": "truexadnepr/104274",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/104276",
+    "channel": "truexadnepr",
+    "post_id": 104276,
+    "published_at": "2026-12-13T22:01:57+00:00",
+    "url": "https://t.me/truexadnepr/104276",
+    "text": "Знову на виліт з міста.\nТруха\n⚡️\nДніпро\n|",
+    "reply_to": "truexadnepr/104275",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/104277",
+    "channel": "truexadnepr",
+    "post_id": 104277,
+    "published_at": "2026-12-13T22:08:20+00:00",
+    "url": "https://t.me/truexadnepr/104277",
+    "text": "Розвернувся у бік Дніпра.\nТруха\n⚡️\nДніпро\n|",
+    "reply_to": "truexadnepr/104276",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/104278",
+    "channel": "truexadnepr",
+    "post_id": 104278,
+    "published_at": "2026-12-13T22:11:01+00:00",
+    "url": "https://t.me/truexadnepr/104278",
+    "text": "Підгороднє.\nТруха\n⚡️\nДніпро\n|",
+    "reply_to": "truexadnepr/104277",
     "source_tier": "secondary"
   }
 ]
