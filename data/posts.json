@@ -1,14 +1,5 @@
 [
   {
-    "key": "dnepr_operativ/119412",
-    "channel": "dnepr_operativ",
-    "post_id": 119412,
-    "published_at": "2026-12-10T03:09:03+00:00",
-    "url": "https://t.me/dnepr_operativ/119412",
-    "text": "🟢\nДніпровський район\n— відбій повітряної тривоги",
-    "source_tier": "secondary"
-  },
-  {
     "key": "dnepr_operativ/119413",
     "channel": "dnepr_operativ",
     "post_id": 119413,
@@ -6087,6 +6078,15 @@
     "published_at": "2026-12-13T02:36:24+00:00",
     "url": "https://t.me/truexadnepr/104124",
     "text": "Реактив на Дніпро.\nUPD 04:43:\nчисто.\nТруха\n⚡️\nДніпро\n|",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/104125",
+    "channel": "truexadnepr",
+    "post_id": 104125,
+    "published_at": "2026-12-13T03:17:03+00:00",
+    "url": "https://t.me/truexadnepr/104125",
+    "text": "Реактивний БпЛА на Верхньодніровськ.\nТруха\n⚡️\nДніпро\n|",
     "source_tier": "secondary"
   }
 ]
