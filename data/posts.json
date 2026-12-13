@@ -1,24 +1,5 @@
 [
   {
-    "key": "truexadnepr/103863",
-    "channel": "truexadnepr",
-    "post_id": 103863,
-    "published_at": "2026-12-10T02:51:33+00:00",
-    "url": "https://t.me/truexadnepr/103863",
-    "text": "Дрон на Павлоград\n.\nТруха\n⚡️\nДніпро\n|",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/103864",
-    "channel": "truexadnepr",
-    "post_id": 103864,
-    "published_at": "2026-12-10T02:55:03+00:00",
-    "url": "https://t.me/truexadnepr/103864",
-    "text": "Чисто\n.\nUPD 07:01\n: відбій.\nТруха\n⚡️\nДніпро\n|",
-    "reply_to": "truexadnepr/103863",
-    "source_tier": "secondary"
-  },
-  {
     "key": "dnepr_operativ/119412",
     "channel": "dnepr_operativ",
     "post_id": 119412,
@@ -6080,5 +6061,32 @@
     "url": "https://t.me/dsns_telegram/83111",
     "text": "Івано-Франківщина:\nрятувальники ліквідували пожежу, спричинену російською атакою\nВ Івано-Франківському районі внаслідок ворожого удару загорілося складське приміщення. Вогонь охопив близько 150 м.кв.\nРятувальники оперативно ліквідували пожежу.\nЗа попередньою інформацією, пошкоджено автомобілі та сусідні будівлі. Інформація щодо постраждалих уточнюється.\nІвано-Франківщина:",
     "source_tier": "primary"
+  },
+  {
+    "key": "dnepr_operativ/119657",
+    "channel": "dnepr_operativ",
+    "post_id": 119657,
+    "published_at": "2026-12-13T02:33:24+00:00",
+    "url": "https://t.me/dnepr_operativ/119657",
+    "text": "🔴\nДніпровський район\n— повітряна тривога, червоний рівень",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/104123",
+    "channel": "truexadnepr",
+    "post_id": 104123,
+    "published_at": "2026-12-13T02:33:32+00:00",
+    "url": "https://t.me/truexadnepr/104123",
+    "text": "ПОВІТРЯНА ТРИВОГА\n📍\nВідкривайте онлайн мапу польоту БпЛА та ракет для Дніпра та області\n👇\n[ ВІДКРИТИ МАПУ ]",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/104124",
+    "channel": "truexadnepr",
+    "post_id": 104124,
+    "published_at": "2026-12-13T02:36:24+00:00",
+    "url": "https://t.me/truexadnepr/104124",
+    "text": "Реактив на Дніпро.\nUPD 04:43:\nчисто.\nТруха\n⚡️\nДніпро\n|",
+    "source_tier": "secondary"
   }
 ]
