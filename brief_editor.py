@@ -7,7 +7,8 @@ import json
 import re
 from pathlib import Path
 from datetime import datetime
-from fallback_report import tidy, sentences
+from fallback_report import sentences
+from event_brief import tidy
 
 CATALOG=json.loads((Path(__file__).parent/'reference/communities_dp.json').read_text())
 ALIASES={'Підгороднянська':'Підгородненська','Підгороднянській':'Підгородненській',
