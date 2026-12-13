@@ -868,8 +868,11 @@ def process_morning_report(posts, statuses, checked_at):
         if previous_status.get("report_date") == report_date and previous_status.get("report_kind_detail") == "source_reserve":
             previous_hash = previous_status.get("report_sha256")
             last_hash = state.get("last_daily_delivery", {}).get("report_sha256")
-            if previous_hash and previous_hash == last_hash:
-                print("Previous morning delivery was reserve; retrying generation on this fresh scheduled run")
+            retry_count = int(state.get("morning_reserve_retry_count", 0) or 0)
+            if previous_hash and previous_hash == last_hash and retry_count < 1:
+                print("Previous morning delivery was reserve; retrying generation once on this fresh scheduled run")
+                state["morning_reserve_retry_count"] = retry_count + 1
+                save_alert_state(state)
             else:
                 return
         else:
@@ -973,6 +976,9 @@ def process_morning_report(posts, statuses, checked_at):
         return
     try:
         deliver_morning_report(report, state, report_date)
+        if not generation_error:
+            state.pop("morning_reserve_retry_count", None)
+            save_alert_state(state)
     except Exception:
         status["delivery_state"] = "pending_retry"
         generation_file.write_text(json.dumps(status, ensure_ascii=False, indent=2)+"\n", encoding="utf-8")
