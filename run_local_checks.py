@@ -11,7 +11,7 @@ import sys
 import tempfile
 
 
-CHECK_SCRIPT = r'''
+SMOKE_SCRIPT = r'''\nimport sys\nimport unittest\nsys.path.insert(0, '.')\nsys.path.insert(0, 'tests')\nresult = unittest.TextTestRunner(verbosity=2).run(unittest.defaultTestLoader.loadTestsFromName('test_current_pipeline'))\nsys.exit(not result.wasSuccessful())\n'''\n\nCHECK_SCRIPT = r'''
 import sys
 import unittest
 from unittest.mock import patch
