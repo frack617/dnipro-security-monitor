@@ -857,7 +857,23 @@ def process_morning_report(posts, statuses, checked_at):
     report_date = end_local.date().isoformat()
     send_enabled = os.getenv("SEND_MORNING_REPORT", "true").lower() in {"1", "true", "yes"}
     if state.get("last_daily_report") == report_date and not force_report:
-        return
+        # A reserve report is not the final morning bulletin. If an earlier run
+        # delivered a reserve because generation failed, a later scheduled run
+        # must be allowed to regenerate from the now-fresh source set. Do not
+        # resend the same reserve text repeatedly.
+        try:
+            previous_status = json.loads((DATA_DIR / "report_generation_status.json").read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            previous_status = {}
+        if previous_status.get("report_date") == report_date and previous_status.get("report_kind_detail") == "source_reserve":
+            previous_hash = previous_status.get("report_sha256")
+            last_hash = state.get("last_daily_delivery", {}).get("report_sha256")
+            if previous_hash and previous_hash == last_hash:
+                print("Previous morning delivery was reserve; retrying generation on this fresh scheduled run")
+            else:
+                return
+        else:
+            return
     pending = state.get("pending_daily_report", {})
     if pending.get("date") == report_date and pending.get("text") and not force_report:
         if send_enabled:
