@@ -497,6 +497,27 @@ def is_cutoff_bulletin(post, boundary_local):
     )
 
 
+def pre_window_incident(post, report_start_local):
+    """Reject a post published after 08:00 that explicitly describes an earlier same-day incident.
+    
+    Telegram publication time is not event time. In particular, a post at 08:28
+    describing an attack at 03:40 belongs to the previous 08:00 window and must
+    not reappear in the next morning's bulletin.
+    """
+    published = parse_datetime(post.get("published_at"))
+    if published is None or published.astimezone(KYIV).date() != report_start_local.date():
+        return False
+    text = post.get("text", "")
+    if not re.search(r"атак|обстріл|удар|влучан|дрон|бпла", text, re.I):
+        return False
+    clock = re.search(r"(?:(?:близько|приблизно|о|обs*)\s*)(\d{1,2})[:.](\d{2})", text, re.I)
+    if not clock:
+        return False
+    hour = int(clock.group(1))
+    minute = int(clock.group(2))
+    return hour < 8 or (hour == 8 and minute == 0)
+
+
 def report_window_posts(posts, checked_at):
     start_local, end_local, start_utc, end_utc = completed_report_window(checked_at)
     result = []
@@ -504,10 +525,11 @@ def report_window_posts(posts, checked_at):
         published = parse_datetime(post.get("published_at"))
         if published is None or published > checked_at or not is_regional(post):
             continue
-        # The same retrospective 08:00 bulletin cannot belong to both
-        # adjacent windows merely because it was posted a few seconds late.
+        # Publication time selects the broad candidate window. Explicit event
+        # clocks then remove same-day incidents that occurred before 08:00.
         regular = (start_utc <= published < end_utc
-                   and not is_cutoff_bulletin(post, start_local))
+                   and not is_cutoff_bulletin(post, start_local)
+                   and not pre_window_incident(post, start_local))
         # A retrospective official bulletin explicitly headed today's 08:00
         # can be published seconds late. This is NOT a grace period for new
         # attacks or ordinary posts after the cutoff.
