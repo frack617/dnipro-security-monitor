@@ -1,23 +1,5 @@
 [
   {
-    "key": "DniproCityOfficial/17319",
-    "channel": "DniproCityOfficial",
-    "post_id": 17319,
-    "published_at": "2026-12-10T04:43:58+00:00",
-    "url": "https://t.me/DniproCityOfficial/17319",
-    "text": "РАНОК У ДНІПРІ\n🏙\nЗа прогнозами синоптиків очікується хмарна погода.\nТемпература повітря протягом дня від -5° до -1°.\nСхід сонця сьогодні відбувся о 07:18, а захід очікується о 15:45.\nТривалість дня – 08 год. 26 хв.",
-    "source_tier": "primary"
-  },
-  {
-    "key": "DniproCityOfficial/17320",
-    "channel": "DniproCityOfficial",
-    "post_id": 17320,
-    "published_at": "2026-12-10T04:56:01+00:00",
-    "url": "https://t.me/DniproCityOfficial/17320",
-    "text": "❗️\nУВАГА\n❗️\nЗа інформацією ПрАТ «ПЕЕМ «ЦЕК» за розпорядженням диспетчерського центру НЕК «Укренерго»,\n10 ГРУДНЯ з 00:00 до 24:00 застосовуватимуться відключення наступних черг:\n🔹\nЧерга 1.1\n00:00-05:30\n09:00-16:00\n19:30-24:00\n🔹\nЧерга 1.2\n00:00-05:30\n09:00-16:00\n19:30-24:00\n🔹\nЧерга 2.1\n00:00-05:30\n09:00-16:00\n19:30-24:00\n🔹\nЧерга 2.2\n00:00-05:30\n09:00-16:00\n19:30-24:00\n🔹\nЧерга 3.1\n02:00-09:00\n12:30-19:30\n23:00-24:00\n🔹\nЧерга 3.2\n02:00-09:00\n12:30-19:30\n23:00-24:00\n🔹\nЧерга 4.1\n02:00-09:00\n12:30-19:30\n23:00-24:00\n🔹\nЧерга 4.2\n02:00-09:00\n12:30-19:30\n23:00-24:00\n🔹\nЧерга 5.1\n00:00-02:00\n05:30-12:30\n16:00-23:00\n🔹\nЧерга 5.2\n00:00-02:00\n05:30-12:30\n16:00-23:00\n🔹\nЧерга 6.1\n00:00-02:00\n05:30-12:30\n16:00-23:00\n🔹\nЧерга 6.2\n00:00-02:00\n05:30-12:30\n16:00-23:00\n❗️\nВАЖЛИВО\n❗️\nПротягом доби, за розпорядженням НЕК «Укренерго», графік може змінюватися\n‼️",
-    "source_tier": "primary"
-  },
-  {
     "key": "dnepr_operativ/119414",
     "channel": "dnepr_operativ",
     "post_id": 119414,
@@ -6079,5 +6061,68 @@
     "url": "https://t.me/dnepr_operativ/119658",
     "text": "🟢\nДніпровський район\n— відбій повітряної тривоги",
     "source_tier": "secondary"
+  },
+  {
+    "key": "dnepr_operativ/119659",
+    "channel": "dnepr_operativ",
+    "post_id": 119659,
+    "published_at": "2026-12-13T04:28:41+00:00",
+    "url": "https://t.me/dnepr_operativ/119659",
+    "text": "🔴\nДніпровський район\n— повітряна тривога, червоний рівень",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/104128",
+    "channel": "truexadnepr",
+    "post_id": 104128,
+    "published_at": "2026-12-13T04:34:04+00:00",
+    "url": "https://t.me/truexadnepr/104128",
+    "text": "Дрон на місто.\nТруха\n⚡️\nДніпро\n|",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/104129",
+    "channel": "truexadnepr",
+    "post_id": 104129,
+    "published_at": "2026-12-13T04:45:46+00:00",
+    "url": "https://t.me/truexadnepr/104129",
+    "text": "Реактивні по 1 курсом на Лихівку та Божедарівку.\nUPD 06:48:\nвідбій.\nТруха\n⚡️\nДніпро\n|",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "DniproCityOfficial/17469",
+    "channel": "DniproCityOfficial",
+    "post_id": 17469,
+    "published_at": "2026-12-13T04:46:01+00:00",
+    "url": "https://t.me/DniproCityOfficial/17469",
+    "text": "РАНОК У ДНІПРІ\n🏙\nЗа прогнозами синоптиків очікується\nхмарна погода, без істотних опадів.\nТемпература повітря протягом дня\nвід -2° до +2°.\nСхід сонця сьогодні відбувся о 07:22, а захід очікується о 15:44.\nТривалість дня –\n08 год. 22 хв.",
+    "source_tier": "primary"
+  },
+  {
+    "key": "dnepr_operativ/119660",
+    "channel": "dnepr_operativ",
+    "post_id": 119660,
+    "published_at": "2026-12-13T04:48:28+00:00",
+    "url": "https://t.me/dnepr_operativ/119660",
+    "text": "🟢\nДніпровський район\n— відбій повітряної тривоги",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/104130",
+    "channel": "truexadnepr",
+    "post_id": 104130,
+    "published_at": "2026-12-13T04:48:53+00:00",
+    "url": "https://t.me/truexadnepr/104130",
+    "text": "Відбій\n✅",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "DniproCityOfficial/17470",
+    "channel": "DniproCityOfficial",
+    "post_id": 17470,
+    "published_at": "2026-12-13T04:56:01+00:00",
+    "url": "https://t.me/DniproCityOfficial/17470",
+    "text": "❗️\nОЖЕЛЕДИЦЯ\n❗️\n13 грудня у м. Дніпро та області очікується ожеледиця - повідомляє Дніпропетровський РЦМГ.\n❄️\nмокрий сніг\n⛸\nожеледиця\n🟡\nрівень небезпеки - жовтий\nБудьте уважні та обережні\n🩶",
+    "source_tier": "primary"
   }
 ]
