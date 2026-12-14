@@ -61,7 +61,14 @@ def geography_issues(projection):
                 elif expected and expected not in {r['district'] for r in choices}:
                     problem='community_district_mismatch'
                 elif place=='Дніпро' and key(name)!=key('Дніпровська'):
-                    problem='community_in_city_scope'
+                    # A Dnipro-labelled block may explicitly contain a
+                    # "Дніпровський район" qualifier for nearby communities.
+                    # Respect that source geography instead of treating every
+                    # named community in the block as part of the city.
+                    if re.search(r'Дніпровськ(?:ий|ому|ого|а)\s+район', text, re.I) and expected == 'Дніпровський район':
+                        problem=None
+                    else:
+                        problem='community_in_city_scope'
                 if problem:
                     issues.append({'reason':'source_conflict','detail':problem,'name':name,
                                    'place':place,'record_ids':item.get('record_ids',[])})
