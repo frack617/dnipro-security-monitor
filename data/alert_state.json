@@ -1,14 +1,12 @@
 {
   "initialized": true,
   "alerted_keys": [
-    "DniproCityOfficial/17364",
     "DniproCityOfficial/17377",
     "DniproCityOfficial/17434",
     "DniproCityOfficial/17443",
     "DniproCityOfficial/17493",
     "DniproCityOfficial/17497",
     "DniproCityOfficial/17505",
-    "adm_dp/47204",
     "adm_dp/47205",
     "adm_dp/47206",
     "adm_dp/47221",
@@ -24,7 +22,6 @@
     "adm_dp/47281",
     "adm_dp/47282",
     "borys_filatovv/3938",
-    "dnipropetrovskaODA/33923",
     "dnipropetrovskaODA/33924",
     "dnipropetrovskaODA/33937",
     "dnipropetrovskaODA/33951",
@@ -45,7 +42,7 @@
     "gunpvdp/38988"
   ],
   "last_daily_report": "2026-12-14",
-  "last_alert_scan_at": "2026-12-14T06:46:43.332634+00:00",
+  "last_alert_scan_at": "2026-12-14T07:16:43.320056+00:00",
   "pending_alert_keys": [],
   "last_daily_delivery": {
     "date": "2026-12-14",
