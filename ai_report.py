@@ -351,11 +351,11 @@ def enforce_report_frame(text, start_label, end_label, checked_label):
     expected = [point.rstrip(".") for point in REQUIRED_SECTIONS]
     if points == expected:
         text = re.sub(r"(?m)^([123]\.[1-4])[ \t]+", r"\1. ", text)
-    body_match = re.search(r"(?m)^1\.\s+ЗАГАЛЬНА СИТУАЦІЯ У МІСТІ/РАЙОНАХ[ \t]*$", text or "")
+    body_match = re.search(r"(?m)^1\.\s+ЗАГАЛЬНА СИТУАЦІЯ В ОБЛАСТІ \(РАЙОНІ\)[ \t]*$", text or "")
     if not body_match:
         return text
     body = text[body_match.start():].lstrip()
-    body = re.sub(r"(?m)^1\.[ \t]*$", "1. ЗАГАЛЬНА СИТУАЦІЯ У МІСТІ/РАЙОНАХ", body)
+    body = re.sub(r"(?m)^1\.[ \t]*$", "1. ЗАГАЛЬНА СИТУАЦІЯ В ОБЛАСТІ (РАЙОНІ)", body)
     body = re.sub(r"(?m)^2\.[ \t]*$", "2. ІНШІ ПОДІЇ У СФЕРІ БЕЗПЕКИ", body)
     body = re.sub(r"(?m)^3\.[ \t]*$", "3. ІНШЕ", body)
     return (
@@ -387,7 +387,7 @@ def validate_report(text, end_date_label, linked_locations=(), posts=None):
             prefix = caption[:first_ukrainian.start()] if first_ukrainian else caption
             if len(re.findall(r"\b[a-z]{3,}\b", prefix)) >= 3:
                 problems.append("non-Ukrainian section caption")
-    for heading, first_point in (("1. ЗАГАЛЬНА СИТУАЦІЯ У МІСТІ/РАЙОНАХ", "1.1."), ("2. ІНШІ ПОДІЇ У СФЕРІ БЕЗПЕКИ", "2.1."), ("3. ІНШЕ", "3.1.")):
+    for heading, first_point in (("1. ЗАГАЛЬНА СИТУАЦІЯ В ОБЛАСТІ (РАЙОНІ)", "1.1."), ("2. ПОДІЇ У СФЕРІ БЕЗПЕКИ", "2.1."), ("3. ІНШЕ", "3.1.")):
         if len(re.findall(rf"(?m)^{re.escape(heading)}[ \t]*$", stripped)) != 1:
             problems.append("missing or duplicate main heading: " + heading)
         elif (re.search(rf"(?m)^{re.escape(heading)}[ \t]*$", stripped).start()
