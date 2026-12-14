@@ -218,12 +218,17 @@ def claim_plan(registry, report):
             if u.get('place') and r.get('scope')!='Дніпропетровська область':
                 m=re.search(r'(?m)^'+re.escape(u['place'])+r':\n([^\n]+)',report)
                 body=m[1] if m else ''
+            # Local public paragraphs may carry a compact dated prefix such as
+            # "14 грудня:". That label does not alter the source clause; strip
+            # only the presentation prefix before checking source visibility.
+            body_for_claim=body
+            body_for_claim=re.sub(r'^\d{1,2}\s+[А-ЯІЇЄҐа-яіїєґ’ʼ\\x27]+:\s*', '', body_for_claim)
             text=tidy(u['source_text'],r['published_at'])
             from operational_prose import concise
-            visible=any(surface_key(form) in surface_key(body) for form in (text,concise(text if text.endswith(('.', '!', '?')) else text+'.')))
+            visible=any(surface_key(form) in surface_key(body_for_claim) for form in (text,concise(text if text.endswith(('.', '!', '?')) else text+'.')))
             reason='verbatim_or_morphological_rendering' if visible else None
             if not visible:
-                reason=clause_coverage(text,body)
+                reason=clause_coverage(text,body_for_claim)
                 visible=bool(reason)
             if (not visible and re.fullmatch(r'Всюди минулося без постраждалих[.!]?',text,re.I)
                 and 'За цим зведенням, постраждалих немає.' in body):
