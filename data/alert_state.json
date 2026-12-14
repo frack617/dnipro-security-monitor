@@ -22,6 +22,7 @@
     "adm_dp/47275",
     "adm_dp/47280",
     "adm_dp/47281",
+    "adm_dp/47282",
     "borys_filatovv/3938",
     "dnipropetrovskaODA/33923",
     "dnipropetrovskaODA/33924",
@@ -37,6 +38,7 @@
     "dnipropetrovskaODA/33978",
     "dnipropetrovskaODA/33979",
     "dnipropetrovskaODA/33981",
+    "dnipropetrovskaODA/33982",
     "dsns_telegram/82960",
     "dsns_telegram/83081",
     "gunpvdp/38905",
@@ -44,15 +46,15 @@
     "gunpvdp/38987",
     "gunpvdp/38988"
   ],
-  "last_daily_report": "2026-12-13",
-  "last_alert_scan_at": "2026-12-14T06:01:43.572011+00:00",
+  "last_daily_report": "2026-12-14",
+  "last_alert_scan_at": "2026-12-14T06:16:40.736747+00:00",
   "pending_alert_keys": [],
   "last_daily_delivery": {
-    "date": "2026-12-13",
-    "report_sha256": "bedfe3d6468ab49c2218934d092fd889d57f9a24c9ce8e7cf0950792b90b6b89",
-    "run_id": "49092170486",
+    "date": "2026-12-14",
+    "report_sha256": "4a0f9e2966d4835fe40999c88d248bf7a09bdf8f65699856a7683ee8b78fc145",
+    "run_id": "49225704735",
     "confirmed_parts": 2,
-    "confirmed_at": "2026-12-13T09:21:47.695246+00:00"
+    "confirmed_at": "2026-12-14T06:16:52.952128+00:00"
   },
   "daily_report_block_notice": "2026-10-26"
 }
