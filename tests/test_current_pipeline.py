@@ -58,6 +58,16 @@ class CurrentPipelineSmokeTests(unittest.TestCase):
         out = _drop_previous_brief_duplicates(current, previous)
         self.assertEqual([p for p, _ in out], ["Дніпро — 14 грудня, вечір. Російські війська атакували транспортну інфраструктуру міста."])
 
+    def test_previous_brief_keeps_distinct_same_day_attacks(self):
+        from fact_registry import _drop_previous_brief_duplicates
+        previous = "Станом на 14.12.2026 08.00\\n\\n1.2. Обстріли, ракетні атаки та атаки БпЛА\\n\\nДніпро — 13 грудня, вечір. Російські війська атакували транспортну інфраструктуру міста."
+        current = [
+            ("Дніпро — 14 грудня, вечір. Російські війська атакували транспортну інфраструктуру міста.", "1.2"),
+            ("Дніпро — 14 грудня, ніч. Російські війська атакували приватне підприємство.", "1.2"),
+        ]
+        out = _drop_previous_brief_duplicates(current, previous)
+        self.assertEqual(len(out), 2)
+
     def test_reserve_path_is_marked_as_non_final_source_reserve(self):
         from daily_draft import reserve_report
         text = reserve_report([], datetime(2026, 12, 13, 6, 0, tzinfo=timezone.utc))
