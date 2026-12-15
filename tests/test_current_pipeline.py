@@ -34,6 +34,30 @@ class CurrentPipelineSmokeTests(unittest.TestCase):
         self.assertNotIn("1.4.", out)
         self.assertNotIn("2.4.", out)
 
+
+
+    def test_overview_never_repeats_attack_episode(self):
+        from brief_editor import overview
+        registry = {
+            "records": [
+                {"section": "2.1", "display": "Дніпро: уночі безпілотник атакував транспортну інфраструктуру.", "state": "current"},
+                {"section": "1.4", "display": "15 грудня діють погодинні обмеження електропостачання.", "state": "current"},
+            ],
+        }
+        text = overview(registry)
+        self.assertIn("погодинні обмеження", text)
+        self.assertNotRegex(text, r"атакував|безпілотник|транспортну інфраструктуру")
+
+    def test_previous_brief_duplicate_is_removed_but_new_date_is_kept(self):
+        from fact_registry import _drop_previous_brief_duplicates
+        previous = "Станом на 14.12.2026 08.00\n\n1.2. Обстріли, ракетні атаки та атаки БпЛА\n\nДніпро — 13 грудня, вечір. Російські війська атакували транспортну інфраструктуру міста.\n\n2.1. Незаконне поводження зі зброєю та вибухівкою / Резонансні правоохоронні операції\n\nКам’янський район — 14 грудня. Тривала спеціальна поліцейська операція з розшуку підозрюваного."
+        current = [
+            ("Кам’янський район — 14 грудня. Тривала спеціальна поліцейська операція з розшуку підозрюваного.", "2.1"),
+            ("Дніпро — 14 грудня, вечір. Російські війська атакували транспортну інфраструктуру міста.", "1.2"),
+        ]
+        out = _drop_previous_brief_duplicates(current, previous)
+        self.assertEqual([p for p, _ in out], ["Дніпро — 14 грудня, вечір. Російські війська атакували транспортну інфраструктуру міста."])
+
     def test_reserve_path_is_marked_as_non_final_source_reserve(self):
         from daily_draft import reserve_report
         text = reserve_report([], datetime(2026, 12, 13, 6, 0, tzinfo=timezone.utc))
