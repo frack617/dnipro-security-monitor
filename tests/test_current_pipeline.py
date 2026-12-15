@@ -36,6 +36,16 @@ class CurrentPipelineSmokeTests(unittest.TestCase):
 
 
 
+    def test_start_date_morning_bulletin_without_clock_is_not_published(self):
+        from fact_registry import unproven_start_morning_block
+        from datetime import datetime
+        from zoneinfo import ZoneInfo
+        kyiv = ZoneInfo("Europe/Kyiv")
+        start = datetime(2026, 12, 14, 8, 0, tzinfo=kyiv)
+        self.assertTrue(unproven_start_morning_block("Дніпро. Зранку ворог атакував місто.", start, start))
+        self.assertFalse(unproven_start_morning_block("Дніпро. Зранку о 09:30 ворог атакував місто.", start, start))
+        self.assertFalse(unproven_start_morning_block("Дніпро. Зранку ворог атакував місто.", datetime(2026, 12, 15, 7, 30, tzinfo=kyiv), start))
+
     def test_source_cleaner_removes_repost_footer(self):
         from fallback_report import clean_lines
         self.assertEqual(
