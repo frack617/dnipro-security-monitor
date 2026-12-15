@@ -6,7 +6,6 @@ This is a conservative source synopsis, not an assertion of complete coverage.
 """
 import hashlib
 import re
-from difflib import SequenceMatcher
 from datetime import datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
