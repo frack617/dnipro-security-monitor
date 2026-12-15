@@ -26,6 +26,16 @@ CASUALTY = re.compile(r'поран|постраждал|загин|загиб|г
 CONSEQUENCE = re.compile(r'пошкодж|понівеч|зруйн|пожеж|вигор|потрощ|загас|без постраждалих|всі живі|загин|загиб|поран|атак|обстріл|вдар|цілив|удар|травмован|стані|госпіталіз|лікарні', re.I)
 
 
+def unproven_start_morning_block(text, bulletin_time, window_start):
+    """Return True when a start-date morning block has no usable event clock."""
+    if bulletin_time.date() != window_start.date():
+        return False
+    return bool(
+        re.search(r'\b(?:зранку|вранці|ранков\w*)\b', text, re.I)
+        and not TIME.search(text)
+    )
+
+
 def digest(value):
     return hashlib.sha256(value.encode('utf-8')).hexdigest()
 
@@ -377,11 +387,16 @@ def compile_registry(posts, statuses, checked_at):
         if header:
             at, body, blocks = header
             period = at.isoformat()
-            title = f'Обласне зведення на {at:%H:%M %d.%m.%Y}: '
-            intro = make_record(post, section, body, scope='Дніпропетровська область', period=period)
-            intro['display'] = title + body + ('' if body.endswith('.') else '.')
-            intro['incident_time_status'] = 'regional_bulletin_period'
-            bulletins.append(intro)
+            # A bulletin published on the first day of the window can contain
+            # a retrospective regional casualty total for incidents that
+            # happened before 08:00. Do not surface that aggregate as a new
+            # event; concrete blocks are evaluated separately.
+            if at.date() != start.date():
+                title = f'Обласне зведення на {at:%H:%M %d.%m.%Y}: '
+                intro = make_record(post, section, body, scope='Дніпропетровська область', period=period)
+                intro['display'] = title + body + ('' if body.endswith('.') else '.')
+                intro['incident_time_status'] = 'regional_bulletin_period'
+                bulletins.append(intro)
             for block in blocks:
                 # A native bulletin can put two geographies under one bullet.
                 # Keep each paragraph's actual parent instead of placing a
@@ -392,6 +407,13 @@ def compile_registry(posts, statuses, checked_at):
                     block=pieces[0]
                 raw = clean_lines(block)
                 rec = make_record(post, section, raw, scope=public_place(raw), period=period)
+                # An undated "morning" block on the first day is not enough
+                # to prove that the incident happened after the 08:00 cutoff.
+                # Keep it in the audit trail, but never publish it as current.
+                if unproven_start_morning_block(raw, at, start):
+                    rec['state'], rec['reason'] = 'review', 'start_date_morning_episode_time_unproven'
+                    records.append(rec)
+                    continue
                 rec['display'] = shorter_attack(raw)
                 if re.fullmatch(r'Всюди минулося без постраждалих[.!]?', raw, re.I):
                     rec['display'] = f'За цим зведенням (станом на {at:%H:%M %d.%m.%Y}), постраждалих немає.'
