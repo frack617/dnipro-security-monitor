@@ -19,6 +19,7 @@ REPORT_INPUT_FILE = DATA_DIR / "report_input.md"
 STATUS_FILE = DATA_DIR / "status.json"
 ALERT_STATE_FILE = DATA_DIR / "alert_state.json"
 MORNING_REPORT_FILE = DATA_DIR / "morning_report.md"
+PREVIOUS_MORNING_REPORT_FILE = DATA_DIR / "previous_morning_report.md"
 CHANNELS_FILE = ROOT / "channels.txt"
 
 LOOKBACK_HOURS = int(os.getenv("LOOKBACK_HOURS", "72"))
@@ -287,6 +288,31 @@ def read_alert_state():
         return state if isinstance(state, dict) else {"initialized": False, "alerted_keys": []}
     except (OSError, json.JSONDecodeError):
         return {"initialized": False, "alerted_keys": []}
+
+
+def snapshot_previous_morning_report(report_date):
+    """Keep only the immediately preceding delivered report for cross-day deduplication."""
+    if not MORNING_REPORT_FILE.exists():
+        return
+    try:
+        text = MORNING_REPORT_FILE.read_text(encoding="utf-8")
+    except OSError:
+        return
+    match = re.search(r"(?m)^Станом на (\d{2}\.\d{2}\.\d{4})", text)
+    if not match or 'Резервна джерельна довідка' in text:
+        return
+    try:
+        previous_date = datetime.strptime(match.group(1), "%d.%m.%Y").date()
+        current_date = datetime.strptime(report_date, "%Y-%m-%d").date()
+    except ValueError:
+        return
+    if previous_date != current_date - timedelta(days=1):
+        return
+    try:
+        PREVIOUS_MORNING_REPORT_FILE.write_text(text + ("\n" if not text.endswith("\n") else ""),
+                                                  encoding="utf-8")
+    except OSError:
+        return
 
 
 def send_bot_message(text):
@@ -944,6 +970,7 @@ def process_morning_report(posts, statuses, checked_at):
         print("Morning report audit: review="+review["state"]+
               "; report remains delivery-ready for human editorial QC")
     DATA_DIR.mkdir(parents=True, exist_ok=True)
+    snapshot_previous_morning_report(report_date)
     MORNING_REPORT_FILE.write_text(report + "\n", encoding="utf-8")
     run_id = os.getenv("GITHUB_RUN_ID", "local")
     report_hash = hashlib.sha256(report.encode("utf-8")).hexdigest()

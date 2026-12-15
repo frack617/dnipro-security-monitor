@@ -76,65 +76,38 @@ def geography_issues(projection):
 
 
 def overview(registry):
-    """Build a short, fact-bearing overview; never use a generic 'details below' filler."""
-    projection = registry['public_projection']
+    """Build 1.1 from practical current facts only; attack episodes belong to 1.2."""
     records = [
         r for r in registry.get('records', [])
-        if r.get('section') == '2.1'
-        and r.get('display')
+        if r.get('display')
         and r.get('state') not in {'excluded', 'review', 'mirror'}
+        and r.get('section') in {'1.2', '1.4'}
     ]
-    from event_brief import casualty_roles, damage_atoms
 
-    # Prefer the latest dated regional recap for a concrete day-level lead.
-    regional = [
-        r for r in records
-        if r.get('scope') == 'Дніпропетровська область' and r.get('reporting_period')
-    ]
-    regional.sort(key=lambda r: datetime.fromisoformat(r['reporting_period']))
-    if regional:
-        source = tidy(regional[-1]['source_text'], regional[-1].get('published_at'))
-        parts = sentences(source)
-        lead = next(
-            (s for s in parts if re.search(r'атак|удар|обстріл', s, re.I)),
-            None,
-        )
-        facts = []
-        roles = casualty_roles(source) or {}
-        if roles.get('dead'):
-            facts.append(f"загинуло {roles['dead']} людей")
-        if roles.get('injured'):
-            facts.append(f"постраждал{'' if roles['injured'] == 1 else 'о'} {roles['injured']}")
-        if lead:
-            result = [lead]
-            if facts:
-                result.append('За цим зведенням, ' + ' та '.join(facts) + '.')
-            return ' '.join(result)
+    # 1.1 is not a summary of 1.2. It contains only current practical
+    # transport/service/weather facts useful to people in the region.
+    attack_re = re.compile(
+        r'обстріл|атакw*|ударw*|влучw*|бпла|безпілотник|шахед|'
+        r'загинw*|поранw*|постраждалw*|пошкоджw*|зруйнw*|пожежw*',
+        re.I,
+    )
+    practical = []
+    seen = set()
+    for record in records:
+        text = tidy(record.get('display') or record.get('source_text', ''), record.get('published_at'))
+        if not text or attack_re.search(text):
+            continue
+        normalized = re.sub(r'W+', ' ', text.casefold()).strip()
+        if normalized in seen:
+            continue
+        seen.add(normalized)
+        practical.append(text)
+        if len(practical) >= 2:
+            break
 
-    # Fallback: name only locations that have a concrete episode.
-    places = []
-    for item in projection.get('provenance', []):
-        place = item.get('place')
-        text = item.get('text', '')
-        if place and text and place not in places:
-            places.append(place)
-    if not records:
-        return 'У перевірених джерелах повідомлень про атаки за звітний період не виявлено.'
-    if places:
-        labels = ', '.join(places[:5])
-        roles = [casualty_roles(r['source_text']) or {} for r in records]
-        injured = max((x.get('injured', 0) for x in roles), default=0)
-        dead = max((x.get('dead', 0) for x in roles), default=0)
-        sentence = f'Конкретні епізоди атак зафіксовані у: {labels}.'
-        if dead or injured:
-            casualty = []
-            if dead:
-                casualty.append(f'загинуло {dead}')
-            if injured:
-                casualty.append(f'поранено {injured}')
-            sentence += ' ' + ', '.join(casualty) + '.'
-        return sentence
-    return 'За звітний період зафіксовано конкретні епізоди атак; деталі наведено нижче.'
+    if practical:
+        return ' '.join(practical)
+    return 'Додаткових актуальних практичних обмежень за звітний період не виявлено.'
 
 def smooth(text):
     """Grammar-only rules; unknown prose and all quantities remain intact."""
