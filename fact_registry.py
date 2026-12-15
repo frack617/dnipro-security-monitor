@@ -563,7 +563,7 @@ def _previous_public_section(text, section_number, next_number):
     if not text:
         return ''
     match = re.search(
-        rf'(?ms)^{re.escape(section_number)}\.\\s+.*?\\n(.*?)(?=^{re.escape(next_number)}\.\\s|\\Z)',
+        rf'(?ms)^{re.escape(section_number)}\.\s+.*?\n(.*?)(?=^{re.escape(next_number)}\.\s|\Z)',
         text,
     )
     return match.group(1).strip() if match else ''
@@ -571,19 +571,14 @@ def _previous_public_section(text, section_number, next_number):
 
 def _same_dated_episode(current, previous):
     """Return True only for a near-duplicate episode from the immediately previous brief."""
-    current_norm = re.sub(r'\\W+', ' ', current.casefold()).strip()
-    previous_norm = re.sub(r'\\W+', ' ', previous.casefold()).strip()
+    current_norm = re.sub(r'\W+', ' ', current.casefold()).strip()
+    previous_norm = re.sub(r'\W+', ' ', previous.casefold()).strip()
     if not current_norm or not previous_norm:
         return False
 
-    current_dates = set(re.findall(
-        r'\\b\\d{1,2}\\s+(?:січня|лютого|березня|квітня|травня|червня|липня|серпня|вересня|жовтня|листопада|грудня)\\b',
-        current_norm,
-    ))
-    previous_dates = set(re.findall(
-        r'\\b\\d{1,2}\\s+(?:січня|лютого|березня|квітня|травня|червня|липня|серпня|вересня|жовтня|листопада|грудня)\\b',
-        previous_norm,
-    ))
+    date_re = r'\b\d{1,2}\s+(?:січня|лютого|березня|квітня|травня|червня|липня|серпня|вересня|жовтня|листопада|грудня)\b'
+    current_dates = set(re.findall(date_re, current_norm))
+    previous_dates = set(re.findall(date_re, previous_norm))
     if current_dates and previous_dates and not (current_dates & previous_dates):
         return False
 
@@ -604,7 +599,7 @@ def _same_dated_episode(current, previous):
 
     if re.search(
         r'уточн|зросл|збільш|помер|померла|відновл|затриман|знайдено|виявлено|'
-        r'продовж\\w*|трива\\w*|додатков\\w*|нов\\w*\\s+(?:дан|наслід|пошкод)',
+        r'продовж\w*|трива\w*|додатков\w*|нов\w*\s+(?:дан|наслід|пошкод)',
         current_norm,
         re.I,
     ):
@@ -623,7 +618,7 @@ def _drop_previous_brief_duplicates(paragraphs, previous_text):
     for paragraph, section in paragraphs:
         if any(
             _same_dated_episode(paragraph, old)
-            for old in previous_sections.get(section, '').split('\\n\\n')
+            for old in previous_sections.get(section, '').split('\n\n')
             if old.strip()
         ):
             continue
