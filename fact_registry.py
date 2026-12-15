@@ -26,6 +26,16 @@ CASUALTY = re.compile(r'поран|постраждал|загин|загиб|г
 CONSEQUENCE = re.compile(r'пошкодж|понівеч|зруйн|пожеж|вигор|потрощ|загас|без постраждалих|всі живі|загин|загиб|поран|атак|обстріл|вдар|цілив|удар|травмован|стані|госпіталіз|лікарні', re.I)
 
 
+def unproven_start_morning_block(text, bulletin_time, window_start):
+    """Return True when a start-date morning block has no usable event clock."""
+    if bulletin_time.date() != window_start.date():
+        return False
+    return bool(
+        re.search(r'\b(?:зранку|вранці|ранков\w*)\b', text, re.I)
+        and not TIME.search(text)
+    )
+
+
 def digest(value):
     return hashlib.sha256(value.encode('utf-8')).hexdigest()
 
@@ -400,9 +410,7 @@ def compile_registry(posts, statuses, checked_at):
                 # An undated "morning" block on the first day is not enough
                 # to prove that the incident happened after the 08:00 cutoff.
                 # Keep it in the audit trail, but never publish it as current.
-                if (at.date() == start.date()
-                        and re.search(r'\b(?:зранку|вранці|ранков\w*)\b', raw, re.I)
-                        and not TIME.search(raw)):
+                if unproven_start_morning_block(raw, at, start):
                     rec['state'], rec['reason'] = 'review', 'start_date_morning_episode_time_unproven'
                     records.append(rec)
                     continue
