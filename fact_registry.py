@@ -377,11 +377,16 @@ def compile_registry(posts, statuses, checked_at):
         if header:
             at, body, blocks = header
             period = at.isoformat()
-            title = f'Обласне зведення на {at:%H:%M %d.%m.%Y}: '
-            intro = make_record(post, section, body, scope='Дніпропетровська область', period=period)
-            intro['display'] = title + body + ('' if body.endswith('.') else '.')
-            intro['incident_time_status'] = 'regional_bulletin_period'
-            bulletins.append(intro)
+            # A bulletin published on the first day of the window can contain
+            # a retrospective regional casualty total for incidents that
+            # happened before 08:00. Do not surface that aggregate as a new
+            # event; concrete blocks are evaluated separately.
+            if at.date() != start.date():
+                title = f'Обласне зведення на {at:%H:%M %d.%m.%Y}: '
+                intro = make_record(post, section, body, scope='Дніпропетровська область', period=period)
+                intro['display'] = title + body + ('' if body.endswith('.') else '.')
+                intro['incident_time_status'] = 'regional_bulletin_period'
+                bulletins.append(intro)
             for block in blocks:
                 # A native bulletin can put two geographies under one bullet.
                 # Keep each paragraph's actual parent instead of placing a
@@ -392,6 +397,15 @@ def compile_registry(posts, statuses, checked_at):
                     block=pieces[0]
                 raw = clean_lines(block)
                 rec = make_record(post, section, raw, scope=public_place(raw), period=period)
+                # An undated "morning" block on the first day is not enough
+                # to prove that the incident happened after the 08:00 cutoff.
+                # Keep it in the audit trail, but never publish it as current.
+                if (at.date() == start.date()
+                        and re.search(r'\b(?:зранку|вранці|ранков\w*)\b', raw, re.I)
+                        and not TIME.search(raw)):
+                    rec['state'], rec['reason'] = 'review', 'start_date_morning_episode_time_unproven'
+                    records.append(rec)
+                    continue
                 rec['display'] = shorter_attack(raw)
                 if re.fullmatch(r'Всюди минулося без постраждалих[.!]?', raw, re.I):
                     rec['display'] = f'За цим зведенням (станом на {at:%H:%M %d.%m.%Y}), постраждалих немає.'
