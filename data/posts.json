@@ -1,23 +1,5 @@
 [
   {
-    "key": "truexadnepr/104048",
-    "channel": "truexadnepr",
-    "post_id": 104048,
-    "published_at": "2026-12-12T01:41:23+00:00",
-    "url": "https://t.me/truexadnepr/104048",
-    "text": "Гучно.\n⏳\n▶️\nПеревірте свій район прямо зараз.\nНа карті видно актуальну повітряну обстановку:\nhttps://t.me/+0Y-PDAS0Lu82Y2Ri",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "dnepr_operativ/119576",
-    "channel": "dnepr_operativ",
-    "post_id": 119576,
-    "published_at": "2026-12-12T01:57:26+00:00",
-    "url": "https://t.me/dnepr_operativ/119576",
-    "text": "🟢\nДніпровський район\n— відбій повітряної тривоги",
-    "source_tier": "secondary"
-  },
-  {
     "key": "dnepr_operativ/119577",
     "channel": "dnepr_operativ",
     "post_id": 119577,
@@ -6966,7 +6948,7 @@
     "post_id": 104413,
     "published_at": "2026-12-15T01:35:08+00:00",
     "url": "https://t.me/truexadnepr/104413",
-    "text": "Реактив на Синельникове.\nТруха\n⚡️\nДніпро\n|",
+    "text": "Реактив на Синельникове.\nUPD 03:55:\nвідбій.\nТруха\n⚡️\nДніпро\n|",
     "source_tier": "secondary"
   },
   {
@@ -6976,6 +6958,24 @@
     "published_at": "2026-12-15T01:35:50+00:00",
     "url": "https://t.me/dnepr_operativ/119824",
     "text": "🔴\nДніпровський район\n— повітряна тривога, червоний рівень",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "dnepr_operativ/119825",
+    "channel": "dnepr_operativ",
+    "post_id": 119825,
+    "published_at": "2026-12-15T01:54:55+00:00",
+    "url": "https://t.me/dnepr_operativ/119825",
+    "text": "🟢\nДніпровський район\n— відбій повітряної тривоги",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/104415",
+    "channel": "truexadnepr",
+    "post_id": 104415,
+    "published_at": "2026-12-15T01:55:11+00:00",
+    "url": "https://t.me/truexadnepr/104415",
+    "text": "Відбій\n✅",
     "source_tier": "secondary"
   }
 ]
