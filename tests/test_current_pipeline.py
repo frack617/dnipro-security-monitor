@@ -21,15 +21,15 @@ class CurrentPipelineSmokeTests(unittest.TestCase):
         from ai_report import enforce_report_frame
         raw = """1.1. Огляд.\n1.2. Атаки.\n2.1. Зброя.\n2.2. Мінування.\n2.3. ВНП.\n3.1. Транспорт."""
         out = enforce_report_frame(raw, "08:00 12.12.2026", "08:00 13.12.2026", "08:05 13.12.2026")
-        self.assertEqual(re.findall(r"(?m)^([123]\\.\\d)\\.", out), list(PUBLIC))
-        self.assertNotRegex(out, r"(?m)^1\\.[34]\\.")
-        self.assertNotRegex(out, r"(?m)^2\\.4\\.")
+        self.assertEqual(re.findall(r"(?m)^([123]\.\d)\.", out), list(PUBLIC))
+        self.assertNotRegex(out, r"(?m)^1\.[34]\.")
+        self.assertNotRegex(out, r"(?m)^2\.4\.")
 
     def test_layout_renders_only_current_public_sections(self):
         from report_layout import render_report
-        raw = "\\n".join(f"{key}. text" for key in PUBLIC)
+        raw = "\n".join(f"{key}. text" for key in PUBLIC)
         out = render_report(raw, "08:00 12.12.2026", "08:00 13.12.2026", "08:05 13.12.2026")
-        self.assertEqual(re.findall(r"(?m)^([123]\\.\\d)\\.", out), list(PUBLIC))
+        self.assertEqual(re.findall(r"(?m)^([123]\.\d)\.", out), list(PUBLIC))
         self.assertNotIn("1.3.", out)
         self.assertNotIn("1.4.", out)
         self.assertNotIn("2.4.", out)
@@ -57,6 +57,16 @@ class CurrentPipelineSmokeTests(unittest.TestCase):
         ]
         out = _drop_previous_brief_duplicates(current, previous)
         self.assertEqual([p for p, _ in out], ["Дніпро — 14 грудня, вечір. Російські війська атакували транспортну інфраструктуру міста."])
+
+    def test_previous_brief_keeps_distinct_same_day_attacks(self):
+        from fact_registry import _drop_previous_brief_duplicates
+        previous = "Станом на 14.12.2026 08.00\\n\\n1.2. Обстріли, ракетні атаки та атаки БпЛА\\n\\nДніпро — 13 грудня, вечір. Російські війська атакували транспортну інфраструктуру міста."
+        current = [
+            ("Дніпро — 14 грудня, вечір. Російські війська атакували транспортну інфраструктуру міста.", "1.2"),
+            ("Дніпро — 14 грудня, ніч. Російські війська атакували приватне підприємство.", "1.2"),
+        ]
+        out = _drop_previous_brief_duplicates(current, previous)
+        self.assertEqual(len(out), 2)
 
     def test_reserve_path_is_marked_as_non_final_source_reserve(self):
         from daily_draft import reserve_report

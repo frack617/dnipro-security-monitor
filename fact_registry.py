@@ -6,7 +6,6 @@ This is a conservative source synopsis, not an assertion of complete coverage.
 """
 import hashlib
 import re
-from difflib import SequenceMatcher
 from datetime import datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -570,7 +569,13 @@ def _previous_public_section(text, section_number, next_number):
 
 
 def _same_dated_episode(current, previous):
-    """Return True only for a near-duplicate episode from the immediately previous brief."""
+    """Detect a repeated dated episode from the immediately previous brief.
+
+    Wording can legitimately change between official and police updates, so
+    character similarity alone is too brittle. Identity requires the same
+    date, a shared named place, the same event family, and several meaningful
+    shared tokens. Explicit update markers always keep the current paragraph.
+    """
     current_norm = re.sub(r'\W+', ' ', current.casefold()).strip()
     previous_norm = re.sub(r'\W+', ' ', previous.casefold()).strip()
     if not current_norm or not previous_norm:
@@ -590,19 +595,45 @@ def _same_dated_episode(current, previous):
     if not any(place in current_norm and place in previous_norm for place in places):
         return False
 
-    ratio = SequenceMatcher(None, current_norm, previous_norm).ratio()
-    if ratio < 0.80:
-        a, b = set(current_norm.split()), set(previous_norm.split())
-        shared = len(a & b) / max(1, min(len(a), len(b)))
-        if shared < 0.84:
-            return False
+    update_markers = (
+        r'уточн', r'зросл', r'збільш', r'помер', r'відновл', r'затриман',
+        r'знайдено', r'виявлено', r'продовж\w*', r'трива\w*', r'додатков\w*',
+        r'нов\w*\s+(?:дан|наслід|пошкод)',
+    )
+    if any(re.search(pattern, current_norm, re.I) for pattern in update_markers):
+        return False
 
-    if re.search(
-        r'уточн|зросл|збільш|помер|померла|відновл|затриман|знайдено|виявлено|'
-        r'продовж\w*|трива\w*|додатков\w*|нов\w*\s+(?:дан|наслід|пошкод)',
-        current_norm,
-        re.I,
-    ):
+    def family(text):
+        families = []
+        if re.search(r'поліц\w*|операці\w*|розшук\w*|підозрюван\w*', text, re.I):
+            families.append('police_operation')
+        if re.search(r'атак\w*|обстріл\w*|влуч\w*|удар\w*|бпла|безпілотник', text, re.I):
+            families.append('attack')
+        if re.search(r'мінуван\w*', text, re.I):
+            families.append('mining')
+        if re.search(r'вибухонебезпеч\w*|нерозірван\w*|боєприпас|бойов\w*\s+частин', text, re.I):
+            families.append('uxo')
+        return set(families)
+
+    shared_families = family(current_norm) & family(previous_norm)
+    if not shared_families:
+        return False
+
+    stop = {
+        'і', 'й', 'та', 'у', 'в', 'на', 'до', 'з', 'за', 'від', 'по', 'про',
+        'для', 'це', 'ще', 'вже', 'було', 'була', 'був', 'під', 'як', 'що',
+        'район', 'районі', 'громада', 'місто', 'грудня', 'січня', 'лютого',
+        'березня', 'квітня', 'травня', 'червня', 'липня', 'серпня', 'вересня',
+        'жовтня', 'листопада',
+    }
+    tokens_current = {t for t in current_norm.split() if len(t) >= 4 and t not in stop and not t.isdigit()}
+    tokens_previous = {t for t in previous_norm.split() if len(t) >= 4 and t not in stop and not t.isdigit()}
+    shared = tokens_current & tokens_previous
+    # A same-day police operation is a unique operational episode in the
+    # immediately previous brief; for attacks/mining/UXO require at least
+    # two content anchors to avoid collapsing separate same-day incidents.
+    minimum = 1 if 'police_operation' in shared_families else 2
+    if len(shared) < minimum:
         return False
     return True
 
