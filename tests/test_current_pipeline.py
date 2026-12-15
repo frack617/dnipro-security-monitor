@@ -85,6 +85,18 @@ class CurrentPipelineSmokeTests(unittest.TestCase):
         out = _drop_previous_brief_duplicates(current, previous)
         self.assertEqual(len(out), 2)
 
+    def test_safe_reserve_uses_current_six_section_frame(self):
+        from daily_draft import reserve_report
+        text = reserve_report([], datetime(2026, 12, 15, 6, 0, tzinfo=timezone.utc), reason="publication_contract")
+        self.assertEqual(re.findall(r"(?m)^([123]\.\d)\.", text), list(PUBLIC))
+        self.assertIn("1. ЗАГАЛЬНА СИТУАЦІЯ В ОБЛАСТІ (РАЙОНІ)", text)
+        self.assertIn("2.1. Незаконне поводження зі зброєю", text)
+        self.assertIn("3.1. Транспорт, перекриття доріг", text)
+        self.assertNotIn("1.3.", text)
+        self.assertNotIn("1.4.", text)
+        self.assertNotIn("2.4.", text)
+        self.assertIn("не пройшло всі внутрішні перевірки", text)
+
     def test_reserve_path_is_marked_as_non_final_source_reserve(self):
         from daily_draft import reserve_report
         text = reserve_report([], datetime(2026, 12, 13, 6, 0, tzinfo=timezone.utc))

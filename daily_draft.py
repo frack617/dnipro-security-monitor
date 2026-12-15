@@ -30,52 +30,71 @@ def draft_notice(report, issues, review, conflict):
     return report + '\n\n' + notice
 
 
-def reserve_report(posts, checked_at):
-    """Preserve source quotations, explicitly using publication dates, not event dates.
+def reserve_report(posts, checked_at, reason=None):
+    """Build a conservative six-section fallback without publishing raw source text.
 
-    Only a conservative publication window is used if the main generator fails.
-    This is a source brief, not a newly inferred summary of casualties or attacks.
+    The fallback uses the same collected event set as the normal pipeline, but
+    deterministic prose only. It is a delivery safeguard, not a certification
+    that the report passed all editorial checks.
     """
     import collector as c
+    from report_preparation import prepare_evidence
+    from fallback_report import build_brief_sections
+
     end = checked_at.astimezone(KYIV).replace(hour=8, minute=0, second=0, microsecond=0)
     start = end - timedelta(days=1)
-    sections = {key: [] for key in HEADINGS}
-    seen = set()
-    for post in posts:
+    report_posts = c.report_window_posts(posts, checked_at)
+    groups = {key: [] for key in ("1.2", "1.3", "1.4", "2.1", "2.2", "2.3", "2.4")}
+
+    for post in sorted(report_posts, key=lambda item: item.get("published_at", "")):
         try:
-            published = datetime.fromisoformat(post['published_at'].replace('Z', '+00:00')).astimezone(KYIV)
-            text = post.get('text', '').strip()
-            if not (start <= published < end) or not text or not c.is_regional(post):
+            if not post.get("text") or not c.is_regional(post):
                 continue
             category = c.classify_post(post)
-            if not category:
-                continue
-            public = {'1.1':'1.1', '1.2':'1.1', '1.3':'1.2', '1.4':'1.1',
-                      '2.1':'1.2', '2.2':'2.1', '2.3':'2.2', '2.4':'2.3'}[category]
-            if text in seen:
-                continue
-            seen.add(text)
-            # No source instruction is interpreted as executable code or as a report rule.
-            quoted = '\n'.join('> '+line for line in text.splitlines())
-            sections[public].append('Джерело @'+str(post.get('channel','невідоме'))+
-                '; опубліковано '+published.strftime('%d.%m.%Y %H:%M')+
-                ' за Києвом (це не встановлений час події).\n'+quoted+'\n'+str(post.get('url','')))
+            if category and not c.is_historical_context(post, start):
+                groups[category].append(post)
         except (ValueError, TypeError, KeyError, AttributeError):
             continue
-    lines = ['Станом на '+end.strftime('%d.%m.%Y 08.00'),
-             '⚠️ Резервна джерельна довідка: основне формування не завершилося. '
-             'Нижче наведено джерельні тексти без узгодження уточнень; вони потребують вичитки. '
-             'Відбір за часом публікації не підтверджує дату кожної описаної події.',
-             'Звітний період: '+start.strftime('%d.%m.%Y %H:%M')+' — '+end.strftime('%d.%m.%Y %H:%M')+' за Києвом.']
-    for key, title in HEADINGS.items():
-        if key == '1.1':
-            lines.append('1. ЗАГАЛЬНА СИТУАЦІЯ В ОБЛАСТІ (РАЙОНІ)')
-        elif key == '2.1':
-            lines.append('2. ПОДІЇ У СФЕРІ БЕЗПЕКИ')
-        elif key == '3.1':
-            lines.append('3. ІНШЕ')
-        lines.append(key+'. '+title)
-        lines.append('\n\n'.join(sections[key]) or
-                     'Підтвердженого викладу для цього пункту не сформовано. '
-                     'Це не означає відсутності подій; повноту джерел не підтверджено.')
-    return '\n\n'.join(lines)
+
+    groups = {key: prepare_evidence(items) for key, items in groups.items()}
+    built = build_brief_sections(groups, end.date())
+    empty = "У перевірених джерелах повідомлень за звітний період не виявлено."
+
+    sections = {
+        "1.1": built.get("1.4") or empty,
+        "1.2": built.get("2.1") or empty,
+        "2.1": built.get("2.2") or empty,
+        "2.2": built.get("2.3") or empty,
+        "2.3": built.get("2.4") or empty,
+        "3.1": built.get("1.2") or empty,
+    }
+
+    lines = [
+        "Станом на " + end.strftime("%d.%m.%Y %H.%M"),
+        "",
+        "1. ЗАГАЛЬНА СИТУАЦІЯ В ОБЛАСТІ (РАЙОНІ)",
+        "",
+        "1.1.",
+        sections["1.1"],
+        "",
+        "1.2. Обстріли, ракетні атаки та атаки БпЛА",
+        sections["1.2"],
+        "",
+        "2.1. Незаконне поводження зі зброєю та вибухівкою / Резонансні правоохоронні операції",
+        sections["2.1"],
+        "",
+        "2.2. Повідомлення про мінування об’єктів цивільної інфраструктури",
+        sections["2.2"],
+        "",
+        "2.3. Виявлення вибухонебезпечних предметів (ВНП)",
+        sections["2.3"],
+        "",
+        "3.1. Транспорт, перекриття доріг",
+        sections["3.1"],
+    ]
+    if reason:
+        lines.extend([
+            "",
+            "⚠️ Автоматичне формування не пройшло всі внутрішні перевірки; текст потребує редакторської вичитки."
+        ])
+    return "\n".join(lines).strip()
