@@ -1,23 +1,5 @@
 [
   {
-    "key": "dnepr_operativ/119595",
-    "channel": "dnepr_operativ",
-    "post_id": 119595,
-    "published_at": "2026-12-12T06:07:01+00:00",
-    "url": "https://t.me/dnepr_operativ/119595",
-    "text": "🟢\nДніпровський район\n— відбій повітряної тривоги",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/104075",
-    "channel": "truexadnepr",
-    "post_id": 104075,
-    "published_at": "2026-12-12T06:07:11+00:00",
-    "url": "https://t.me/truexadnepr/104075",
-    "text": "Відбій\n✅",
-    "source_tier": "secondary"
-  },
-  {
     "key": "DniproCityOfficial/17428",
     "channel": "DniproCityOfficial",
     "post_id": 17428,
@@ -6705,6 +6687,24 @@
     "published_at": "2026-12-15T05:58:10+00:00",
     "url": "https://t.me/truexadnepr/104423",
     "text": "Реактивні БпЛА на кордоні із Запоріжжям.\nТруха\n⚡️\nДніпро\n|",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "dnepr_operativ/119831",
+    "channel": "dnepr_operativ",
+    "post_id": 119831,
+    "published_at": "2026-12-15T06:02:00+00:00",
+    "url": "https://t.me/dnepr_operativ/119831",
+    "text": "🟢\nДніпровський район\n— відбій повітряної тривоги",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "hyevuy_dnepr/104392",
+    "channel": "hyevuy_dnepr",
+    "post_id": 104392,
+    "published_at": "2026-12-15T06:12:02+00:00",
+    "url": "https://t.me/hyevuy_dnepr/104392",
+    "text": "Уночі на Перемозі-6 після відновлення світла вибухнув трансформатор.\n➡\n️Надіслати інформацію",
     "source_tier": "secondary"
   }
 ]
