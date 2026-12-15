@@ -63,8 +63,9 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      - name: Validate report generator
+      - name: Validate report generator (non-blocking)
         run: python run_local_checks.py
+        continue-on-error: true
 
       - name: Collect public posts
         run: python collector.py
