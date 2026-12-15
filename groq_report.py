@@ -20,6 +20,8 @@ MAX_COMPLETION = 3200
 
 def clean_source_text(text):
     text = re.sub(r"https?://\S+|@[A-Za-z0-9_]+|#[\w_]+", "", text)
+    # Telegram repost footers are metadata, not operational facts.
+    text = re.sub(r"\s*(?:[—–-]\s*)?(?:Труха(?:\s+Дніпро)?|ДніпроОВА)\s*\|?\s*$", "", text, flags=re.I)
     lines = [line.strip() for line in text.splitlines()]
     lines = [line for line in lines if line.lower() not in
              {"сайт", "fb", "x", "ig", "yt", "tt", "деталі", "тут", ".", "•"}]
