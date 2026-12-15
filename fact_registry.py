@@ -6,6 +6,7 @@ This is a conservative source synopsis, not an assertion of complete coverage.
 """
 import hashlib
 import re
+from difflib import SequenceMatcher
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
@@ -557,6 +558,66 @@ def compile_registry(posts, statuses, checked_at):
     return registry
 
 
+def _previous_public_section(text, section, next_section):
+    if not text:
+        return ''
+    start = re.search(rf'(?m)^{re.escape(section)}(?:\\.\\s+|\\s*$)', text)
+    if not start:
+        return ''
+    stop = re.search(rf'(?m)^{re.escape(next_section)}(?:\\.\\s+|\\s*$)', text[start.end():])
+    end = start.end() + stop.start() if stop else len(text)
+    return text[start.end():end].strip()
+
+
+def _same_dated_episode(current, previous):
+    """Return True only for a near-duplicate episode from the immediately previous brief."""
+    current_norm = re.sub(r'\\W+', ' ', current.casefold()).strip()
+    previous_norm = re.sub(r'\\W+', ' ', previous.casefold()).strip()
+    if not current_norm or not previous_norm:
+        return False
+
+    current_dates = set(re.findall(r'\\b\\d{1,2}\\s+(?:січня|лютого|березня|квітня|травня|червня|липня|серпня|вересня|жовтня|листопада|грудня)\\b', current_norm))
+    previous_dates = set(re.findall(r'\\b\\d{1,2}\\s+(?:січня|лютого|березня|квітня|травня|червня|липня|серпня|вересня|жовтня|листопада|грудня)\\b', previous_norm))
+    if current_dates and previous_dates and not (current_dates & previous_dates):
+        return False
+
+    places = (
+        'дніпро', 'кам’янське', "кам'янське", 'нікополь', 'марганець',
+        'кривий ріг', 'павлоград', 'синельникове', 'гречаноподівська',
+        'червоногригорівська',
+    )
+    if not any(place in current_norm and place in previous_norm for place in places):
+        return False
+
+    ratio = SequenceMatcher(None, current_norm, previous_norm).ratio()
+    if ratio < 0.80:
+        a, b = set(current_norm.split()), set(previous_norm.split())
+        shared = len(a & b) / max(1, min(len(a), len(b)))
+        if shared < 0.84:
+            return False
+
+    if re.search(r'уточн|зросл|збільш|помер|померла|відновл|затриман|знайдено|виявлено|'
+                 r'продовж\\w*|трива\\w*|додатков\\w*|нов\\w*\\s+(?:дан|наслід|пошкод)',
+                 current_norm, re.I):
+        return False
+    return True
+
+
+def _drop_previous_brief_duplicates(paragraphs, previous_text):
+    if not previous_text:
+        return paragraphs
+    previous_sections = {
+        '1.2': _previous_public_section(previous_text, '1.2. Обстріли, ракетні атаки та атаки БпЛА', '2.1.'),
+        '2.1': _previous_public_section(previous_text, '2.1. Незаконне поводження зі зброєю та вибухівкою / Резонансні правоохоронні операції', '2.2.'),
+    }
+    result = []
+    for paragraph, section in paragraphs:
+        if any(_same_dated_episode(paragraph, old) for old in previous_sections.get(section, '').split('\\n\\n') if old.strip()):
+            continue
+        result.append((paragraph, section))
+    return result
+
+
 def render_registry(registry):
     """Render immutable paragraphs with fixed geographic and temporal scopes."""
     from report_layout import PUBLIC_TITLES
@@ -580,8 +641,21 @@ def render_registry(registry):
     for t in sections['1.2']:
         if re.search(r'обстріл|атак\w*|повітрян\\w*\s+тривог|повітрян\\w*\s+небезпек|знеструмлен|відключен\w*\s+(?:електро|тягов)|тягов\\w*\s+підстанц|пошкоджен\w*\s+(?:дорог|мост|колі|інфраструктур)|наслідк\w*\s+(?:атак|обстріл)', t, re.I):
             transport.append(transport_prose(t))
-    public = {'1.1': general, '1.2': public_attack_paragraphs(registry),
-              '2.1': [tidy(t) for t in sections['2.2']],
+    attack_public = public_attack_paragraphs(registry)
+    previous_report = ''
+    try:
+        previous_report = (Path(__file__).parent / 'data' / 'previous_morning_report.md').read_text(encoding='utf-8')
+    except OSError:
+        previous_report = ''
+    filtered_pairs = _drop_previous_brief_duplicates(
+        [(paragraph, '1.2') for paragraph in attack_public] +
+        [(tidy(t), '2.1') for t in sections['2.2']],
+        previous_report,
+    )
+    filtered_attack = [p for p, section in filtered_pairs if section == '1.2']
+    filtered_operations = [p for p, section in filtered_pairs if section == '2.1']
+    public = {'1.1': general, '1.2': filtered_attack,
+              '2.1': filtered_operations,
               '2.2': [tidy(t) for t in sections['2.3']],
               '2.3': [tidy(t) for t in sections['2.4']],
               '3.1': transport or [EMPTY]}
