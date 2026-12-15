@@ -11,7 +11,18 @@ import sys
 import tempfile
 
 
-SMOKE_SCRIPT = r'''\nimport sys\nimport unittest\nsys.path.insert(0, '.')\nsys.path.insert(0, 'tests')\nresult = unittest.TextTestRunner(verbosity=2).run(unittest.defaultTestLoader.loadTestsFromName('test_current_pipeline'))\nsys.exit(not result.wasSuccessful())\n'''\n\nCHECK_SCRIPT = r'''
+SMOKE_SCRIPT = r'''
+import sys
+import unittest
+sys.path.insert(0, '.')
+sys.path.insert(0, 'tests')
+result = unittest.TextTestRunner(verbosity=2).run(
+    unittest.defaultTestLoader.loadTestsFromName('test_current_pipeline')
+)
+sys.exit(not result.wasSuccessful())
+'''
+
+CHECK_SCRIPT = r'''
 import sys
 import unittest
 from unittest.mock import patch
@@ -23,6 +34,7 @@ with patch('requests.sessions.Session.request', side_effect=AssertionError(
     result = unittest.TextTestRunner().run(unittest.defaultTestLoader.discover('tests'))
 sys.exit(not result.wasSuccessful())
 '''
+
 
 
 def run_checks(source=None):
