@@ -21,15 +21,15 @@ class CurrentPipelineSmokeTests(unittest.TestCase):
         from ai_report import enforce_report_frame
         raw = """1.1. Огляд.\n1.2. Атаки.\n2.1. Зброя.\n2.2. Мінування.\n2.3. ВНП.\n3.1. Транспорт."""
         out = enforce_report_frame(raw, "08:00 12.12.2026", "08:00 13.12.2026", "08:05 13.12.2026")
-        self.assertEqual(re.findall(r"(?m)^([123]\\.\\d)\\.", out), list(PUBLIC))
-        self.assertNotRegex(out, r"(?m)^1\\.[34]\\.")
-        self.assertNotRegex(out, r"(?m)^2\\.4\\.")
+        self.assertEqual(re.findall(r"(?m)^([123]\.\d)\.", out), list(PUBLIC))
+        self.assertNotRegex(out, r"(?m)^1\.[34]\.")
+        self.assertNotRegex(out, r"(?m)^2\.4\.")
 
     def test_layout_renders_only_current_public_sections(self):
         from report_layout import render_report
-        raw = "\\n".join(f"{key}. text" for key in PUBLIC)
+        raw = "\n".join(f"{key}. text" for key in PUBLIC)
         out = render_report(raw, "08:00 12.12.2026", "08:00 13.12.2026", "08:05 13.12.2026")
-        self.assertEqual(re.findall(r"(?m)^([123]\\.\\d)\\.", out), list(PUBLIC))
+        self.assertEqual(re.findall(r"(?m)^([123]\.\d)\.", out), list(PUBLIC))
         self.assertNotIn("1.3.", out)
         self.assertNotIn("1.4.", out)
         self.assertNotIn("2.4.", out)
