@@ -299,7 +299,7 @@ def snapshot_previous_morning_report(report_date):
     except OSError:
         return
     match = re.search(r"(?m)^Станом на (\d{2}\.\d{2}\.\d{4})", text)
-    if not match:
+    if not match or 'Резервна джерельна довідка' in text:
         return
     try:
         previous_date = datetime.strptime(match.group(1), "%d.%m.%Y").date()
