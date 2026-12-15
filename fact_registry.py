@@ -559,15 +559,14 @@ def compile_registry(posts, statuses, checked_at):
     return registry
 
 
-def _previous_public_section(text, section, next_section):
+def _previous_public_section(text, section_number, next_number):
     if not text:
         return ''
-    start = re.search(rf'(?m)^{re.escape(section)}(?:\\.\\s+|\\s*$)', text)
-    if not start:
-        return ''
-    stop = re.search(rf'(?m)^{re.escape(next_section)}(?:\\.\\s+|\\s*$)', text[start.end():])
-    end = start.end() + stop.start() if stop else len(text)
-    return text[start.end():end].strip()
+    match = re.search(
+        rf'(?ms)^{re.escape(section_number)}\.\\s+.*?\\n(.*?)(?=^{re.escape(next_number)}\.\\s|\\Z)',
+        text,
+    )
+    return match.group(1).strip() if match else ''
 
 
 def _same_dated_episode(current, previous):
@@ -577,8 +576,14 @@ def _same_dated_episode(current, previous):
     if not current_norm or not previous_norm:
         return False
 
-    current_dates = set(re.findall(r'\\b\\d{1,2}\\s+(?:січня|лютого|березня|квітня|травня|червня|липня|серпня|вересня|жовтня|листопада|грудня)\\b', current_norm))
-    previous_dates = set(re.findall(r'\\b\\d{1,2}\\s+(?:січня|лютого|березня|квітня|травня|червня|липня|серпня|вересня|жовтня|листопада|грудня)\\b', previous_norm))
+    current_dates = set(re.findall(
+        r'\\b\\d{1,2}\\s+(?:січня|лютого|березня|квітня|травня|червня|липня|серпня|вересня|жовтня|листопада|грудня)\\b',
+        current_norm,
+    ))
+    previous_dates = set(re.findall(
+        r'\\b\\d{1,2}\\s+(?:січня|лютого|березня|квітня|травня|червня|липня|серпня|вересня|жовтня|листопада|грудня)\\b',
+        previous_norm,
+    ))
     if current_dates and previous_dates and not (current_dates & previous_dates):
         return False
 
@@ -597,9 +602,12 @@ def _same_dated_episode(current, previous):
         if shared < 0.84:
             return False
 
-    if re.search(r'уточн|зросл|збільш|помер|померла|відновл|затриман|знайдено|виявлено|'
-                 r'продовж\\w*|трива\\w*|додатков\\w*|нов\\w*\\s+(?:дан|наслід|пошкод)',
-                 current_norm, re.I):
+    if re.search(
+        r'уточн|зросл|збільш|помер|померла|відновл|затриман|знайдено|виявлено|'
+        r'продовж\\w*|трива\\w*|додатков\\w*|нов\\w*\\s+(?:дан|наслід|пошкод)',
+        current_norm,
+        re.I,
+    ):
         return False
     return True
 
@@ -608,15 +616,20 @@ def _drop_previous_brief_duplicates(paragraphs, previous_text):
     if not previous_text:
         return paragraphs
     previous_sections = {
-        '1.2': _previous_public_section(previous_text, '1.2. Обстріли, ракетні атаки та атаки БпЛА', '2.1.'),
-        '2.1': _previous_public_section(previous_text, '2.1. Незаконне поводження зі зброєю та вибухівкою / Резонансні правоохоронні операції', '2.2.'),
+        '1.2': _previous_public_section(previous_text, '1.2', '2.1'),
+        '2.1': _previous_public_section(previous_text, '2.1', '2.2'),
     }
     result = []
     for paragraph, section in paragraphs:
-        if any(_same_dated_episode(paragraph, old) for old in previous_sections.get(section, '').split('\\n\\n') if old.strip()):
+        if any(
+            _same_dated_episode(paragraph, old)
+            for old in previous_sections.get(section, '').split('\\n\\n')
+            if old.strip()
+        ):
             continue
         result.append((paragraph, section))
     return result
+
 
 
 def render_registry(registry):
