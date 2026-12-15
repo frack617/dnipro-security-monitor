@@ -36,6 +36,13 @@ class CurrentPipelineSmokeTests(unittest.TestCase):
 
 
 
+    def test_source_cleaner_removes_repost_footer(self):
+        from fallback_report import clean_lines
+        self.assertEqual(
+            clean_lines("Ворог атакував транспортну інфраструктуру. Труха Дніпро |"),
+            "Ворог атакував транспортну інфраструктуру."
+        )
+
     def test_overview_never_repeats_attack_episode(self):
         from brief_editor import overview
         registry = {
