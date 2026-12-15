@@ -932,6 +932,7 @@ def process_morning_report(posts, statuses, checked_at):
     except (OSError, ValueError):
         previous = {}
     generation_error = None
+    contract_issues = []
     try:
         registry = compile_registry(posts, statuses, checked_at)
         report = render_registry(registry)
@@ -940,7 +941,7 @@ def process_morning_report(posts, statuses, checked_at):
         registry['publication_issues'] = contract_issues
         input_digest = review_input_digest(registry, report)
         if contract_issues:
-            review = {'state':'local_contract', 'requests':0, 'provider':None, 'issues':[]}
+            raise ValueError('publication_contract')
         elif registry['review_required']:
             review = {'state':'local_conflict', 'requests':0, 'provider':None, 'issues':[]}
         else:
@@ -953,14 +954,15 @@ def process_morning_report(posts, statuses, checked_at):
                               'issues':[], 'error_type':type(error).__name__}
         validate_core_text(report, registry)
     except Exception as error:
-        # Rendering/validation failures must not suppress the day's source brief.
-        # Never reuse yesterday's report or certify incomplete data as complete.
+        # Rendering/validation failures must not suppress delivery, but an
+        # unverified source_core must never be delivered as if it passed the
+        # publication contract. Switch to the deterministic six-section reserve.
         generation_error = type(error).__name__
-        report = reserve_report(posts, checked_at)
+        report = reserve_report(posts, checked_at, reason=generation_error)
         registry = {'window':{'start':start_local.isoformat(), 'end':end_local.isoformat()},
                     'records':[], 'coverage_unproven':True, 'review_required':True,
                     'generation_error':generation_error}
-        contract_issues = ['generation_error:'+generation_error]
+        contract_issues = list(contract_issues) + ['generation_error:'+generation_error]
         input_digest = None
         review = {'state':'generation_failed', 'requests':0, 'provider':None, 'issues':[]}
     needs_review = (bool(contract_issues) or registry['review_required'] or bool(review['issues'])
@@ -997,7 +999,7 @@ def process_morning_report(posts, statuses, checked_at):
     }
     generation_file = DATA_DIR / "report_generation_status.json"
     generation_file.write_text(json.dumps(status, ensure_ascii=False, indent=2)+"\n", encoding="utf-8")
-    print("Morning report prepared: source_core; review="+review["state"])
+    print("Morning report prepared: "+("source_reserve" if generation_error else "source_core")+"; review="+review["state"])
     if not send_enabled:
         print("Morning report dry run: Telegram sending disabled")
         return
