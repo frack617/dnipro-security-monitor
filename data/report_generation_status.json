@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-16T06:21:40.929954+00:00",
+  "checked_at": "2026-12-16T06:51:41.041665+00:00",
   "report_date": "2026-12-16",
-  "run_id": "49734141591",
+  "run_id": "49738516271",
   "report_sha256": "c4d048141f302877ab5cbe06475434a709bc84b57b30f66bb5d33293e091d065",
   "report_kind": "source_core",
   "author_failure_type": null,
@@ -24,11 +24,7 @@
   "report_kind_detail": "source_reserve",
   "review_input_sha256": null,
   "publication_issues": [
-    "public_format",
-    "raw_address_to_readers",
-    "lost_source_claim",
-    "unsupported_incident_clock",
-    "generation_error:ValueError"
+    "generation_error:NameError"
   ],
   "coverage_complete": false,
   "delivery_state": "confirmed"

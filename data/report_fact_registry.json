@@ -6,8 +6,8 @@
   "records": [],
   "coverage_unproven": true,
   "review_required": true,
-  "generation_error": "ValueError",
-  "run_id": "49734141591",
+  "generation_error": "NameError",
+  "run_id": "49738516271",
   "report_sha256": "c4d048141f302877ab5cbe06475434a709bc84b57b30f66bb5d33293e091d065",
   "review": {
     "state": "generation_failed",
