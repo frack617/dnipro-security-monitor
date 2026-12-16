@@ -7388,5 +7388,43 @@
     "url": "https://t.me/truexadnepr/104501",
     "text": "Реактивний БпЛА в напрямку Дніпра з півночі.\nТруха\n⚡️\nДніпро\n|",
     "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/104502",
+    "channel": "truexadnepr",
+    "post_id": 104502,
+    "published_at": "2026-12-16T06:10:07+00:00",
+    "url": "https://t.me/truexadnepr/104502",
+    "text": "Пішов на Божедарівку.\nТруха\n⚡️\nДніпро\n|",
+    "reply_to": "truexadnepr/104501",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "dnepr_operativ/119913",
+    "channel": "dnepr_operativ",
+    "post_id": 119913,
+    "published_at": "2026-12-16T06:14:22+00:00",
+    "url": "https://t.me/dnepr_operativ/119913",
+    "text": "🟡\nДніпровський район\n— повітряна тривога, жовтий рівень",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/104503",
+    "channel": "truexadnepr",
+    "post_id": 104503,
+    "published_at": "2026-12-16T06:14:22+00:00",
+    "url": "https://t.me/truexadnepr/104503",
+    "text": "ПОВІТРЯНА ТРИВОГА\n📍\nВідкривайте онлайн мапу польоту БпЛА та ракет для Дніпра та області\n👇\n[ ВІДКРИТИ МАПУ ]",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "dsns_telegram/83299",
+    "channel": "dsns_telegram",
+    "post_id": 83299,
+    "published_at": "2026-12-16T06:19:16+00:00",
+    "url": "https://t.me/dsns_telegram/83299",
+    "text": "‼️\nUPD: до 18 зросла кількість постраждалих внаслідок російських авіаударів по Запоріжжю 15 грудня. Серед них - двоє дітей.\n‼️",
+    "reply_to": "dsns_telegram/83272",
+    "source_tier": "primary"
   }
 ]
