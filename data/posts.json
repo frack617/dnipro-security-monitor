@@ -1,64 +1,5 @@
 [
   {
-    "key": "truexadnepr/104265",
-    "channel": "truexadnepr",
-    "post_id": 104265,
-    "published_at": "2026-12-13T21:27:00+00:00",
-    "url": "https://t.me/truexadnepr/104265",
-    "text": "Останній кружляє між Синельникове та Дніпром.\nТруха\n⚡️\nДніпро\n|",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/104266",
-    "channel": "truexadnepr",
-    "post_id": 104266,
-    "published_at": "2026-12-13T21:29:13+00:00",
-    "url": "https://t.me/truexadnepr/104266",
-    "text": "На Слобожанське.\nТруха\n⚡️\nДніпро\n|",
-    "reply_to": "truexadnepr/104265",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/104267",
-    "channel": "truexadnepr",
-    "post_id": 104267,
-    "published_at": "2026-12-13T21:32:20+00:00",
-    "url": "https://t.me/truexadnepr/104267",
-    "text": "ЮМЗ – увага.\nТруха\n⚡️\nДніпро\n|",
-    "reply_to": "truexadnepr/104266",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/104268",
-    "channel": "truexadnepr",
-    "post_id": 104268,
-    "published_at": "2026-12-13T21:34:06+00:00",
-    "url": "https://t.me/truexadnepr/104268",
-    "text": "Вилетів з міста на південь.\nТруха\n⚡️\nДніпро\n|",
-    "reply_to": "truexadnepr/104267",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/104269",
-    "channel": "truexadnepr",
-    "post_id": 104269,
-    "published_at": "2026-12-13T21:36:44+00:00",
-    "url": "https://t.me/truexadnepr/104269",
-    "text": "Робить коло і знову у бік Дніпра.\nТруха\n⚡️\nДніпро\n|",
-    "reply_to": "truexadnepr/104268",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/104270",
-    "channel": "truexadnepr",
-    "post_id": 104270,
-    "published_at": "2026-12-13T21:40:40+00:00",
-    "url": "https://t.me/truexadnepr/104270",
-    "text": "На Центр.\nТруха\n⚡️\nДніпро\n|",
-    "reply_to": "truexadnepr/104269",
-    "source_tier": "secondary"
-  },
-  {
     "key": "truexadnepr/104271",
     "channel": "truexadnepr",
     "post_id": 104271,
@@ -6961,6 +6902,33 @@
     "published_at": "2026-12-16T21:09:01+00:00",
     "url": "https://t.me/truexadnepr/104577",
     "text": "Відбій\n✅",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "dnepr_operativ/119971",
+    "channel": "dnepr_operativ",
+    "post_id": 119971,
+    "published_at": "2026-12-16T21:20:34+00:00",
+    "url": "https://t.me/dnepr_operativ/119971",
+    "text": "🔴\nДніпровський район\n— повітряна тривога, червоний рівень",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/104578",
+    "channel": "truexadnepr",
+    "post_id": 104578,
+    "published_at": "2026-12-16T21:20:42+00:00",
+    "url": "https://t.me/truexadnepr/104578",
+    "text": "ПОВІТРЯНА ТРИВОГА\n📍\nВідкривайте онлайн мапу польоту БпЛА та ракет для Дніпра та області\n👇\n[ ВІДКРИТИ МАПУ ]",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/104579",
+    "channel": "truexadnepr",
+    "post_id": 104579,
+    "published_at": "2026-12-16T21:22:21+00:00",
+    "url": "https://t.me/truexadnepr/104579",
+    "text": "Реактивний курсом на Дніпро.\nТруха\n⚡️\nДніпро\n|",
     "source_tier": "secondary"
   }
 ]
