@@ -1,51 +1,5 @@
 [
   {
-    "key": "dnepr_operativ/119655",
-    "channel": "dnepr_operativ",
-    "post_id": 119655,
-    "published_at": "2026-12-13T00:31:06+00:00",
-    "url": "https://t.me/dnepr_operativ/119655",
-    "text": "🔴\nДніпровський район\n— повітряна тривога, червоний рівень",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/104118",
-    "channel": "truexadnepr",
-    "post_id": 104118,
-    "published_at": "2026-12-13T00:32:17+00:00",
-    "url": "https://t.me/truexadnepr/104118",
-    "text": "Реактив на Дніпро.\nТруха\n⚡️\nДніпро\n|",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/104119",
-    "channel": "truexadnepr",
-    "post_id": 104119,
-    "published_at": "2026-12-13T00:32:45+00:00",
-    "url": "https://t.me/truexadnepr/104119",
-    "text": "По реактиву на Кам'янське, Магдалинівку.\nТруха\n⚡️\nДніпро\n|",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/104120",
-    "channel": "truexadnepr",
-    "post_id": 104120,
-    "published_at": "2026-12-13T00:35:29+00:00",
-    "url": "https://t.me/truexadnepr/104120",
-    "text": "Залітає у місто.\nUPD 02:41:\nвідбій.\nТруха\n⚡️\nДніпро\n|",
-    "reply_to": "truexadnepr/104118",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/104121",
-    "channel": "truexadnepr",
-    "post_id": 104121,
-    "published_at": "2026-12-13T00:35:41+00:00",
-    "url": "https://t.me/truexadnepr/104121",
-    "text": "Гучно.\n😁\nЛюди масово перевіряють цю карту під час тривог\n— рух цілей по районах уже доступний онлайн:\n➡️\nhttps://t.me/+aAMA8Cq1LV9hNzhi",
-    "source_tier": "secondary"
-  },
-  {
     "key": "dnepr_operativ/119656",
     "channel": "dnepr_operativ",
     "post_id": 119656,
