@@ -1,69 +1,5 @@
 [
   {
-    "key": "dnipropetrovskaODA/33982",
-    "channel": "dnipropetrovskaODA",
-    "post_id": 33982,
-    "published_at": "2026-12-14T06:04:21+00:00",
-    "url": "https://t.me/dnipropetrovskaODA/33982",
-    "text": "❗️\nВорог атакував транспортну інфраструктуру у Дніпрі.\nПопередньо, загинула людина. Інформація про постраждалих уточнюється.",
-    "source_tier": "primary"
-  },
-  {
-    "key": "truexadnepr/104299",
-    "channel": "truexadnepr",
-    "post_id": 104299,
-    "published_at": "2026-12-14T06:04:31+00:00",
-    "url": "https://t.me/truexadnepr/104299",
-    "text": "❗️\nВорог атакував транспортну інфраструктуру у Дніпрі,\n– ОВА.\nПопередньо, загинула людина. Інформація про постраждалих уточнюється.\nТруха\n⚡️\nДніпро\n|",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "adm_dp/47282",
-    "channel": "adm_dp",
-    "post_id": 47282,
-    "published_at": "2026-12-14T06:04:41+00:00",
-    "url": "https://t.me/adm_dp/47282",
-    "text": "❗️\nВорог атакував транспортну інфраструктуру у Дніпрі.\nПопередньо, загинула людина. Інформація про постраждалих уточнюється.",
-    "source_tier": "primary"
-  },
-  {
-    "key": "hyevuy_dnepr/104350",
-    "channel": "hyevuy_dnepr",
-    "post_id": 104350,
-    "published_at": "2026-12-14T06:04:44+00:00",
-    "url": "https://t.me/hyevuy_dnepr/104350",
-    "text": "Ворог атакував транспортну інфраструктуру у Дніпрі.\nПопередньо, загинула людина. Інформація про постраждалих уточнюється.",
-    "reply_to": "hyevuy_dnepr/104348",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "dnepr_operativ/119744",
-    "channel": "dnepr_operativ",
-    "post_id": 119744,
-    "published_at": "2026-12-14T06:04:54+00:00",
-    "url": "https://t.me/dnepr_operativ/119744",
-    "text": "💥\nВибухи",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/104300",
-    "channel": "truexadnepr",
-    "post_id": 104300,
-    "published_at": "2026-12-14T06:05:35+00:00",
-    "url": "https://t.me/truexadnepr/104300",
-    "text": "Вибухи.\nТруха\n⚡️\nДніпро\n|",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "dnepr_operativ/119745",
-    "channel": "dnepr_operativ",
-    "post_id": 119745,
-    "published_at": "2026-12-14T06:05:38+00:00",
-    "url": "https://t.me/dnepr_operativ/119745",
-    "text": "❗️\nВорог атакував транспортну інфраструктуру у Дніпрі.\n- ДніпроОВА\nПопередньо, загинула людина. Інформація про постраждалих уточнюється.\n❤\nInstagram\n🟥\n👇\n@dnepr_operativbot",
-    "source_tier": "secondary"
-  },
-  {
     "key": "hyevuy_dnepr/104351",
     "channel": "hyevuy_dnepr",
     "post_id": 104351,
@@ -6676,6 +6612,51 @@
     "published_at": "2026-12-17T05:32:49+00:00",
     "url": "https://t.me/dnepr_operativ/119981",
     "text": "Понад 10 разів ворог атакував область безпілотниками та FPV-дрони.\nМинулося без постраждалих — ДніпроОВА\n▪️\nНікопольський район. Противник поцілив по Марганцю, Нікополю, Покровській, Марганецькій та Мирівській громадах.\n▪️\nСинельниківський район. У Роздорській громаді росіяни атакували фермерське господарство. У Петропавлівській громаді через ворожі удари загорівся гараж з автомобілем. Також пошкоджено приватний будинок.\n❤\nInstagram\n🟥\n👇\n@dnepr_operativbot",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "dnepr_operativ/119982",
+    "channel": "dnepr_operativ",
+    "post_id": 119982,
+    "published_at": "2026-12-17T06:08:49+00:00",
+    "url": "https://t.me/dnepr_operativ/119982",
+    "text": "🔴\nДніпровський район\n— повітряна тривога, червоний рівень",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "dnepr_operativ/119983",
+    "channel": "dnepr_operativ",
+    "post_id": 119983,
+    "published_at": "2026-12-17T06:08:52+00:00",
+    "url": "https://t.me/dnepr_operativ/119983",
+    "text": "🟡\nДніпровський район\n— повітряна тривога, жовтий рівень",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/104591",
+    "channel": "truexadnepr",
+    "post_id": 104591,
+    "published_at": "2026-12-17T06:08:53+00:00",
+    "url": "https://t.me/truexadnepr/104591",
+    "text": "ПОВІТРЯНА ТРИВОГА\n📍\nВідкривайте онлайн мапу польоту БпЛА та ракет для Дніпра та області\n👇\n[ ВІДКРИТИ МАПУ ]",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "dnepr_operativ/119984",
+    "channel": "dnepr_operativ",
+    "post_id": 119984,
+    "published_at": "2026-12-17T06:09:52+00:00",
+    "url": "https://t.me/dnepr_operativ/119984",
+    "text": "🔴\nДніпровський район\n— повітряна тривога, червоний рівень",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/104592",
+    "channel": "truexadnepr",
+    "post_id": 104592,
+    "published_at": "2026-12-17T06:10:33+00:00",
+    "url": "https://t.me/truexadnepr/104592",
+    "text": "Реактивний БпЛА на Авіаторське від Синельникового.\nТруха\n⚡️\nДніпро\n|",
     "source_tier": "secondary"
   }
 ]
