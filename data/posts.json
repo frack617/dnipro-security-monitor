@@ -1,14 +1,5 @@
 [
   {
-    "key": "truexadnepr/104408",
-    "channel": "truexadnepr",
-    "post_id": 104408,
-    "published_at": "2026-12-14T22:32:48+00:00",
-    "url": "https://t.me/truexadnepr/104408",
-    "text": "Реактивний БпЛА курсом на Письменне.\nТруха\n⚡️\nДніпро\n|",
-    "source_tier": "secondary"
-  },
-  {
     "key": "truexadnepr/104409",
     "channel": "truexadnepr",
     "post_id": 104409,
@@ -7126,7 +7117,7 @@
     "post_id": 104748,
     "published_at": "2026-12-17T22:18:14+00:00",
     "url": "https://t.me/truexadnepr/104748",
-    "text": "Загроза балістики з Криму\n.\nТруха\n⚡️\nДніпро\n|",
+    "text": "Загроза балістики з Криму\n.\nUPD 00:33:\nвідбій загрози.\nТруха\n⚡️\nДніпро\n|",
     "source_tier": "secondary"
   },
   {
@@ -7136,6 +7127,15 @@
     "published_at": "2026-12-17T22:18:15+00:00",
     "url": "https://t.me/dnepr_operativ/120055",
     "text": "🔴\nДніпровський район\n— повітряна тривога, червоний рівень",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "dnepr_operativ/120056",
+    "channel": "dnepr_operativ",
+    "post_id": 120056,
+    "published_at": "2026-12-17T22:36:14+00:00",
+    "url": "https://t.me/dnepr_operativ/120056",
+    "text": "🟢\nДніпровський район\n— відбій повітряної тривоги",
     "source_tier": "secondary"
   }
 ]
