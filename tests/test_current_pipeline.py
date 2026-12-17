@@ -100,8 +100,8 @@ class CurrentPipelineSmokeTests(unittest.TestCase):
     def test_reserve_path_is_marked_as_non_final_source_reserve(self):
         from daily_draft import reserve_report
         text = reserve_report([], datetime(2026, 12, 13, 6, 0, tzinfo=timezone.utc))
-        self.assertIn("Резервна джерельна довідка", text)
-        self.assertIn("потребують вичитки", text)
+        self.assertIn("Автоматичне формування не пройшло всі внутрішні перевірки", text)
+        self.assertIn("потребує редакторської вичитки", text)
 
 
 if __name__ == "__main__":
