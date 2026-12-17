@@ -1,41 +1,5 @@
 [
   {
-    "key": "truexadnepr/104400",
-    "channel": "truexadnepr",
-    "post_id": 104400,
-    "published_at": "2026-12-14T21:02:24+00:00",
-    "url": "https://t.me/truexadnepr/104400",
-    "text": "Реактив у бік міста.\nТ\nруха\n⚡️\nДніпро\n|",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/104401",
-    "channel": "truexadnepr",
-    "post_id": 104401,
-    "published_at": "2026-12-14T21:07:28+00:00",
-    "url": "https://t.me/truexadnepr/104401",
-    "text": "Пішов на Самар.\nТруха\n⚡️\nДніпро\n|",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/104402",
-    "channel": "truexadnepr",
-    "post_id": 104402,
-    "published_at": "2026-12-14T21:08:24+00:00",
-    "url": "https://t.me/truexadnepr/104402",
-    "text": "Гучно в області.\n😁\nЛюди масово перевіряють цю карту під час тривог\n— рух цілей по районах уже доступний онлайн:\n➡️\nhttps://t.me/+aAMA8Cq1LV9hNzhi",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/104403",
-    "channel": "truexadnepr",
-    "post_id": 104403,
-    "published_at": "2026-12-14T21:17:40+00:00",
-    "url": "https://t.me/truexadnepr/104403",
-    "text": "2 реактиви на Магдалинівку.\nЙмовірно транзит.\nТруха\n⚡️\nДніпро\n|",
-    "source_tier": "secondary"
-  },
-  {
     "key": "truexadnepr/104404",
     "channel": "truexadnepr",
     "post_id": 104404,
@@ -6879,6 +6843,117 @@
     "published_at": "2026-12-17T20:48:18+00:00",
     "url": "https://t.me/truexadnepr/104729",
     "text": "⚡️\nГрафіки відключень на завтра (17.12) для Дніпропетровщини.\nПовідом рідних та близьких!\nПеревірте час відсутності світла для своєї черги на\nDNIPRO.Energy-UA\n.\nТруха\n⚡️\nДніпро",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/104730",
+    "channel": "truexadnepr",
+    "post_id": 104730,
+    "published_at": "2026-12-17T20:51:19+00:00",
+    "url": "https://t.me/truexadnepr/104730",
+    "text": "Реактивний БпЛА курсом на Павлоград.\nТруха\n⚡️\nДніпро\n|",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/104731",
+    "channel": "truexadnepr",
+    "post_id": 104731,
+    "published_at": "2026-12-17T20:54:03+00:00",
+    "url": "https://t.me/truexadnepr/104731",
+    "text": "1 реактив на Синельникове, 2 на Радушне.\n1 БпЛА на Богуслав.\nТруха\n⚡️\nДніпро\n|",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "dnepr_operativ/120045",
+    "channel": "dnepr_operativ",
+    "post_id": 120045,
+    "published_at": "2026-12-17T20:58:13+00:00",
+    "url": "https://t.me/dnepr_operativ/120045",
+    "text": "❗️\nЩонайменше троє людей отримали поранення під час атаки на Дніпро.\n- ДніпроОВА\nЧоловіка та жінку госпіталізували до лікарні, ще одному постраждалому допомогу надали на місці.\n❤\nInstagram\n🟥\n👇\n@dnepr_operativbot",
+    "reply_to": "dnepr_operativ/120041",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/104732",
+    "channel": "truexadnepr",
+    "post_id": 104732,
+    "published_at": "2026-12-17T20:59:08+00:00",
+    "url": "https://t.me/truexadnepr/104732",
+    "text": "Загроза балістики з Криму\n.\nТруха\n⚡️\nДніпро\n|",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/104733",
+    "channel": "truexadnepr",
+    "post_id": 104733,
+    "published_at": "2026-12-17T21:07:11+00:00",
+    "url": "https://t.me/truexadnepr/104733",
+    "text": "Реактив на Підгородне.\nТруха\n⚡️\nДніпро\n|",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/104734",
+    "channel": "truexadnepr",
+    "post_id": 104734,
+    "published_at": "2026-12-17T21:10:49+00:00",
+    "url": "https://t.me/truexadnepr/104734",
+    "text": "Ще реактив на Дніпро/Новік.\nТруха\n⚡️\nДніпро\n|",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "dnepr_operativ/120046",
+    "channel": "dnepr_operativ",
+    "post_id": 120046,
+    "published_at": "2026-12-17T21:11:21+00:00",
+    "url": "https://t.me/dnepr_operativ/120046",
+    "text": "💥\nУ Кривому Розі пролунав вибух",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "dsns_telegram/83432",
+    "channel": "dsns_telegram",
+    "post_id": 83432,
+    "published_at": "2026-12-17T21:14:39+00:00",
+    "url": "https://t.me/dsns_telegram/83432",
+    "text": "‼️\n#Запоріжжя\n: вдруге за день війська рф завдали удару по рятувальниках\nВвечері під час ліквідації наслідків попереднього обстрілу російські війська завдали повторного удару. На щастя, особовий склад перебував в укритті та не постраждав.\nВнаслідок влучання пошкоджений пожежний автомобіль.\n🆘\nСайт\n•\nFb\n•\nX\n•\nIG\n•\nYT\n•\nTT",
+    "reply_to": "dsns_telegram/83416",
+    "source_tier": "primary"
+  },
+  {
+    "key": "dnepr_operativ/120047",
+    "channel": "dnepr_operativ",
+    "post_id": 120047,
+    "published_at": "2026-12-17T21:16:21+00:00",
+    "url": "https://t.me/dnepr_operativ/120047",
+    "text": "😔\nУнаслідок ворожої атаки постраждало кафе-пекарня «Франик» , яке знаходиться неподалік від місця удару\n❤\nInstagram\n🟥\n👇\n@dnepr_operativbot",
+    "reply_to": "dnepr_operativ/120041",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/104735",
+    "channel": "truexadnepr",
+    "post_id": 104735,
+    "published_at": "2026-12-17T21:17:10+00:00",
+    "url": "https://t.me/truexadnepr/104735",
+    "text": "Реактив на Ігрень.\nТруха\n⚡️\nДніпро\n|",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "hyevuy_dnepr/104489",
+    "channel": "hyevuy_dnepr",
+    "post_id": 104489,
+    "published_at": "2026-12-17T21:20:05+00:00",
+    "url": "https://t.me/hyevuy_dnepr/104489",
+    "text": "Ворог у дві хвилі атакував реактивними шахедами підприємство з виробництва продуктів харчування у Кривому Розі\nТриває аварійно-рятувальна операція.",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/104736",
+    "channel": "truexadnepr",
+    "post_id": 104736,
+    "published_at": "2026-12-17T21:20:41+00:00",
+    "url": "https://t.me/truexadnepr/104736",
+    "text": "Ворог у дві хвилі атакував реактивними шахедами підприємство з виробництва продуктів харчування у Кривому Розі.\nТруха\n⚡️\nДніпро\n|",
     "source_tier": "secondary"
   }
 ]
