@@ -1,14 +1,5 @@
 [
   {
-    "key": "truexadnepr/104285",
-    "channel": "truexadnepr",
-    "post_id": 104285,
-    "published_at": "2026-12-14T01:16:22+00:00",
-    "url": "https://t.me/truexadnepr/104285",
-    "text": "Гучно.\nТруха\n⚡️\nДніпро\n|",
-    "source_tier": "secondary"
-  },
-  {
     "key": "dnepr_operativ/119734",
     "channel": "dnepr_operativ",
     "post_id": 119734,
@@ -6842,6 +6833,15 @@
     "url": "https://t.me/truexadnepr/104585",
     "text": "Дііївка.\nUPD 02:25:\nдорозвідка.\nТруха\n⚡️\nДніпро\n|",
     "reply_to": "truexadnepr/104584",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "dnepr_operativ/119976",
+    "channel": "dnepr_operativ",
+    "post_id": 119976,
+    "published_at": "2026-12-17T00:58:44+00:00",
+    "url": "https://t.me/dnepr_operativ/119976",
+    "text": "🟢\nДніпровський район\n— відбій повітряної тривоги",
     "source_tier": "secondary"
   }
 ]
