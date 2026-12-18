@@ -41,14 +41,8 @@ def render_report(text, start_label, end_label, checked_label):
     sections = internal_sections(text)
     end = datetime.strptime(end_label, "%H:%M %d.%m.%Y")
     lines = ["Станом на " + end.strftime("%d.%m.%Y %H.%M")]
-    for group, heading in (
-        (1, "ЗАГАЛЬНА СИТУАЦІЯ В ОБЛАСТІ (РАЙОНІ)"),
-        (2, "ПОДІЇ У СФЕРІ БЕЗПЕКИ"),
-        (3, "ІНШЕ"),
-    ):
-        lines += ["", f"{group}. {heading}"]
-        for key, title in PUBLIC_TITLES.items():
-            if not key.startswith(str(group) + "."):
-                continue
-            lines += ["", (key + ". " + title).rstrip(), polish_body(sections[key], key)]
+    # Public output is exactly the six-section contract; legacy group wrappers
+    # are not part of the current bulletin and must never be rendered.
+    for key, title in PUBLIC_TITLES.items():
+        lines += ["", (key + ". " + title).rstrip(), polish_body(sections[key], key)]
     return "\n".join(lines).strip()
