@@ -1,42 +1,5 @@
 [
   {
-    "key": "truexadnepr/104475",
-    "channel": "truexadnepr",
-    "post_id": 104475,
-    "published_at": "2026-12-15T19:20:14+00:00",
-    "url": "https://t.me/truexadnepr/104475",
-    "text": "Загроза балістики з Брянська!\nТруха\n⚡️\nДніпро\n|",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "dnepr_operativ/119892",
-    "channel": "dnepr_operativ",
-    "post_id": 119892,
-    "published_at": "2026-12-15T19:20:38+00:00",
-    "url": "https://t.me/dnepr_operativ/119892",
-    "text": "🔴\nДніпровський район\n— повітряна тривога, червоний рівень",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/104476",
-    "channel": "truexadnepr",
-    "post_id": 104476,
-    "published_at": "2026-12-15T19:20:42+00:00",
-    "url": "https://t.me/truexadnepr/104476",
-    "text": "ПОВІТРЯНА ТРИВОГА\n📍\nВідкривайте онлайн мапу польоту БпЛА та ракет для Дніпра та області\n👇\n[ ВІДКРИТИ МАПУ ]",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/104477",
-    "channel": "truexadnepr",
-    "post_id": 104477,
-    "published_at": "2026-12-15T19:22:23+00:00",
-    "url": "https://t.me/truexadnepr/104477",
-    "text": "Попередньо, цілі на Київ. До відбою уважно.\nТруха\n⚡️\nДніпро\n|",
-    "reply_to": "truexadnepr/104475",
-    "source_tier": "secondary"
-  },
-  {
     "key": "truexadnepr/104478",
     "channel": "truexadnepr",
     "post_id": 104478,
@@ -7306,7 +7269,7 @@
     "post_id": 104839,
     "published_at": "2026-12-18T18:57:09+00:00",
     "url": "https://t.me/truexadnepr/104839",
-    "text": "❗️\nВибух!\nТруха\n⚡️\nДніпро\n|",
+    "text": "❗️\nВибух!\nUPD 21:06:\nвідбій.\nТруха\n⚡️\nДніпро\n|",
     "source_tier": "secondary"
   },
   {
@@ -7325,6 +7288,108 @@
     "published_at": "2026-12-18T19:04:02+00:00",
     "url": "https://t.me/truexadnepr/104840",
     "text": "Відбій\n✅",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "dnepr_operativ/120116",
+    "channel": "dnepr_operativ",
+    "post_id": 120116,
+    "published_at": "2026-12-18T19:07:04+00:00",
+    "url": "https://t.me/dnepr_operativ/120116",
+    "text": "🟡\nДніпровський район\n— повітряна тривога, жовтий рівень",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/104841",
+    "channel": "truexadnepr",
+    "post_id": 104841,
+    "published_at": "2026-12-18T19:07:11+00:00",
+    "url": "https://t.me/truexadnepr/104841",
+    "text": "ПОВІТРЯНА ТРИВОГА\n📍\nВідкривайте онлайн мапу польоту БпЛА та ракет для Дніпра та області\n👇\n[ ВІДКРИТИ МАПУ ]",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "hyevuy_dnepr/104545",
+    "channel": "hyevuy_dnepr",
+    "post_id": 104545,
+    "published_at": "2026-12-18T19:07:15+00:00",
+    "url": "https://t.me/hyevuy_dnepr/104545",
+    "text": "У мисливських угіддях Кам’янського району Дніпропетровщини лабораторно підтверджено випадок сказу в лисиці. Позитивний результат було виявлено в зразку, відібраному 29 вересня 2026 року в районі села Гуляйполе, під час планового відстрілу для моніторингу епізоотичного благополуччя.",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/104842",
+    "channel": "truexadnepr",
+    "post_id": 104842,
+    "published_at": "2026-12-18T19:09:21+00:00",
+    "url": "https://t.me/truexadnepr/104842",
+    "text": "Тривога превентивна по реактиву.\nТруха\n⚡️\nДніпро\n|",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "hyevuy_dnepr/104546",
+    "channel": "hyevuy_dnepr",
+    "post_id": 104546,
+    "published_at": "2026-12-18T19:12:30+00:00",
+    "url": "https://t.me/hyevuy_dnepr/104546",
+    "text": "💥\nПісля одного з вибухів у закладі поблизу Успенської площі вибило вікна\n➡\n️Надіслати інформацію",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/104843",
+    "channel": "truexadnepr",
+    "post_id": 104843,
+    "published_at": "2026-12-18T19:18:14+00:00",
+    "url": "https://t.me/truexadnepr/104843",
+    "text": "Вибило вікна після одного з вибухів у закладі поблизу Успенської площі\n🤯\nТруха\n⚡️\nДніпро\n|",
+    "reply_to": "truexadnepr/104839",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "dnipropetrovskaODA/34147",
+    "channel": "dnipropetrovskaODA",
+    "post_id": 34147,
+    "published_at": "2026-12-18T19:22:30+00:00",
+    "url": "https://t.me/dnipropetrovskaODA/34147",
+    "text": "❗️\nВнаслідок атаки на м. Дніпро, попередньо, постраждала людина.\nПошкоджено корпус Дніпропетровського фахового мистецько-художнього коледжу культури.",
+    "source_tier": "primary"
+  },
+  {
+    "key": "dnepr_operativ/120117",
+    "channel": "dnepr_operativ",
+    "post_id": 120117,
+    "published_at": "2026-12-18T19:22:59+00:00",
+    "url": "https://t.me/dnepr_operativ/120117",
+    "text": "❗️\nВнаслідок атаки на Дніпро, попередньо, постраждала людина — ДніпроОВА\nПошкоджено корпус Дніпропетровського фахового мистецько-художнього коледжу культури.\n❤\nInstagram\n🟥\n👇\n@dnepr_operativbot",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/104844",
+    "channel": "truexadnepr",
+    "post_id": 104844,
+    "published_at": "2026-12-18T19:23:18+00:00",
+    "url": "https://t.me/truexadnepr/104844",
+    "text": "❗️\nЛюдина постраждала внаслідок атаки на м. Дніпро,\n– ОВА.\nПошкоджено корпус Дніпропетровського фахового мистецько-художнього коледжу культури.\nТруха\n⚡️\nДніпро\n|",
+    "reply_to": "truexadnepr/104843",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "hyevuy_dnepr/104547",
+    "channel": "hyevuy_dnepr",
+    "post_id": 104547,
+    "published_at": "2026-12-18T19:23:36+00:00",
+    "url": "https://t.me/hyevuy_dnepr/104547",
+    "text": "Внаслідок атаки на Дніпро, попередньо, постраждала людина\nПошкоджено корпус Дніпропетровського фахового мистецько-художнього коледжу культури.\n➡\n️",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/104845",
+    "channel": "truexadnepr",
+    "post_id": 104845,
+    "published_at": "2026-12-18T19:26:41+00:00",
+    "url": "https://t.me/truexadnepr/104845",
+    "text": "🤯\nВибуховою хвилею вибило вікна в житловому будинку поблизу Успенської площі.\nТруха\n⚡️\nДніпро\n|",
+    "reply_to": "truexadnepr/104843",
     "source_tier": "secondary"
   }
 ]
