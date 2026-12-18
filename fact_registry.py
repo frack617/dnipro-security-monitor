@@ -698,7 +698,10 @@ def render_registry(registry):
             and not re.search(r'обстріл|атак\w*|пошкодж|знеструмлен|аварійн\w*\s+відключ|газопостач|водопостач', item, re.I)
         )
     ]
-    general = [registry['public_projection']['overview']] + utility_facts
+    # 1.1 is a practical overview, never an attack recap or a raw source dump.
+    attack_words = re.compile(r'обстріл|атак\w*|удар\w*|влуч\w*|бпла|безпілотник|загин\w*|поран\w*|постражд\w*|пошкодж\w*|пожеж\w*', re.I)
+    utility_facts = [t for t in utility_facts if not attack_words.search(t)]
+    general = utility_facts or [EMPTY]
     general = [t.replace('змінено підчерги для окремих адрес', 'змінено підчерги електропостачання для окремих адрес') for t in general]
     transport = []
     for t in sections['1.2']:
