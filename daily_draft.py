@@ -60,8 +60,15 @@ def reserve_report(posts, checked_at, reason=None):
     built = build_brief_sections(groups, end.date())
     empty = "У перевірених джерелах повідомлень за звітний період не виявлено."
 
+    # Reserve output follows the same public rule: 1.1 contains only
+    # practical service facts, never attack recaps or casualties.
+    overview = built.get("1.4") or empty
+    attack_terms = ("обстріл", "атак", "удар", "влуч", "бпла", "безпілотник",
+                    "загин", "поран", "постражд", "пошкодж", "пожеж")
+    overview_parts = [p.strip() for p in overview.split("\\n") if p.strip()
+                      and not any(term in p.casefold() for term in attack_terms)]
     sections = {
-        "1.1": built.get("1.4") or empty,
+        "1.1": "\\n".join(overview_parts) or empty,
         "1.2": built.get("2.1") or empty,
         "2.1": built.get("2.2") or empty,
         "2.2": built.get("2.3") or empty,
