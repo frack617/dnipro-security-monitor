@@ -33,6 +33,12 @@ def publication_issues(registry, report, statuses, expected_channels=()):
         issues.append('public_format')
     if re.search(r'Шановні\s+(?:споживачі|мешканці)|Перепрошуємо за тимчасові', report, re.I):
         issues.append('raw_address_to_readers')
+    if re.search(r'цей епізод (?:не )?(?:змішується|об’єднується|дублюється)|'
+                 r'інформаці[яю] (?:включено|додано) до довідки|'
+                 r'дедуплікац|потребує редакторськ(?:ої|у) (?:вичитки|перевірки)|'
+                 r'автоматичн(?:а|е|ого) (?:формування|перевірка|версія)|'
+                 r'як окремий наслідок атаки', report, re.I):
+        issues.append('editorial_meta_leakage')
     if re.search(r'Анонсовано відключення\s+\d', report, re.I):
         issues.append('unnamed_service')
     projection=registry.get('public_projection')
