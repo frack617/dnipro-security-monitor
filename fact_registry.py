@@ -557,7 +557,7 @@ def compile_registry(posts, statuses, checked_at):
         if rec.get('display') and rec['state'] != 'mirror':
             sections[rec['section']].append(rec['display'])
     # Bulletins remain chronological; no regrouping by city across dates.
-    sections['1.1'] = ['У перевірених джерелах є повідомлення про атаки або їхні наслідки. Деталі наведено у пункті 2.1.'] if sections['2.1'] else [EMPTY]
+    sections['1.1'] = [EMPTY]
     sections['1.2'] = [] if transport_text == EMPTY else [transport_text]
     utility = ' '.join(sections['1.4'])
     if re.search(r'знеструмлен|відключен|електроенергі', utility, re.I):
@@ -725,20 +725,17 @@ def render_registry(registry):
               '2.2': [tidy(t) for t in sections['2.3']],
               '2.3': [tidy(t) for t in sections['2.4']],
               '3.1': transport or [EMPTY]}
-    for group, heading in ((1, 'ЗАГАЛЬНА СИТУАЦІЯ В ОБЛАСТІ (РАЙОНІ)'),
-                           (2, 'ПОДІЇ У СФЕРІ БЕЗПЕКИ'),
-                           (3, 'ІНШЕ')):
-        lines += ['', f'{group}. {heading}']
-        for key, title in PUBLIC_TITLES.items():
-            if key.startswith(str(group)+'.'):
-                lines += ['', (key+'. '+title).rstrip(), '\n\n'.join(public[key]) or EMPTY]
+
+    # Public text is a report, not an audit log. Never expose explanations
+    # about deduplication, source checking, editorial decisions or automation.
+    from report_layout import polish_body, PUBLIC_TITLES
+    for key in public:
+        public[key] = [polish_body(item, key) for item in public[key]]
+        public[key] = [item for item in public[key] if item and item != EMPTY] or [EMPTY]
+
+    for key, title in PUBLIC_TITLES.items():
+        lines += ['', (key+'. '+title).rstrip(), '\n\n'.join(public[key]) or EMPTY]
     result = '\n'.join(lines).strip()
-    if result:
-        # Second pass removes repeated editorial labels only. All source
-        # sentences, places, quantities and their dates remain unchanged.
-        result = result.replace('У перевірених джерелах є повідомлення про атаки або їхні наслідки. Деталі наведено у пункті 2.1.',
-                                'За звітний період зафіксовано атаки та їхні наслідки.')
-        result = re.sub(r'За зведенням на (\d{2}:\d{2}) (\d{2}\.\d{2}):',r'ОВА \2 \1:',result)
         result = re.sub(r'Повідомлення від (\d{2}:\d{2}) (\d{2}\.\d{2}):',r'Повідомлення \2:',result)
         result = result.replace('На час виконання робіт замість них працюватимуть автобуси.',
                                 'Замість трамваїв працюватимуть автобуси.')

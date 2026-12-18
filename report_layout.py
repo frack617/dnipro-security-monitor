@@ -33,9 +33,34 @@ def geographic_paragraphs(body):
     # Preserve author-written geography and wording; this layer must not infer facts.
     return body.strip()
 
+EDITORIAL_META_PATTERNS = (
+    r'цей епізод (?:не )?(?:змішується|об’єднується|дублюється|повторюється)',
+    r'інформаці[яю] (?:включено|додано) до довідки',
+    r'факт (?:не )?(?:вилучається|видаляється) (?:під час|при) .*дедуп',
+    r'дедуплікац',
+    r'потребує редакторськ(?:ої|у) (?:вичитки|перевірки)',
+    r'автоматичн(?:а|е|ого) (?:формування|перевірка|версія)',
+    r'не (?:змішуй|дублюй|об’єднуй) .*епізод',
+    r'не змішується з .*атак',
+    r'як окремий наслідок атаки',
+)
+
+def strip_editorial_meta(text):
+    """Remove editorial/mechanical commentary that is never part of the report."""
+    if not text:
+        return text
+    chunks = re.split(r'(?<=[.!?])\s+(?=[А-ЯІЇЄҐA-Z])', text.strip())
+    kept = []
+    for sentence in chunks:
+        if any(re.search(pattern, sentence, re.I) for pattern in EDITORIAL_META_PATTERNS):
+            continue
+        kept.append(sentence.strip())
+    return ' '.join(x for x in kept if x)
+
 def polish_body(body, key):
     body = re.sub(r"\bупрожовж\b", "упродовж", body, flags=re.I)
-    return body.strip()
+    body = strip_editorial_meta(body)
+    return body.strip() or EMPTY
 
 def render_report(text, start_label, end_label, checked_label):
     sections = internal_sections(text)

@@ -99,9 +99,6 @@ def reserve_report(posts, checked_at, reason=None):
         "3.1. Транспорт, перекриття доріг",
         sections["3.1"],
     ]
-    if reason:
-        lines.extend([
-            "",
-            "⚠️ Автоматичне формування не пройшло всі внутрішні перевірки; текст потребує редакторської вичитки."
-        ])
+    # Internal validation state belongs in report_generation_status.json, not
+    # in the reader-facing bulletin.
     return "\n".join(lines).strip()

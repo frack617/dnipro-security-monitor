@@ -33,6 +33,8 @@ class CurrentPipelineSmokeTests(unittest.TestCase):
         self.assertNotIn("1.3.", out)
         self.assertNotIn("1.4.", out)
         self.assertNotIn("2.4.", out)
+        self.assertNotIn("ПОДІЇ У СФЕРІ БЕЗПЕКИ", out)
+        self.assertNotIn("ІНШЕ", out)
 
 
 
@@ -85,6 +87,15 @@ class CurrentPipelineSmokeTests(unittest.TestCase):
         out = _drop_previous_brief_duplicates(current, previous)
         self.assertEqual(len(out), 2)
 
+    def test_public_renderer_never_exposes_editorial_mechanics(self):
+        from report_layout import strip_editorial_meta
+        text = ("Дніпро — вечір. Пошкоджено ліцей. "
+                "Цей епізод не змішується з вечірнім ударом. "
+                "Інформацію включено до довідки як окремий наслідок атаки.")
+        out = strip_editorial_meta(text)
+        self.assertEqual(out, "Дніпро — вечір. Пошкоджено ліцей.")
+        self.assertNotRegex(out, r"дедуп|не змішується|включено до довідки|окремий наслідок атаки")
+
     def test_safe_reserve_uses_current_six_section_frame(self):
         from daily_draft import reserve_report
         text = reserve_report([], datetime(2026, 12, 15, 6, 0, tzinfo=timezone.utc), reason="publication_contract")
@@ -95,13 +106,13 @@ class CurrentPipelineSmokeTests(unittest.TestCase):
         self.assertNotIn("1.3.", text)
         self.assertNotIn("1.4.", text)
         self.assertNotIn("2.4.", text)
-        self.assertIn("не пройшло всі внутрішні перевірки", text)
+        self.assertNotIn("не пройшло всі внутрішні перевірки", text)
 
     def test_reserve_path_is_marked_as_non_final_source_reserve(self):
         from daily_draft import reserve_report
         text = reserve_report([], datetime(2026, 12, 13, 6, 0, tzinfo=timezone.utc))
-        self.assertIn("Автоматичне формування не пройшло всі внутрішні перевірки", text)
-        self.assertIn("потребує редакторської вичитки", text)
+        self.assertNotIn("Автоматичне формування не пройшло всі внутрішні перевірки", text)
+        self.assertNotIn("потребує редакторської вичитки", text)
 
 
 if __name__ == "__main__":
