@@ -1,50 +1,5 @@
 [
   {
-    "key": "dnepr_operativ/119822",
-    "channel": "dnepr_operativ",
-    "post_id": 119822,
-    "published_at": "2026-12-15T01:13:18+00:00",
-    "url": "https://t.me/dnepr_operativ/119822",
-    "text": "🔴\nДніпровський район\n— повітряна тривога, червоний рівень",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/104411",
-    "channel": "truexadnepr",
-    "post_id": 104411,
-    "published_at": "2026-12-15T01:15:03+00:00",
-    "url": "https://t.me/truexadnepr/104411",
-    "text": "Реактивний у бік Аеропорту.\nUPD 03:24:\nвідбій.\nТруха\n⚡️\nДніпро\n|",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "dnepr_operativ/119823",
-    "channel": "dnepr_operativ",
-    "post_id": 119823,
-    "published_at": "2026-12-15T01:23:36+00:00",
-    "url": "https://t.me/dnepr_operativ/119823",
-    "text": "🟢\nДніпровський район\n— відбій повітряної тривоги",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/104413",
-    "channel": "truexadnepr",
-    "post_id": 104413,
-    "published_at": "2026-12-15T01:35:08+00:00",
-    "url": "https://t.me/truexadnepr/104413",
-    "text": "Реактив на Синельникове.\nUPD 03:55:\nвідбій.\nТруха\n⚡️\nДніпро\n|",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "dnepr_operativ/119824",
-    "channel": "dnepr_operativ",
-    "post_id": 119824,
-    "published_at": "2026-12-15T01:35:50+00:00",
-    "url": "https://t.me/dnepr_operativ/119824",
-    "text": "🔴\nДніпровський район\n— повітряна тривога, червоний рівень",
-    "source_tier": "secondary"
-  },
-  {
     "key": "dnepr_operativ/119825",
     "channel": "dnepr_operativ",
     "post_id": 119825,
@@ -7245,6 +7200,24 @@
     "url": "https://t.me/truexadnepr/104760",
     "text": "Гучно.\nТруха\n⚡️\nДніпро\n|",
     "reply_to": "truexadnepr/104759",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/104761",
+    "channel": "truexadnepr",
+    "post_id": 104761,
+    "published_at": "2026-12-18T01:17:47+00:00",
+    "url": "https://t.me/truexadnepr/104761",
+    "text": "Реактивний БпЛА курсом на Синельникове.\nТруха\n⚡️\nДніпро\n|",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/104762",
+    "channel": "truexadnepr",
+    "post_id": 104762,
+    "published_at": "2026-12-18T01:20:55+00:00",
+    "url": "https://t.me/truexadnepr/104762",
+    "text": "На Павлоград.\nТруха\n⚡️\nДніпро\n|",
     "source_tier": "secondary"
   }
 ]
