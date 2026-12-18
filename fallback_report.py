@@ -205,7 +205,12 @@ def build_sections(groups, end_date):
             seen = set()
             texts = []
             for post in posts:
-                text = clean_event(post)
+                if section == "2.2":
+                    # Publish only the concrete weapons/enforcement fact, not a full social-media post.
+                    from brief_policy import weapons_excerpt
+                    text = weapons_excerpt(post.get("text", "")) or ""
+                else:
+                    text = clean_event(post)
                 key = (publication_date(post), normalize(text))
                 if text and key not in seen:
                     texts.append(text)
