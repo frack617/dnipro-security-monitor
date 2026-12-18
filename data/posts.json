@@ -1,14 +1,5 @@
 [
   {
-    "key": "dnepr_operativ/119831",
-    "channel": "dnepr_operativ",
-    "post_id": 119831,
-    "published_at": "2026-12-15T06:02:00+00:00",
-    "url": "https://t.me/dnepr_operativ/119831",
-    "text": "🟢\nДніпровський район\n— відбій повітряної тривоги",
-    "source_tier": "secondary"
-  },
-  {
     "key": "hyevuy_dnepr/104392",
     "channel": "hyevuy_dnepr",
     "post_id": 104392,
@@ -7271,6 +7262,15 @@
     "published_at": "2026-12-18T06:01:16+00:00",
     "url": "https://t.me/dnepr_operativ/120067",
     "text": "💥\nУ Дніпрі внаслідок удару по середмістю пошкоджено не лише центральний собор, а й прилеглий ліцей\n.\nУ навчальних класах вибило вікна, є руйнування в коридорах, пошкоджено стелі та шкільне обладнання. Обстеження будівлі триває.\nОдна з постраждалих — 43-річна жінка — перебуває в міській лікарні. Вона дістала осколкове поранення голови.\n❤\nInstagram\n🟥\n👇\n@dnepr_operativbot",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "hyevuy_dnepr/104494",
+    "channel": "hyevuy_dnepr",
+    "post_id": 104494,
+    "published_at": "2026-12-18T06:05:29+00:00",
+    "url": "https://t.me/hyevuy_dnepr/104494",
+    "text": "11 БпЛА збили у пʼяти районах області",
     "source_tier": "secondary"
   }
 ]
