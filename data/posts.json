@@ -1,23 +1,5 @@
 [
   {
-    "key": "hyevuy_dnepr/104425",
-    "channel": "hyevuy_dnepr",
-    "post_id": 104425,
-    "published_at": "2026-12-16T07:11:17+00:00",
-    "url": "https://t.me/hyevuy_dnepr/104425",
-    "text": "В поліції показали відео, як стрілок, який вбив військового та двох поліцейських на Дніпропетровщині, розстрілює відділок поліції та службові авто",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "dnepr_operativ/119916",
-    "channel": "dnepr_operativ",
-    "post_id": 119916,
-    "published_at": "2026-12-16T07:15:48+00:00",
-    "url": "https://t.me/dnepr_operativ/119916",
-    "text": "🟢\nДніпровський район\n— відбій повітряної тривоги",
-    "source_tier": "secondary"
-  },
-  {
     "key": "DniproCityOfficial/17602",
     "channel": "DniproCityOfficial",
     "post_id": 17602,
@@ -7435,5 +7417,41 @@
     "url": "https://t.me/adm_dp/47514",
     "text": "Загальнонаціональна хвилина мовчання. Вшануймо пам'ять тих, чию долю обірвав ворог. Тих, хто віддав життя за Україну!",
     "source_tier": "primary"
+  },
+  {
+    "key": "hyevuy_dnepr/104553",
+    "channel": "hyevuy_dnepr",
+    "post_id": 104553,
+    "published_at": "2026-12-19T07:19:33+00:00",
+    "url": "https://t.me/hyevuy_dnepr/104553",
+    "text": "Кадри з камер спостереження закладу під час учорашньої атаки.\n➡\n️",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "dnepr_operativ/120145",
+    "channel": "dnepr_operativ",
+    "post_id": 120145,
+    "published_at": "2026-12-19T07:19:50+00:00",
+    "url": "https://t.me/dnepr_operativ/120145",
+    "text": "🟡\nДніпровський район\n— повітряна тривога, жовтий рівень",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/104883",
+    "channel": "truexadnepr",
+    "post_id": 104883,
+    "published_at": "2026-12-19T07:19:53+00:00",
+    "url": "https://t.me/truexadnepr/104883",
+    "text": "ПОВІТРЯНА ТРИВОГА\n📍\nВідкривайте онлайн мапу польоту БпЛА та ракет для Дніпра та області\n👇\n[ ВІДКРИТИ МАПУ ]",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/104884",
+    "channel": "truexadnepr",
+    "post_id": 104884,
+    "published_at": "2026-12-19T07:21:00+00:00",
+    "url": "https://t.me/truexadnepr/104884",
+    "text": "Реактивний БпЛА біля Царичанки транзитом у напрямку сусідньої області.\n@",
+    "source_tier": "secondary"
   }
 ]
