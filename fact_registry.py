@@ -736,7 +736,7 @@ def render_registry(registry):
     for key, title in PUBLIC_TITLES.items():
         lines += ['', (key+'. '+title).rstrip(), '\n\n'.join(public[key]) or EMPTY]
     result = '\n'.join(lines).strip()
-        result = re.sub(r'Повідомлення від (\d{2}:\d{2}) (\d{2}\.\d{2}):',r'Повідомлення \2:',result)
+    result = re.sub(r'Повідомлення від (\d{2}:\d{2}) (\d{2}\.\d{2}):',r'Повідомлення \2:',result)
         result = result.replace('На час виконання робіт замість них працюватимуть автобуси.',
                                 'Замість трамваїв працюватимуть автобуси.')
         result = result.replace('Тимчасово перекрито проїзну частину по вул.',
