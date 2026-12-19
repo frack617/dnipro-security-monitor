@@ -1,14 +1,5 @@
 [
   {
-    "key": "DniproCityOfficial/17597",
-    "channel": "DniproCityOfficial",
-    "post_id": 17597,
-    "published_at": "2026-12-16T04:45:58+00:00",
-    "url": "https://t.me/DniproCityOfficial/17597",
-    "text": "РАНОК У ДНІПРІ\n🏙\nЗа прогнозами синоптиків очікується\nхмарна погода, без істотних опадів.\nТемпература повітря протягом дня\nвід -3° до +1°.\nСхід сонця відбудеться о 07:24, а захід очікується о 15:45.\nТривалість дня –\n08 год. 21 хв.",
-    "source_tier": "primary"
-  },
-  {
     "key": "DniproCityOfficial/17598",
     "channel": "DniproCityOfficial",
     "post_id": 17598,
@@ -7472,5 +7463,14 @@
     "url": "https://t.me/dnepr_operativ/120135",
     "text": "🟢\nДніпровський район\n— відбій повітряної тривоги",
     "source_tier": "secondary"
+  },
+  {
+    "key": "DniproCityOfficial/17781",
+    "channel": "DniproCityOfficial",
+    "post_id": 17781,
+    "published_at": "2026-12-19T04:46:06+00:00",
+    "url": "https://t.me/DniproCityOfficial/17781",
+    "text": "РАНОК У ДНІПРІ\n🏙\nЗа прогнозами синоптиків очікується переважно\nхмарна погода, без істотних опадів.\nТемпература повітря протягом дня\nвід +1° до +4°.\nСхід сонця відбудеться о 07:28, а захід очікується о 15:46.\nТривалість дня –\n08 год. 18 хв.",
+    "source_tier": "primary"
   }
 ]
