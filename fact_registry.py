@@ -737,26 +737,26 @@ def render_registry(registry):
         lines += ['', (key+'. '+title).rstrip(), '\n\n'.join(public[key]) or EMPTY]
     result = '\n'.join(lines).strip()
     result = re.sub(r'Повідомлення від (\d{2}:\d{2}) (\d{2}\.\d{2}):',r'Повідомлення \2:',result)
-        result = result.replace('На час виконання робіт замість них працюватимуть автобуси.',
-                                'Замість трамваїв працюватимуть автобуси.')
-        result = result.replace('Тимчасово перекрито проїзну частину по вул.',
-                                'Тимчасово перекрито вул.')
-        result = result.replace('для виконання робіт з ремонту мережі зливової каналізації',
-                                'через ремонт зливової каналізації')
-        # The formatter already groups streets by a single queue/location.
-        # Share repeated street-type labels without changing any street name.
-        def compact_queue(match):
-            prefix, body, suffix = match.groups()
-            types = r'вул\.|пров\.|пр-т\.|бульвар|проїзд'
-            entries = re.findall(r'('+types+r')\s+(.+?)(?=,\s*(?:'+types+r')\s|$)',body)
-            if not entries or len(entries) != len(re.findall(r'(?:'+types+r')\s',body)):
-                return match[0]
-            groups = {}
-            for kind,name in entries:
-                groups.setdefault(kind,[]).append(name)
-            titles={'вул.':'вулиці','пров.':'провулки','пр-т.':'проспекти','бульвар':'бульвари','проїзд':'проїзди'}
-            return prefix+'; '.join(titles[k]+': '+', '.join(v) for k,v in groups.items())+suffix
-        result = re.sub(r'(?m)^(.+: (?:тимчасово )?змінено підчерги(?: електропостачання)? для окремих адрес: )([^\n;]+)( — підчерга \d+\.\d+\.)$',compact_queue,result)
+    result = result.replace('На час виконання робіт замість них працюватимуть автобуси.',
+                            'Замість трамваїв працюватимуть автобуси.')
+    result = result.replace('Тимчасово перекрито проїзну частину по вул.',
+                            'Тимчасово перекрито вул.')
+    result = result.replace('для виконання робіт з ремонту мережі зливової каналізації',
+                            'через ремонт зливової каналізації')
+    # The formatter already groups streets by a single queue/location.
+    # Share repeated street-type labels without changing any street name.
+    def compact_queue(match):
+        prefix, body, suffix = match.groups()
+        types = r'вул\.|пров\.|пр-т\.|бульвар|проїзд'
+        entries = re.findall(r'('+types+r')\s+(.+?)(?=,\s*(?:'+types+r')\s|$)',body)
+        if not entries or len(entries) != len(re.findall(r'(?:'+types+r')\s',body)):
+            return match[0]
+        groups = {}
+        for kind,name in entries:
+            groups.setdefault(kind,[]).append(name)
+        titles={'вул.':'вулиці','пров.':'провулки','пр-т.':'проспекти','бульвар':'бульвари','проїзд':'проїзди'}
+        return prefix+'; '.join(titles[k]+': '+', '.join(v) for k,v in groups.items())+suffix
+    result = re.sub(r'(?m)^(.+: (?:тимчасово )?змінено підчерги(?: електропостачання)? для окремих адрес: )([^\n;]+)( — підчерга \d+\.\d+\.)$',compact_queue,result)
     from brief_budget import fit_layout
     from detail_policy import clean_detail_prose
     result = clean_detail_prose(result)
