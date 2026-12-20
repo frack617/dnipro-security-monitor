@@ -13,6 +13,7 @@
     "adm_dp/47482",
     "adm_dp/47507",
     "adm_dp/47510",
+    "adm_dp/47526",
     "borys_filatovv/3967",
     "dnipropetrovskaODA/34091",
     "dnipropetrovskaODA/34106",
@@ -29,7 +30,7 @@
     "dsns_telegram/83433"
   ],
   "last_daily_report": "2026-12-20",
-  "last_alert_scan_at": "2026-12-20T13:02:52.751762+00:00",
+  "last_alert_scan_at": "2026-12-20T13:35:56.938002+00:00",
   "pending_alert_keys": [],
   "last_daily_delivery": {
     "date": "2026-12-20",
