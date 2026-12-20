@@ -102,6 +102,27 @@ jobs:
             git push origin HEAD:main
           fi
 
+
+      - name: Verify production morning report state
+        if: ${{ always() && (github.event_name == 'schedule' || inputs.send_report == true || inputs.send_report == 'true') }}
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          p = Path("data/report_generation_status.json")
+          if not p.exists():
+              raise SystemExit("Missing report_generation_status.json")
+          s = json.loads(p.read_text(encoding="utf-8"))
+          print("report_kind:", s.get("report_kind"))
+          print("report_kind_detail:", s.get("report_kind_detail"))
+          print("review_state:", (s.get("review") or {}).get("state"))
+          print("delivery_state:", s.get("delivery_state"))
+          if s.get("report_kind") != "source_core" or s.get("report_kind_detail") != "source_core":
+              raise SystemExit("Production report is not source_core; reserve/fallback must not be reported as successful production generation.")
+          if s.get("delivery_state") != "confirmed":
+              raise SystemExit("Production report was not confirmed as delivered.")
+          PY
+
       - name: Fail workflow if production smoke gate failed
         if: ${{ always() && steps.smoke_gate.outcome == 'failure' }}
         run: |
