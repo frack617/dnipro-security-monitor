@@ -77,6 +77,15 @@ class CurrentPipelineSmokeTests(unittest.TestCase):
         out = _drop_previous_brief_duplicates(current, previous)
         self.assertEqual([p for p, _ in out], ["Дніпро — 14 грудня, вечір. Російські війська атакували транспортну інфраструктуру міста."])
 
+    def test_previous_brief_normalizes_kamianske_inflections(self):
+        from fact_registry import _drop_previous_brief_duplicates
+        previous = "Станом на 14.12.2026 08.00\\n\\n2.1. Незаконне поводження зі зброєю та вибухівкою / Резонансні правоохоронні операції\\n\\nКам’янське — 14 грудня. Тривала спеціальна поліцейська операція з розшуку підозрюваного."
+        current = [
+            ("Кам’янський район — 14 грудня. Тривала спеціальна поліцейська операція з розшуку підозрюваного.", "2.1"),
+        ]
+        out = _drop_previous_brief_duplicates(current, previous)
+        self.assertEqual(out, [])
+
     def test_previous_brief_keeps_distinct_same_day_attacks(self):
         from fact_registry import _drop_previous_brief_duplicates
         previous = "Станом на 14.12.2026 08.00\\n\\n1.2. Обстріли, ракетні атаки та атаки БпЛА\\n\\nДніпро — 13 грудня, вечір. Російські війська атакували транспортну інфраструктуру міста."
