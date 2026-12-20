@@ -63,7 +63,8 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      - name: Validate report generator (non-blocking)
+      - name: Validate report generator
+        id: smoke_gate
         run: python run_local_checks.py
         continue-on-error: true
 
@@ -100,3 +101,9 @@ jobs:
             git rebase origin/main
             git push origin HEAD:main
           fi
+
+      - name: Fail workflow if production smoke gate failed
+        if: ${{ always() && steps.smoke_gate.outcome == 'failure' }}
+        run: |
+          echo "Production smoke gate failed; collection/delivery was allowed to continue, but workflow is marked failed."
+          exit 1
