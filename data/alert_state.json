@@ -1,7 +1,6 @@
 {
   "initialized": true,
   "alerted_keys": [
-    "DniproCityOfficial/17643",
     "DniproCityOfficial/17686",
     "DniproCityOfficial/17700",
     "DniproCityOfficial/17724",
@@ -30,7 +29,7 @@
     "dsns_telegram/83433"
   ],
   "last_daily_report": "2026-12-20",
-  "last_alert_scan_at": "2026-12-20T12:01:46.787481+00:00",
+  "last_alert_scan_at": "2026-12-20T12:31:43.489025+00:00",
   "pending_alert_keys": [],
   "last_daily_delivery": {
     "date": "2026-12-20",
