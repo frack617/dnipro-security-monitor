@@ -983,7 +983,7 @@ def process_morning_report(posts, statuses, checked_at):
     status = {
         "checked_at": checked_at.isoformat(), "report_date": report_date,
         "run_id": run_id, "report_sha256": report_hash,
-        "report_kind": "source_core", "author_failure_type": generation_error, "generation_error_message": registry.get("generation_error_message"),
+        "report_kind": "source_reserve" if generation_error else "source_core", "author_failure_type": generation_error, "generation_error_message": registry.get("generation_error_message"),
         "prepared_posts": len({r["source_key"] for r in registry["records"]}),
         "report_words": len(report.split()), "sending_enabled": send_enabled,
         "length_policy": "advisory",
