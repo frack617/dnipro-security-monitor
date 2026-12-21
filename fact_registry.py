@@ -585,7 +585,7 @@ def _previous_public_section(text, section_number, next_number):
         return ''
     # Older stored reports may contain literal \\n sequences instead of real
     # line breaks. Normalize only this internal parser input.
-    text = text.replace('\\\\n', '\\n')
+    text = text.replace('\\n', '\n')
     match = re.search(
         rf'(?ms)^{re.escape(section_number)}\.\s+.*?\n(.*?)(?=^{re.escape(next_number)}\.\s|\Z)',
         text,
