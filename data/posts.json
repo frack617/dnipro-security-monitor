@@ -1,14 +1,5 @@
 [
   {
-    "key": "cek_info/4625",
-    "channel": "cek_info",
-    "post_id": 4625,
-    "published_at": "2026-12-18T22:59:42+00:00",
-    "url": "https://t.me/cek_info/4625",
-    "text": "📢\nШановні споживачі м.Дніпро\n‼️\nЗа командою диспетчерського центру НЕК \"Укренерго\" застосовуються ЕКСТРЕНІ АВАРІЙНІ ВІДКЛЮЧЕННЯ\n‼️\nГРАФІКИ ПОГОДИННИХ ВІДКЛЮЧЕНЬ не діють\n‼️",
-    "source_tier": "primary"
-  },
-  {
     "key": "dnepr_operativ/120130",
     "channel": "dnepr_operativ",
     "post_id": 120130,
@@ -4100,6 +4091,42 @@
     "published_at": "2026-12-21T22:36:33+00:00",
     "url": "https://t.me/truexadnepr/105068",
     "text": "Вибухи у Павлограді.\n😁\nЛюди масово перевіряють цю карту під час тривог\n— рух цілей по районах уже доступний онлайн:\n➡️\nhttps://t.me/+aAMA8Cq1LV9hNzhi",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "dnepr_operativ/120281",
+    "channel": "dnepr_operativ",
+    "post_id": 120281,
+    "published_at": "2026-12-21T23:02:01+00:00",
+    "url": "https://t.me/dnepr_operativ/120281",
+    "text": "🟡\nДніпровський район\n— повітряна тривога, жовтий рівень",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/105069",
+    "channel": "truexadnepr",
+    "post_id": 105069,
+    "published_at": "2026-12-21T23:02:12+00:00",
+    "url": "https://t.me/truexadnepr/105069",
+    "text": "ПОВІТРЯНА ТРИВОГА\n📍\nВідкривайте онлайн мапу польоту БпЛА та ракет для Дніпра та області\n👇\n[ ВІДКРИТИ МАПУ ]",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/105070",
+    "channel": "truexadnepr",
+    "post_id": 105070,
+    "published_at": "2026-12-21T23:07:03+00:00",
+    "url": "https://t.me/truexadnepr/105070",
+    "text": "2 дрона на Дніпро.\nТруха\n⚡️\nДніпро\n|",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/105071",
+    "channel": "truexadnepr",
+    "post_id": 105071,
+    "published_at": "2026-12-21T23:10:46+00:00",
+    "url": "https://t.me/truexadnepr/105071",
+    "text": "Вибухи в місті.\n😁\nЛюди масово перевіряють цю карту під час тривог\n— рух цілей по районах уже доступний онлайн:\n➡️\nhttps://t.me/+aAMA8Cq1LV9hNzhi",
     "source_tier": "secondary"
   }
 ]
