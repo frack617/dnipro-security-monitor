@@ -15,11 +15,12 @@
     "dnipropetrovskaODA/34170",
     "dnipropetrovskaODA/34173",
     "dnipropetrovskaODA/34176",
+    "dnipropetrovskaODA/34185",
     "gunpvdp/39195",
     "gunpvdp/39196"
   ],
   "last_daily_report": "2026-12-21",
-  "last_alert_scan_at": "2026-12-21T14:36:47.931639+00:00",
+  "last_alert_scan_at": "2026-12-21T15:06:47.605553+00:00",
   "pending_alert_keys": [],
   "last_daily_delivery": {
     "date": "2026-12-21",
