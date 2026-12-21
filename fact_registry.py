@@ -651,6 +651,25 @@ def _same_dated_episode(current, previous):
     }
     tokens_current = {t for t in current_norm.split() if len(t) >= 4 and t not in stop and not t.isdigit()}
     tokens_previous = {t for t in previous_norm.split() if len(t) >= 4 and t not in stop and not t.isdigit()}
+    # Ukrainian place names change grammatical form (Кам’янське / Кам’янський,
+    # Нікополь / Нікопольського, etc.). Add a canonical place anchor so a
+    # wording change does not make the same operational episode look new.
+    place_anchors = {
+        'дніпро': 'place_dnipro',
+        'камянськ': 'place_kamianske',
+        'нікополь': 'place_nikopol',
+        'марганець': 'place_marhanets',
+        'кривий ріг': 'place_kryvyi_rih',
+        'павлоград': 'place_pavlohrad',
+        'синельников': 'place_synelnykove',
+        'гречаноподівськ': 'place_hrechanopodivska',
+        'червоногригорівськ': 'place_chervonohryhorivska',
+    }
+    for anchor, canonical_place in place_anchors.items():
+        if anchor in current_norm:
+            tokens_current.add(canonical_place)
+        if anchor in previous_norm:
+            tokens_previous.add(canonical_place)
     shared = tokens_current & tokens_previous
     # A same-day police operation is a unique operational episode in the
     # immediately previous brief; for attacks/mining/UXO require at least
