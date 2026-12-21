@@ -583,9 +583,6 @@ def compile_registry(posts, statuses, checked_at):
 def _previous_public_section(text, section_number, next_number):
     if not text:
         return ''
-    # Older stored reports may contain literal \\n sequences instead of real
-    # line breaks. Normalize only this internal parser input.
-    text = text.replace('\\n', '\n')
     match = re.search(
         rf'(?ms)^{re.escape(section_number)}\.\s+.*?\n(.*?)(?=^{re.escape(next_number)}\.\s|\Z)',
         text,
@@ -602,8 +599,8 @@ def _same_dated_episode(current, previous):
     shared tokens. Explicit update markers always keep the current paragraph.
     """
     # Normalize Ukrainian apostrophes before place/event matching.
-    current_norm = re.sub(r'\W+', ' ', re.sub(r"[’'ʼ`\\u02BC]", '', current.casefold())).strip()
-    previous_norm = re.sub(r'\W+', ' ', re.sub(r"[’'ʼ`\\u02BC]", '', previous.casefold())).strip()
+    current_norm = re.sub(r'\W+', ' ', current.casefold().replace('’', '').replace("'", '')).strip()
+    previous_norm = re.sub(r'\W+', ' ', previous.casefold().replace('’', '').replace("'", '')).strip()
     if not current_norm or not previous_norm:
         return False
 
@@ -614,22 +611,16 @@ def _same_dated_episode(current, previous):
         return False
 
     places = (
-        'дніпр', 'камянськ', 'нікопол', 'марганц',
-        'кривий ріг', 'павлоград', 'синельников', 'гречаноподівськ',
-        'червоногригорівськ',
+        'дніпро', 'кам’янське', "кам'янське", 'кам’янськ', "кам'янськ", 'нікополь', 'марганець',
+        'кривий ріг', 'павлоград', 'синельникове', 'гречаноподівська',
+        'червоногригорівська',
     )
     if not any(place in current_norm and place in previous_norm for place in places):
-        # Police-operation wording can change the administrative form of the
-        # place name; fall back to the distinctive operational family.
-        if not (
-            re.search(r'поліц\w*|операці\w*|розшук\w*|підозрюван\w*', current_norm, re.I)
-            and re.search(r'поліц\w*|операці\w*|розшук\w*|підозрюван\w*', previous_norm, re.I)
-        ):
-            return False
+        return False
 
     update_markers = (
         r'уточн', r'зросл', r'збільш', r'помер', r'відновл', r'затриман',
-        r'знайдено', r'виявлено', r'продовж\w*', r'триває\w*|тривають\w*', r'додатков\w*',
+        r'знайдено', r'виявлено', r'продовж\w*', r'трива\w*', r'додатков\w*',
         r'нов\w*\s+(?:дан|наслід|пошкод)',
     )
     if any(re.search(pattern, current_norm, re.I) for pattern in update_markers):
@@ -660,25 +651,6 @@ def _same_dated_episode(current, previous):
     }
     tokens_current = {t for t in current_norm.split() if len(t) >= 4 and t not in stop and not t.isdigit()}
     tokens_previous = {t for t in previous_norm.split() if len(t) >= 4 and t not in stop and not t.isdigit()}
-    # Ukrainian place names change grammatical form (Кам’янське / Кам’янський,
-    # Нікополь / Нікопольського, etc.). Add a canonical place anchor so a
-    # wording change does not make the same operational episode look new.
-    place_anchors = {
-        'дніпро': 'place_dnipro',
-        'камянськ': 'place_kamianske',
-        'нікополь': 'place_nikopol',
-        'марганець': 'place_marhanets',
-        'кривий ріг': 'place_kryvyi_rih',
-        'павлоград': 'place_pavlohrad',
-        'синельников': 'place_synelnykove',
-        'гречаноподівськ': 'place_hrechanopodivska',
-        'червоногригорівськ': 'place_chervonohryhorivska',
-    }
-    for anchor, canonical_place in place_anchors.items():
-        if anchor in current_norm:
-            tokens_current.add(canonical_place)
-        if anchor in previous_norm:
-            tokens_previous.add(canonical_place)
     shared = tokens_current & tokens_previous
     # A same-day police operation is a unique operational episode in the
     # immediately previous brief; for attacks/mining/UXO require at least
