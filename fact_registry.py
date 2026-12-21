@@ -599,8 +599,8 @@ def _same_dated_episode(current, previous):
     shared tokens. Explicit update markers always keep the current paragraph.
     """
     # Normalize Ukrainian apostrophes before place/event matching.
-    current_norm = re.sub(r'\W+', ' ', current.casefold().replace('’', '').replace("'", '')).strip()
-    previous_norm = re.sub(r'\W+', ' ', previous.casefold().replace('’', '').replace("'", '')).strip()
+    current_norm = re.sub(r'\W+', ' ', re.sub(r"[’'ʼ`\\u02BC]", '', current.casefold())).strip()
+    previous_norm = re.sub(r'\W+', ' ', re.sub(r"[’'ʼ`\\u02BC]", '', previous.casefold())).strip()
     if not current_norm or not previous_norm:
         return False
 
