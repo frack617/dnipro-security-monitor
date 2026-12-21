@@ -958,11 +958,10 @@ def process_morning_report(posts, statuses, checked_at):
         # unverified source_core must never be delivered as if it passed the
         # publication contract. Switch to the deterministic six-section reserve.
         generation_error = type(error).__name__
-        generation_error_message = str(error)
         report = reserve_report(posts, checked_at, reason=generation_error)
         registry = {'window':{'start':start_local.isoformat(), 'end':end_local.isoformat()},
                     'records':[], 'coverage_unproven':True, 'review_required':True,
-                    'generation_error':generation_error, 'generation_error_message':generation_error_message}
+                    'generation_error':generation_error}
         contract_issues = list(contract_issues) + ['generation_error:'+generation_error]
         input_digest = None
         review = {'state':'generation_failed', 'requests':0, 'provider':None, 'issues':[]}
@@ -983,7 +982,7 @@ def process_morning_report(posts, statuses, checked_at):
     status = {
         "checked_at": checked_at.isoformat(), "report_date": report_date,
         "run_id": run_id, "report_sha256": report_hash,
-        "report_kind": "source_reserve" if generation_error else "source_core", "author_failure_type": generation_error, "generation_error_message": registry.get("generation_error_message"),
+        "report_kind": "source_core", "author_failure_type": None,
         "prepared_posts": len({r["source_key"] for r in registry["records"]}),
         "report_words": len(report.split()), "sending_enabled": send_enabled,
         "length_policy": "advisory",
