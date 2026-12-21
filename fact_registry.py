@@ -583,6 +583,9 @@ def compile_registry(posts, statuses, checked_at):
 def _previous_public_section(text, section_number, next_number):
     if not text:
         return ''
+    # Older stored reports may contain literal \\n sequences instead of real
+    # line breaks. Normalize only this internal parser input.
+    text = text.replace('\\\\n', '\\n')
     match = re.search(
         rf'(?ms)^{re.escape(section_number)}\.\s+.*?\n(.*?)(?=^{re.escape(next_number)}\.\s|\Z)',
         text,
@@ -611,9 +614,9 @@ def _same_dated_episode(current, previous):
         return False
 
     places = (
-        'дніпро', 'камянськ', 'нікополь', 'марганець',
-        'кривий ріг', 'павлоград', 'синельникове', 'гречаноподівська',
-        'червоногригорівська',
+        'дніпр', 'камянськ', 'нікопол', 'марганц',
+        'кривий ріг', 'павлоград', 'синельников', 'гречаноподівськ',
+        'червоногригорівськ',
     )
     if not any(place in current_norm and place in previous_norm for place in places):
         return False
