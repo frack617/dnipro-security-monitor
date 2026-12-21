@@ -622,8 +622,8 @@ def _same_dated_episode(current, previous):
         # Police-operation wording can change the administrative form of the
         # place name; fall back to the distinctive operational family.
         if not (
-            re.search(r'поліц\\w*|операці\\w*|розшук\\w*|підозрюван\\w*', current_norm, re.I)
-            and re.search(r'поліц\\w*|операці\\w*|розшук\\w*|підозрюван\\w*', previous_norm, re.I)
+            re.search(r'поліц\w*|операці\w*|розшук\w*|підозрюван\w*', current_norm, re.I)
+            and re.search(r'поліц\w*|операці\w*|розшук\w*|підозрюван\w*', previous_norm, re.I)
         ):
             return False
 
