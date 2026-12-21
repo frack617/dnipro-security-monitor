@@ -4117,7 +4117,7 @@
     "post_id": 105070,
     "published_at": "2026-12-21T23:07:03+00:00",
     "url": "https://t.me/truexadnepr/105070",
-    "text": "2 дрона на Дніпро.\nТруха\n⚡️\nДніпро\n|",
+    "text": "2 дрона на Дніпро.\nUPD 01:30:\nбез загрози для міста.\nТруха\n⚡️\nДніпро\n|",
     "source_tier": "secondary"
   },
   {
@@ -4127,6 +4127,15 @@
     "published_at": "2026-12-21T23:10:46+00:00",
     "url": "https://t.me/truexadnepr/105071",
     "text": "Вибухи в місті.\n😁\nЛюди масово перевіряють цю карту під час тривог\n— рух цілей по районах уже доступний онлайн:\n➡️\nhttps://t.me/+aAMA8Cq1LV9hNzhi",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "dnepr_operativ/120282",
+    "channel": "dnepr_operativ",
+    "post_id": 120282,
+    "published_at": "2026-12-21T23:32:25+00:00",
+    "url": "https://t.me/dnepr_operativ/120282",
+    "text": "🟢\nДніпровський район\n— відбій повітряної тривоги",
     "source_tier": "secondary"
   }
 ]
