@@ -629,7 +629,7 @@ def _same_dated_episode(current, previous):
 
     update_markers = (
         r'уточн', r'зросл', r'збільш', r'помер', r'відновл', r'затриман',
-        r'знайдено', r'виявлено', r'продовж\w*', r'трива\w*', r'додатков\w*',
+        r'знайдено', r'виявлено', r'продовж\w*', r'триває\w*|тривають\w*', r'додатков\w*',
         r'нов\w*\s+(?:дан|наслід|пошкод)',
     )
     if any(re.search(pattern, current_norm, re.I) for pattern in update_markers):
