@@ -1,12 +1,13 @@
 {
-  "checked_at": "2026-12-20T06:36:45.698210+00:00",
-  "report_date": "2026-12-20",
-  "run_id": "50591996812",
-  "report_sha256": "5c8398099ff1f2f937a9de5025bdfb9a002ac62103f517e689a397f30867bd24",
-  "report_kind": "source_core",
-  "author_failure_type": null,
+  "checked_at": "2026-12-21T07:51:47.450604+00:00",
+  "report_date": "2026-12-21",
+  "run_id": "50754803325",
+  "report_sha256": "df589b76c920deee64e9e4bcfaa5f514404033e6561aeb716d022189dccbf7ca",
+  "report_kind": "source_reserve",
+  "author_failure_type": "ValueError",
+  "generation_error_message": "publication_contract",
   "prepared_posts": 0,
-  "report_words": 577,
+  "report_words": 673,
   "sending_enabled": true,
   "length_policy": "advisory",
   "editorial_warnings": [
@@ -24,9 +25,7 @@
   "report_kind_detail": "source_reserve",
   "review_input_sha256": null,
   "publication_issues": [
-    "public_format",
     "lost_source_claim",
-    "unsupported_incident_clock",
     "generation_error:ValueError"
   ],
   "coverage_complete": false,
