@@ -1,14 +1,5 @@
 [
   {
-    "key": "huevuy_nmsk/112108",
-    "channel": "huevuy_nmsk",
-    "post_id": 112108,
-    "published_at": "2026-12-19T21:15:19+00:00",
-    "url": "https://t.me/huevuy_nmsk/112108",
-    "text": "⚡️\nРосійські війська просунулися на Добропільському напрямку – DeepState",
-    "source_tier": "primary"
-  },
-  {
     "key": "dnepr_operativ/120192",
     "channel": "dnepr_operativ",
     "post_id": 120192,
@@ -5579,6 +5570,60 @@
     "published_at": "2026-12-22T21:03:17+00:00",
     "url": "https://t.me/truexadnepr/105167",
     "text": "⚡️\nГрафіки відключень на завтра (23.12) для Дніпропетровщини.\nПовідом рідних та близьких!\nПеревірте час відсутності світла для своєї черги на\nDNIPRO.Energy-UA\n.\nТруха\n⚡️\nДніпро",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "huevuy_nmsk/112304",
+    "channel": "huevuy_nmsk",
+    "post_id": 112304,
+    "published_at": "2026-12-22T21:14:14+00:00",
+    "url": "https://t.me/huevuy_nmsk/112304",
+    "text": "⚡️\nЗа 10 хвилин рф випустила по Києву близько 15 ракет: під ударом була енергоінфраструктура –\nмонітори\nБили ракетами «Циркон», «Іскандер» та Х-22.",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/105168",
+    "channel": "truexadnepr",
+    "post_id": 105168,
+    "published_at": "2026-12-22T21:26:01+00:00",
+    "url": "https://t.me/truexadnepr/105168",
+    "text": "❗️\nПовітряна тривога.\nЗапусти радар загроз для Дніпра та області\n👉\n[ ЗАПУСТИТИ ]",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "dnepr_operativ/120359",
+    "channel": "dnepr_operativ",
+    "post_id": 120359,
+    "published_at": "2026-12-22T21:26:04+00:00",
+    "url": "https://t.me/dnepr_operativ/120359",
+    "text": "🔴\nДніпровський район\n— повітряна тривога, червоний рівень",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/105169",
+    "channel": "truexadnepr",
+    "post_id": 105169,
+    "published_at": "2026-12-22T21:26:31+00:00",
+    "url": "https://t.me/truexadnepr/105169",
+    "text": "❗️\nЗагроза балістики\n.\nТруха\n⚡️\nДніпро\n|",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "huevuy_nmsk/112305",
+    "channel": "huevuy_nmsk",
+    "post_id": 112305,
+    "published_at": "2026-12-22T21:27:09+00:00",
+    "url": "https://t.me/huevuy_nmsk/112305",
+    "text": "🔴\nТРИВОГА (Самарівський район)",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "huevuy_nmsk/112306",
+    "channel": "huevuy_nmsk",
+    "post_id": 112306,
+    "published_at": "2026-12-22T21:32:29+00:00",
+    "url": "https://t.me/huevuy_nmsk/112306",
+    "text": "⚡️\nГРАФІКИ стабілізаційних відключень від ДТЕК на 23 ГРУДНЯ\n💡",
     "source_tier": "secondary"
   }
 ]
