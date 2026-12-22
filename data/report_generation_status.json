@@ -1,18 +1,15 @@
 {
-  "checked_at": "2026-12-21T07:51:47.450604+00:00",
-  "report_date": "2026-12-21",
-  "run_id": "50754803325",
-  "report_sha256": "df589b76c920deee64e9e4bcfaa5f514404033e6561aeb716d022189dccbf7ca",
-  "report_kind": "source_reserve",
-  "author_failure_type": "ValueError",
-  "generation_error_message": "publication_contract",
+  "checked_at": "2026-12-22T06:21:47.129187+00:00",
+  "report_date": "2026-12-22",
+  "run_id": "50989458322",
+  "report_sha256": "7e35a948620c1ea479912ec533059c3e05e50bf175194419c3e9a90c451082c8",
+  "report_kind": "source_core",
+  "author_failure_type": null,
   "prepared_posts": 0,
-  "report_words": 673,
+  "report_words": 270,
   "sending_enabled": true,
   "length_policy": "advisory",
-  "editorial_warnings": [
-    "over_target_length"
-  ],
+  "editorial_warnings": [],
   "budget_plan": null,
   "review": {
     "state": "generation_failed",
@@ -25,7 +22,10 @@
   "report_kind_detail": "source_reserve",
   "review_input_sha256": null,
   "publication_issues": [
+    "empty_geographic_body",
+    "public_format",
     "lost_source_claim",
+    "unsupported_incident_clock",
     "generation_error:ValueError"
   ],
   "coverage_complete": false,
