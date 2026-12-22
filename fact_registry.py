@@ -611,7 +611,7 @@ def _same_dated_episode(current, previous):
         return False
 
     places = (
-        'дніпро', 'кам’янське', "кам'янське", 'кам’янськ', "кам'янськ", 'нікополь', 'марганець',
+        'дніпро', 'камянськ', 'кам’янське', "кам'янське", 'кам’янськ', "кам'янськ", 'нікополь', 'марганець',
         'кривий ріг', 'павлоград', 'синельникове', 'гречаноподівська',
         'червоногригорівська',
     )
@@ -714,16 +714,18 @@ def render_registry(registry):
     except OSError:
         previous_report = ''
     filtered_pairs = _drop_previous_brief_duplicates(
-        [(paragraph, '1.2') for paragraph in attack_public] +
-        [(tidy(t), '2.1') for t in sections['2.2']],
+        [(paragraph, '2.1') for paragraph in attack_public] +
+        [(tidy(t), '2.2') for t in sections['2.2']] +
+        [(tidy(t), '2.2') for t in sections['2.3']],
         previous_report,
     )
-    filtered_attack = [p for p, section in filtered_pairs if section == '1.2']
-    filtered_operations = [p for p, section in filtered_pairs if section == '2.1']
-    public = {'1.1': general, '1.2': filtered_attack,
-              '2.1': filtered_operations,
-              '2.2': [tidy(t) for t in sections['2.3']],
-              '2.3': [tidy(t) for t in sections['2.4']],
+    filtered_attack = [p for p, section in filtered_pairs if section == '2.1']
+    filtered_security = [p for p, section in filtered_pairs if section == '2.2']
+    public = {'1.1': general,
+              '1.2': [tidy(t) for t in sections['1.3']] or [EMPTY],
+              '2.1': filtered_attack or [EMPTY],
+              '2.2': filtered_security or [EMPTY],
+              '2.3': [tidy(t) for t in sections['2.4']] or [EMPTY],
               '3.1': transport or [EMPTY]}
 
     # Public text is a report, not an audit log. Never expose explanations
