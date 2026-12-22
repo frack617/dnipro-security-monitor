@@ -11,3 +11,6 @@ dnipropetrovskaODA
 dnepr_operativ
 truexadnepr
 hyevuy_dnepr
+
+# Локальне джерело для уточнення подій у м. Самар; не є офіційним
+huevuy_nmsk
