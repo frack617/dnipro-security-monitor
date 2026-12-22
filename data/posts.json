@@ -1,68 +1,5 @@
 [
   {
-    "key": "DniproCityOfficial/17784",
-    "channel": "DniproCityOfficial",
-    "post_id": 17784,
-    "published_at": "2026-12-19T06:58:57+00:00",
-    "url": "https://t.me/DniproCityOfficial/17784",
-    "text": "09:00. Зупинись. Згадай.",
-    "source_tier": "primary"
-  },
-  {
-    "key": "adm_dp/47514",
-    "channel": "adm_dp",
-    "post_id": 47514,
-    "published_at": "2026-12-19T07:00:10+00:00",
-    "url": "https://t.me/adm_dp/47514",
-    "text": "Загальнонаціональна хвилина мовчання. Вшануймо пам'ять тих, чию долю обірвав ворог. Тих, хто віддав життя за Україну!",
-    "source_tier": "primary"
-  },
-  {
-    "key": "huevuy_nmsk/112058",
-    "channel": "huevuy_nmsk",
-    "post_id": 112058,
-    "published_at": "2026-12-19T07:07:50+00:00",
-    "url": "https://t.me/huevuy_nmsk/112058",
-    "text": "🔴\nТРИВОГА (Самарівський район)",
-    "source_tier": "primary"
-  },
-  {
-    "key": "hyevuy_dnepr/104553",
-    "channel": "hyevuy_dnepr",
-    "post_id": 104553,
-    "published_at": "2026-12-19T07:19:33+00:00",
-    "url": "https://t.me/hyevuy_dnepr/104553",
-    "text": "Кадри з камер спостереження закладу під час учорашньої атаки.\n➡\n️",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "dnepr_operativ/120145",
-    "channel": "dnepr_operativ",
-    "post_id": 120145,
-    "published_at": "2026-12-19T07:19:50+00:00",
-    "url": "https://t.me/dnepr_operativ/120145",
-    "text": "🟡\nДніпровський район\n— повітряна тривога, жовтий рівень",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/104883",
-    "channel": "truexadnepr",
-    "post_id": 104883,
-    "published_at": "2026-12-19T07:19:53+00:00",
-    "url": "https://t.me/truexadnepr/104883",
-    "text": "ПОВІТРЯНА ТРИВОГА\n📍\nВідкривайте онлайн мапу польоту БпЛА та ракет для Дніпра та області\n👇\n[ ВІДКРИТИ МАПУ ]",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/104884",
-    "channel": "truexadnepr",
-    "post_id": 104884,
-    "published_at": "2026-12-19T07:21:00+00:00",
-    "url": "https://t.me/truexadnepr/104884",
-    "text": "Реактивний БпЛА на Царичанку транзитом у напрямку сусідньої області.\nUPD 10:02:\nВідбій.\nТруха\n⚡️\nДніпро\n|",
-    "source_tier": "secondary"
-  },
-  {
     "key": "DniproCityOfficial/17785",
     "channel": "DniproCityOfficial",
     "post_id": 17785,
@@ -5451,5 +5388,41 @@
     "url": "https://t.me/truexadnepr/105083",
     "text": "Відбій\n✅",
     "source_tier": "secondary"
+  },
+  {
+    "key": "dnepr_operativ/120294",
+    "channel": "dnepr_operativ",
+    "post_id": 120294,
+    "published_at": "2026-12-22T06:55:57+00:00",
+    "url": "https://t.me/dnepr_operativ/120294",
+    "text": "⚠️\nУ Дніпрі через зсув ґрунту тимчасово змінили рух трамвая №5\n.\nСьогодні вранці трамвай курсував лише до Трубного заводу, не доїжджаючи до житлового масиву Західний.\nЗа словами місцевих мешканців, зсув стався під час робіт із прокладання водогону біля 184-го кілометра.\n❤\nInstagram\n🟥\n👇\n@dnepr_operativbot",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "dsns_telegram/83650",
+    "channel": "dsns_telegram",
+    "post_id": 83650,
+    "published_at": "2026-12-22T06:57:07+00:00",
+    "url": "https://t.me/dsns_telegram/83650",
+    "text": "#Запоріжжя\n:\nвнаслідок російських атак упродовж 21 грудня загинула одна людина, ще 36 постраждали, серед них — двоє дітей\nВнаслідок ворожих ударів у місті виникло 18 пожеж.\nГоріли житловий будинок, фасад п’ятиповерхівки, господарча споруда, дах закладу відпочинку та 13 автомобілів. Пошкоджено гуртожиток, інші будівлі та споруди.\nРятувальники ліквідували всі пожежі.\nПсихологи ДСНС надали допомогу шістьом людям. На місцях працювали всі екстрені служби міста.\n#Запоріжжя\n:\nРятувальники ліквідували всі пожежі.",
+    "source_tier": "primary"
+  },
+  {
+    "key": "DniproCityOfficial/17902",
+    "channel": "DniproCityOfficial",
+    "post_id": 17902,
+    "published_at": "2026-12-22T06:58:57+00:00",
+    "url": "https://t.me/DniproCityOfficial/17902",
+    "text": "09:00. Зупинись. Згадай.",
+    "source_tier": "primary"
+  },
+  {
+    "key": "adm_dp/47555",
+    "channel": "adm_dp",
+    "post_id": 47555,
+    "published_at": "2026-12-22T07:00:25+00:00",
+    "url": "https://t.me/adm_dp/47555",
+    "text": "Загальнонаціональна хвилина мовчання. Вшануймо пам'ять тих, чию долю обірвав ворог. Тих, хто віддав життя за Україну!",
+    "source_tier": "primary"
   }
 ]
