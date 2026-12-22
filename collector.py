@@ -29,7 +29,7 @@ PARSER_VERSION = 2
 KYIV = ZoneInfo("Europe/Kyiv")
 
 SECONDARY_CHANNELS = {
-    "dnepr_operativ", "truexadnepr", "hyevuy_dnepr",
+    "dnepr_operativ", "truexadnepr", "hyevuy_dnepr", "huevuy_nmsk",
 }
 LOCAL_CHANNELS = {
     "adm_dp", "dniprocityofficial", "gunpvdp", "cek_info",
