@@ -1,41 +1,5 @@
 [
   {
-    "key": "dnepr_operativ/120133",
-    "channel": "dnepr_operativ",
-    "post_id": 120133,
-    "published_at": "2026-12-19T03:00:08+00:00",
-    "url": "https://t.me/dnepr_operativ/120133",
-    "text": "🟢\nДніпровський район\n— відбій повітряної тривоги",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "dnepr_operativ/120134",
-    "channel": "dnepr_operativ",
-    "post_id": 120134,
-    "published_at": "2026-12-19T03:02:51+00:00",
-    "url": "https://t.me/dnepr_operativ/120134",
-    "text": "🟡\nДніпровський район\n— повітряна тривога, жовтий рівень",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/104874",
-    "channel": "truexadnepr",
-    "post_id": 104874,
-    "published_at": "2026-12-19T03:03:01+00:00",
-    "url": "https://t.me/truexadnepr/104874",
-    "text": "ПОВІТРЯНА ТРИВОГА\n📍\nВідкривайте онлайн мапу польоту БпЛА та ракет для Дніпра та області\n👇\n[ ВІДКРИТИ МАПУ ]",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "dnepr_operativ/120135",
-    "channel": "dnepr_operativ",
-    "post_id": 120135,
-    "published_at": "2026-12-19T03:21:14+00:00",
-    "url": "https://t.me/dnepr_operativ/120135",
-    "text": "🟢\nДніпровський район\n— відбій повітряної тривоги",
-    "source_tier": "secondary"
-  },
-  {
     "key": "DniproCityOfficial/17781",
     "channel": "DniproCityOfficial",
     "post_id": 17781,
