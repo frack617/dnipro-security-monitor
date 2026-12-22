@@ -27,10 +27,11 @@
     "gunpvdp/39196",
     "gunpvdp/39211",
     "huevuy_nmsk/112245",
-    "huevuy_nmsk/112246"
+    "huevuy_nmsk/112246",
+    "huevuy_nmsk/112274"
   ],
   "last_daily_report": "2026-12-22",
-  "last_alert_scan_at": "2026-12-22T14:16:56.943640+00:00",
+  "last_alert_scan_at": "2026-12-22T14:47:02.797927+00:00",
   "pending_alert_keys": [],
   "last_daily_delivery": {
     "date": "2026-12-22",
