@@ -30,6 +30,7 @@
     "dnipropetrovskaODA/34218",
     "dnipropetrovskaODA/34223",
     "dnipropetrovskaODA/34227",
+    "dnipropetrovskaODA/34232",
     "dsns_telegram/83635",
     "dsns_telegram/83719",
     "dsns_telegram/83724",
@@ -43,7 +44,7 @@
     "huevuy_nmsk/112274"
   ],
   "last_daily_report": "2026-12-23",
-  "last_alert_scan_at": "2026-12-23T12:48:18.699261+00:00",
+  "last_alert_scan_at": "2026-12-23T13:18:31.489447+00:00",
   "pending_alert_keys": [],
   "last_daily_delivery": {
     "date": "2026-12-23",
