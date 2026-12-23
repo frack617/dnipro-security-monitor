@@ -5,6 +5,7 @@
     "DniproCityOfficial/17925",
     "DniproCityOfficial/17977",
     "DniproCityOfficial/17992",
+    "DniproCityOfficial/18008",
     "SBUkr/19352",
     "adm_dp/47553",
     "adm_dp/47554",
@@ -50,7 +51,7 @@
     "huevuy_nmsk/112274"
   ],
   "last_daily_report": "2026-12-23",
-  "last_alert_scan_at": "2026-12-23T18:33:45.426332+00:00",
+  "last_alert_scan_at": "2026-12-23T19:03:42.439544+00:00",
   "pending_alert_keys": [],
   "last_daily_delivery": {
     "date": "2026-12-23",
