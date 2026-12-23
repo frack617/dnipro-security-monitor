@@ -18,6 +18,7 @@
     "adm_dp/47601",
     "adm_dp/47622",
     "adm_dp/47623",
+    "adm_dp/47631",
     "borys_filatovv/3981",
     "borys_filatovv/3983",
     "borys_filatovv/3984",
@@ -49,7 +50,7 @@
     "huevuy_nmsk/112274"
   ],
   "last_daily_report": "2026-12-23",
-  "last_alert_scan_at": "2026-12-23T16:33:36.931966+00:00",
+  "last_alert_scan_at": "2026-12-23T17:03:34.205112+00:00",
   "pending_alert_keys": [],
   "last_daily_delivery": {
     "date": "2026-12-23",
