@@ -1,14 +1,5 @@
 [
   {
-    "key": "dnepr_operativ/120196",
-    "channel": "dnepr_operativ",
-    "post_id": 120196,
-    "published_at": "2026-12-20T04:03:45+00:00",
-    "url": "https://t.me/dnepr_operativ/120196",
-    "text": "🟢\nДніпровський район\n— відбій повітряної тривоги",
-    "source_tier": "secondary"
-  },
-  {
     "key": "DniproCityOfficial/17828",
     "channel": "DniproCityOfficial",
     "post_id": 17828,
@@ -5714,6 +5705,15 @@
     "published_at": "2026-12-23T03:09:11+00:00",
     "url": "https://t.me/truexadnepr/105179",
     "text": "❗️\nПовітряна тривога.\nЗапусти радар загроз для Дніпра та області\n👉\n[ ЗАПУСТИТИ ]",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "huevuy_nmsk/112314",
+    "channel": "huevuy_nmsk",
+    "post_id": 112314,
+    "published_at": "2026-12-23T03:44:11+00:00",
+    "url": "https://t.me/huevuy_nmsk/112314",
+    "text": "🔴\nТРИВОГА (Самарівський район)",
     "source_tier": "secondary"
   }
 ]
