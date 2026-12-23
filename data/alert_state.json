@@ -38,15 +38,15 @@
     "huevuy_nmsk/112246",
     "huevuy_nmsk/112274"
   ],
-  "last_daily_report": "2026-12-22",
-  "last_alert_scan_at": "2026-12-23T06:01:46.643570+00:00",
+  "last_daily_report": "2026-12-23",
+  "last_alert_scan_at": "2026-12-23T06:16:58.736381+00:00",
   "pending_alert_keys": [],
   "last_daily_delivery": {
-    "date": "2026-12-22",
-    "report_sha256": "7e35a948620c1ea479912ec533059c3e05e50bf175194419c3e9a90c451082c8",
-    "run_id": "50989458322",
-    "confirmed_parts": 1,
-    "confirmed_at": "2026-12-22T06:21:54.476418+00:00"
+    "date": "2026-12-23",
+    "report_sha256": "43a2e23afa9822ce5ccb7e645e38a87563e4b79f61b25aeb4ad057bb89bc95e6",
+    "run_id": "51264144241",
+    "confirmed_parts": 4,
+    "confirmed_at": "2026-12-23T06:17:04.950838+00:00"
   },
   "daily_report_block_notice": "2026-10-26",
   "morning_reserve_retry_count": 1

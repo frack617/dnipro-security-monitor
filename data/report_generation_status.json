@@ -1,15 +1,17 @@
 {
-  "checked_at": "2026-12-22T06:21:47.129187+00:00",
-  "report_date": "2026-12-22",
-  "run_id": "50989458322",
-  "report_sha256": "7e35a948620c1ea479912ec533059c3e05e50bf175194419c3e9a90c451082c8",
+  "checked_at": "2026-12-23T06:16:58.736381+00:00",
+  "report_date": "2026-12-23",
+  "run_id": "51264144241",
+  "report_sha256": "43a2e23afa9822ce5ccb7e645e38a87563e4b79f61b25aeb4ad057bb89bc95e6",
   "report_kind": "source_core",
   "author_failure_type": null,
   "prepared_posts": 0,
-  "report_words": 270,
+  "report_words": 1443,
   "sending_enabled": true,
   "length_policy": "advisory",
-  "editorial_warnings": [],
+  "editorial_warnings": [
+    "over_target_length"
+  ],
   "budget_plan": null,
   "review": {
     "state": "generation_failed",
@@ -22,7 +24,6 @@
   "report_kind_detail": "source_reserve",
   "review_input_sha256": null,
   "publication_issues": [
-    "empty_geographic_body",
     "public_format",
     "lost_source_claim",
     "unsupported_incident_clock",
