@@ -48,7 +48,7 @@ def compact_evidence(posts):
     for index, post in enumerate(ordered):
         text = post.get("text", "")
         lower = text.lower()
-        if post.get("category_hint") == "1.4" and re.search(r"\bгпв\b|черга", lower):
+        if post.get("category_hint") == "1.1" and re.search(r"\bгпв\b|черга", lower):
             operator = "цек" if "цек" in lower or post.get("channel", "").lower() == "cek_info" else "дтек" if "дтек" in lower else None
             if operator and index not in keep_schedules:
                 continue
