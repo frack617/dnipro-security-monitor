@@ -1,19 +1,6 @@
 name: Collect Telegram posts
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - collector.py
-      - fact_registry.py
-      - brief_editor.py
-      - brief_policy.py
-      - daily_draft.py
-      - tests/test_current_pipeline.py
-      - report_contract.py
-      - source_claims.py
-      - event_brief.py
-      - .github/workflows/collect.yml
   workflow_dispatch:
     inputs:
       report_provider:
@@ -99,7 +86,7 @@ jobs:
           USE_MORNING_RESERVE: ${{ inputs.use_morning_reserve || 'false' }}
 
       - name: Validate produced morning report
-        if: ${{ always() }}
+        if: ${{ !cancelled() }}
         run: |
           python - <<'PY'
           import json, re
