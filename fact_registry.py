@@ -558,7 +558,7 @@ def compile_registry(posts, statuses, checked_at):
             sections[rec['section']].append(rec['display'])
     # Bulletins remain chronological; no regrouping by city across dates.
     sections['1.1'] = [EMPTY]
-    sections['1.2'] = [] if transport_text == EMPTY else [transport_text]
+    sections['3.1'] = [] if transport_text == EMPTY else [transport_text]
     utility = ' '.join(sections['1.1'])
     if re.search(r'знеструмлен|відключен|електроенергі', utility, re.I):
         pass  # General preparedness advice is outside this evidence synopsis.
@@ -665,14 +665,19 @@ def _drop_previous_brief_duplicates(paragraphs, previous_text):
     if not previous_text:
         return paragraphs
     previous_sections = {
-        '1.2': _previous_public_section(previous_text, '1.2', '2.1'),
         '2.1': _previous_public_section(previous_text, '2.1', '2.2'),
+        '2.2': _previous_public_section(previous_text, '2.2', '2.3'),
+        '2.2_legacy': _previous_public_section(previous_text, '2.1', '2.2'),
     }
     result = []
     for paragraph, section in paragraphs:
+        previous_blocks = [previous_sections.get(section, '')]
+        if section == '2.2':
+            previous_blocks.append(previous_sections.get('2.2_legacy', ''))
         if any(
             _same_dated_episode(paragraph, old)
-            for old in previous_sections.get(section, '').split('\n\n')
+            for block in previous_blocks
+            for old in block.split('\n\n')
             if old.strip()
         ):
             continue
@@ -717,7 +722,7 @@ def render_registry(registry):
         general = [EMPTY]
     general = [t.replace('змінено підчерги для окремих адрес', 'змінено підчерги електропостачання для окремих адрес') for t in general]
     transport = []
-    for t in sections['1.2']:
+    for t in sections['3.1']:
         if re.search(r'обстріл|атак\w*|повітрян\\w*\s+тривог|повітрян\\w*\s+небезпек|знеструмлен|відключен\w*\s+(?:електро|тягов)|тягов\\w*\s+підстанц|пошкоджен\w*\s+(?:дорог|мост|колі|інфраструктур)|наслідк\w*\s+(?:атак|обстріл)', t, re.I):
             transport.append(transport_prose(t))
     attack_public = public_attack_paragraphs(registry)
