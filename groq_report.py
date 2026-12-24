@@ -244,7 +244,7 @@ def correction_prompt(posts, start_label, end_label, failed_sources, raw_text, e
     if estimated_tokens(candidate) + 100 + 1200 <= 7900:
         return candidate
     candidate = build_compact_prompt(posts, start_label, end_label, failed_sources, actions)
-    if estimated_tokens(candidate) + 100 + 2200 <= 7900:
+    if estimated_tokens(candidate) + 100 + 1200 <= 7900:
         return candidate
     # Compress ONLY repair instructions. The complete original evidence and
     # the original conservative ceiling remain unchanged.
