@@ -127,9 +127,9 @@ Return ONLY a JSON object with EXACTLY six keys:
 Values: Ukrainian content, no section numbers/category captions; 2.1 may have
 source-backed place headings and paragraphs.
 The program supplies category captions, greeting, dates and closing. Do not add them.
-Category mapping (instructions, NOT output captions): overview=1.1; attacks by location and episode=1.2;
-illegal weapons/resonant police operations=2.1; bomb threats=2.2; discovered UXO=2.3;
-military-risk transport/roads and attack-related practical consequences=3.1.
+Category mapping (instructions, NOT output captions): overview=1.1; training/explosive-work notices=1.2;
+attacks by location and episode=2.1; illegal weapons/mining/resonant police operations=2.2;
+discovered UXO=2.3; military-risk transport/roads and attack-related practical consequences=3.1.
 Empty sections: 'У перевірених джерелах повідомлень за звітний період не виявлено.'
 All values must be Ukrainian, no English labels or Markdown fences.
 Unavailable sources: {len(failed_sources)}; count in 1.1 if nonzero.
@@ -155,9 +155,9 @@ def render_groq_sections(text, start_label, end_label, checked_label):
             raise ValueError("Groq JSON section must be a nonempty string: " + key)
         paragraphs[key] = '\n'.join(re.sub(r"[ \t]+", " ", line).strip()
                                     for line in value.splitlines()).strip()
-    body = "1. ЗАГАЛЬНА СИТУАЦІЯ У МІСТІ/РАЙОНАХ\n\n" + "\n\n".join([f"1.1. {paragraphs['1.1']}", f"1.2. {paragraphs['1.2']}"])
-    body += "\n\n2. ІНШІ ПОДІЇ У СФЕРІ БЕЗПЕКИ\n\n" + "\n\n".join([f"2.1. {paragraphs['2.1']}", f"2.2. {paragraphs['2.2']}", f"2.3. {paragraphs['2.3']}"])
-    body += "\n\n3. ІНШЕ\n\n3.1. " + paragraphs["3.1"]
+    body = "1. ЗАГАЛЬНА СИТУАЦІЯ В ОБЛАСТІ (РАЙОНІ)\n\n" + "\n\n".join([f"1.1. {paragraphs['1.1']}", f"1.2. Сповіщення про проведення військових тренувань, навчань чи вибухонебезпечних робіт\n{paragraphs['1.2']}"])
+    body += "\n\n2. ПОДІЇ У СФЕРІ БЕЗПЕКИ\n\n" + "\n\n".join([f"2.1. Обстріли, ракетні атаки та атаки БпЛА\n{paragraphs['2.1']}", f"2.2. Незаконне поводження зі зброєю та вибухівкою / Резонансні правоохоронні операції\n{paragraphs['2.2']}", f"2.3. Виявлення вибухонебезпечних предметів (ВНП)\n{paragraphs['2.3']}"])
+    body += "\n\n3. ІНШЕ\n\n3.1. Транспорт, перекриття доріг\n" + paragraphs["3.1"]
     return enforce_report_frame(body, start_label, end_label, checked_label)
 
 
