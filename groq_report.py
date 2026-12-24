@@ -37,7 +37,7 @@ def compact_evidence(posts):
     ordered = sorted(posts, key=lambda p: p.get("published_at", p.get("published_local", "")))
     for index, post in enumerate(ordered):
         text = post.get("text", "").lower()
-        if post.get("category_hint") == "1.4" and re.search(r"\bгпв\b|черга", text):
+        if post.get("category_hint") == "1.1" and re.search(r"\bгпв\b|черга", text):
             operator = "цек" if "цек" in text or post.get("channel", "").lower() == "cek_info" else "дтек" if "дтек" in text else None
             if operator:
                 date = post.get("published_local", post.get("published_at", ""))[:10]
