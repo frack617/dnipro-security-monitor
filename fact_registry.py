@@ -337,7 +337,7 @@ def compile_registry(posts, statuses, checked_at):
     for post in regional_segments(expanded, records):
         reason = background_reason(post['text'])
         if reason:
-            records.append(make_record(post, '1.4', post['text'], state='excluded', reason=reason))
+            records.append(make_record(post, '1.1', post['text'], state='excluded', reason=reason))
             continue
         from operational_notices import notice_kind
         section = post.get('source_section') or c.classify_post(post)
