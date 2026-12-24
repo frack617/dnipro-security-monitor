@@ -231,7 +231,6 @@ def build_prompt(posts, start_label, end_label, checked_label, failed_sources):
 - Включай перекриття/обмеження через атаки, уламки, пошкодження, повітряну тривогу, аварійні відключення електроенергії, знеструмлення тягових підстанцій та інші воєнні ризики.
 - Не перенось довгі списки маршрутів, якщо достатньо ключової зміни.
 
-Не пиши назви каналів, URL, посилання, час публікації або цитати. Не створюй 1.3, 1.4 або 2.4. Не додавай окремого завершального речення поза шаблоном.
 
 Не додавай вступів на кшталт «Доброго дня», технічних пояснень, звітного періоду,
 фактичного часу автоматичної перевірки, контрольних списків, обмежень отримання
@@ -364,35 +363,6 @@ def enforce_report_frame(text, start_label, end_label, checked_label):
         + body
     )
 
-
-def canonicalize_public_frame(text):
-    """Map the legacy eight-point frame to the current six-point public contract."""
-    if not isinstance(text, str) or re.search(r"(?m)^3\.1\.\s", text):
-        return text
-    legacy = dict(re.findall(r"(?ms)^(1\.[1-4]|2\.[1-4])\.\s+(.*?)(?=^\d+\.\d+\.\s|\Z)", text))
-    if not {"1.1","1.2","1.3","1.4","2.1","2.2","2.3"}.issubset(legacy):
-        return text
-    header_match = re.search(r"(?ms)^Доброго дня\..*?(?=^1\.\s)", text)
-    if not header_match:
-        return text
-    overview = legacy["1.1"].strip()
-    services = legacy["1.4"].strip()
-    if services and services.lower() != "у перевірених джерелах повідомлень за звітний період не виявлено.":
-        overview = (overview + "\n\n" + services).strip()
-    empty = "У перевірених джерелах повідомлень за звітний період не виявлено."
-    training = legacy["1.3"].strip() or empty
-    return (
-        header_match.group(0).rstrip() + "\n\n"
-        + "1. ЗАГАЛЬНА СИТУАЦІЯ В ОБЛАСТІ (РАЙОНІ)\n\n"
-        + "1.1. " + overview + "\n\n"
-        + "1.2. " + training + "\n\n"
-        + "2. ПОДІЇ У СФЕРІ БЕЗПЕКИ\n\n"
-        + "2.1. " + legacy["2.1"].strip() + "\n\n"
-        + "2.2. " + legacy["2.2"].strip() + "\n\n"
-        + "2.3. " + legacy["2.3"].strip() + "\n\n"
-        + "3. ІНШЕ\n\n"
-        + "3.1. " + legacy["1.2"].strip()
-    )
 
 def validate_report(text, end_date_label, linked_locations=(), posts=None):
     problems = []
@@ -536,7 +506,7 @@ def validate_report(text, end_date_label, linked_locations=(), posts=None):
             if local_date == end_date_label and re.search(r"\bсьогодні\b", post.get("text", ""), re.I):
                 today_notices.append(post)
         day_weather = any(
-            p.get("category_hint") == "1.4"
+            p.get("category_hint") == "1.1"
             and re.search(r"впродовж дня|упродовж дня|протягом дня", p.get("text", ""), re.I)
             and re.search(r"погод|дощ|гроз|туман", p.get("text", ""), re.I)
             for p in today_notices)
@@ -546,11 +516,11 @@ def validate_report(text, end_date_label, linked_locations=(), posts=None):
                     and re.search(r"погод|дощ|гроз|туман", sentence, re.I)):
                     problems.append("current-day weather moved before report cutoff")
         current_transport = any(
-            p.get("category_hint") == "1.2"
+            p.get("category_hint") == "3.1"
             and re.search(r"діють|призупиняється|працюватимуть", p.get("text", ""), re.I)
             and not re.search(r"відновлено|скасовано|завершено", p.get("text", ""), re.I)
             for p in today_notices)
-        if any(p.get("category_hint") == "1.2"
+        if any(p.get("category_hint") == "3.1"
                and re.search(r"відновлено|скасовано|завершено", p.get("text", ""), re.I)
                for p in today_notices):
             # Do not reject legitimate past tense after a later cancellation.
