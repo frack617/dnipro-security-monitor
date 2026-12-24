@@ -41,7 +41,6 @@
     "dsns_telegram/83635",
     "dsns_telegram/83719",
     "dsns_telegram/83724",
-    "gunpvdp/39195",
     "gunpvdp/39196",
     "gunpvdp/39211",
     "gunpvdp/39224",
@@ -52,7 +51,7 @@
     "huevuy_nmsk/112274"
   ],
   "last_daily_report": "2026-12-24",
-  "last_alert_scan_at": "2026-12-24T06:48:26.194335+00:00",
+  "last_alert_scan_at": "2026-12-24T07:18:33.243200+00:00",
   "pending_alert_keys": [],
   "last_daily_delivery": {
     "date": "2026-12-24",
