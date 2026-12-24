@@ -701,7 +701,20 @@ def render_registry(registry):
     # 1.1 is a practical overview, never an attack recap or a raw source dump.
     attack_words = re.compile(r'обстріл|атак\w*|удар\w*|влуч\w*|бпла|безпілотник|загин\w*|поран\w*|постражд\w*|пошкодж\w*|пожеж\w*', re.I)
     utility_facts = [t for t in utility_facts if not attack_words.search(t)]
-    general = utility_facts or [EMPTY]
+    if utility_facts:
+        general = utility_facts
+    elif attack_public := public_attack_paragraphs(registry):
+        has_casualties = bool(re.search(r'загин\w*|поран\w*|постражд\w*', " ".join(attack_public), re.I))
+        has_damage = bool(re.search(r'пошкодж\w*|зруйн\w*|пожеж\w*', " ".join(attack_public), re.I))
+        consequences = []
+        if has_casualties:
+            consequences.append("є загиблі або постраждалі")
+        if has_damage:
+            consequences.append("пошкоджені цивільні об’єкти")
+        suffix = ("; " + " та ".join(consequences) + ".") if consequences else "."
+        general = ["У звітному періоді в області зафіксовано ворожі атаки" + suffix]
+    else:
+        general = [EMPTY]
     general = [t.replace('змінено підчерги для окремих адрес', 'змінено підчерги електропостачання для окремих адрес') for t in general]
     transport = []
     for t in sections['1.2']:
