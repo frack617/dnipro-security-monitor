@@ -721,10 +721,10 @@ def render_registry(registry):
     else:
         general = [EMPTY]
     general = [t.replace('змінено підчерги для окремих адрес', 'змінено підчерги електропостачання для окремих адрес') for t in general]
-    transport = []
-    for t in sections['3.1']:
-        if re.search(r'обстріл|атак\w*|повітрян\\w*\s+тривог|повітрян\\w*\s+небезпек|знеструмлен|відключен\w*\s+(?:електро|тягов)|тягов\\w*\s+підстанц|пошкоджен\w*\s+(?:дорог|мост|колі|інфраструктур)|наслідк\w*\s+(?:атак|обстріл)', t, re.I):
-            transport.append(transport_prose(t))
+    transport = [
+        transport_prose(t) for t in sections['3.1']
+        if t and t != EMPTY
+    ]
     attack_public = public_attack_paragraphs(registry)
     previous_report = ''
     try:
