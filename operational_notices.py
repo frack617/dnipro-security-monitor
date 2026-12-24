@@ -16,7 +16,7 @@ def notice_kind(text):
     transport = (re.search(r'знеструмлення тягових підстанцій|аварійним відключенням живлення', body, re.I)
                  and re.search(r'призупинено|зупинено|інтервал руху', body, re.I))
     if transport and not re.search(r'поран|загин|загиб|помер|евакуйовано',body,re.I):
-        return '1.2'
+        return '3.1'
     asserted = re.search(
         r'(?:діють|застосовано|запроваджено) екстрені відключення|'
         r'Дніпро (?:знову )?знеструмлений|'
@@ -26,11 +26,11 @@ def notice_kind(text):
     # A mixed casualty/damage article remains an attack record. Do not demote
     # a station strike merely because it also mentions an outage.
     mixed = re.search(r'поран|загин|загиб|помер|пошкоджен[аоіий]+ (?:будин|вокзал|підприємств|гуртожит)', body, re.I)
-    return '1.4' if asserted and not mixed else None
+    return '1.1' if asserted and not mixed else None
 
 
 def service_notice(post):
-    if notice_kind(post.get('text', '')) != '1.4':
+    if notice_kind(post.get('text', '')) != '1.1':
         return None
     from source_claims import selected_text
     body = selected_text(post['text'])
