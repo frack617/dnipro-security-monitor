@@ -268,7 +268,7 @@ def regional_segments(posts, audit):
             # A compound national prose story cannot be safely separated by
             # merely finding a regional keyword somewhere in it.
             if NONLOCAL.search(post['text']) and REGIONAL.search(post['text']):
-                audit.append(make_record(post, '1.4', post['text'], state='review', reason='mixed_national_prose'))
+                audit.append(make_record(post, '1.1', post['text'], state='review', reason='mixed_national_prose'))
             else:
                 from event_brief import locality
                 yield dict(post, source_scope_context=locality(post['text'].splitlines()[0]))
@@ -354,7 +354,7 @@ def compile_registry(posts, statuses, checked_at):
         if not section:
             continue
         from operational_facts import prevention_without_event
-        if section in {'2.2','2.3','2.4'} and prevention_without_event(post['text']):
+        if section in {'2.2','2.3'} and prevention_without_event(post['text']):
             records.append(make_record(post,section,post['text'],state='excluded',reason='prevention_without_asserted_event'))
             continue
         text = post['text']
@@ -485,10 +485,10 @@ def compile_registry(posts, statuses, checked_at):
                     selected.append(rec)
                 else:
                     rec['state'], rec['reason'] = 'excluded', 'no_concrete_consequence'
-        elif section == '1.2':
+        elif section == '3.1':
             transport.append(post)
             rec['state'] = 'service_input'
-        elif section == '1.4':
+        elif section == '1.1':
             display = service_display(post, end)
             if display:
                 rec['display'] = display
@@ -551,7 +551,7 @@ def compile_registry(posts, statuses, checked_at):
     for rec in records:
         if rec['source_key'] in {p['key'] for p in expired}:
             rec['state'], rec['reason'] = 'excluded', 'expired_transport_notice'
-    sections = {key: [] for key in ('1.1','1.2','1.3','1.4','2.1','2.2','2.3','2.4')}
+    sections = {key: [] for key in ('1.1','1.2','2.1','2.2','2.3','3.1')}
     selected.sort(key=lambda r: ((r['reporting_period'] or r['published_at']).split('|')[0], 0 if r['scope'] == 'Дніпропетровська область' else 1))
     for rec in selected:
         if rec.get('display') and rec['state'] != 'mirror':
@@ -559,7 +559,7 @@ def compile_registry(posts, statuses, checked_at):
     # Bulletins remain chronological; no regrouping by city across dates.
     sections['1.1'] = [EMPTY]
     sections['1.2'] = [] if transport_text == EMPTY else [transport_text]
-    utility = ' '.join(sections['1.4'])
+    utility = ' '.join(sections['1.1'])
     if re.search(r'знеструмлен|відключен|електроенергі', utility, re.I):
         pass  # General preparedness advice is outside this evidence synopsis.
     if re.search(r'туман|видиміст', utility, re.I) and not sections['1.2']:
@@ -735,10 +735,10 @@ def render_registry(registry):
     filtered_attack = [p for p, section in filtered_pairs if section == '2.1']
     filtered_security = [p for p, section in filtered_pairs if section == '2.2']
     public = {'1.1': general,
-              '1.2': [tidy(t) for t in sections['1.3']] or [EMPTY],
+              '1.2': [tidy(t) for t in sections['1.2']] or [EMPTY],
               '2.1': filtered_attack or [EMPTY],
               '2.2': filtered_security or [EMPTY],
-              '2.3': [tidy(t) for t in sections['2.4']] or [EMPTY],
+              '2.3': [tidy(t) for t in sections['2.3']] or [EMPTY],
               '3.1': transport or [EMPTY]}
 
     # Public text is a report, not an audit log. Never expose explanations
