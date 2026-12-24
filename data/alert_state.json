@@ -58,6 +58,5 @@
     "confirmed_parts": 2,
     "confirmed_at": "2026-12-24T06:18:49.579819+00:00"
   },
-  "daily_report_block_notice": "2026-10-26",
-  "morning_reserve_retry_count": 1
+  "daily_report_block_notice": "2026-10-26"
 }
