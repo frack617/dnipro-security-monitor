@@ -76,8 +76,8 @@ def recover_transport_section(report, posts):
         # Keep the invalid draft invalid rather than deleting its facts.
         return report
     body = " Окремо: ".join(notices)
-    rebuilt, count = re.subn(r"(?ms)^1\.2\.\s+.*?(?=^1\.3\.)",
-                            lambda _: "1.2. " + body + "\n", report)
+    rebuilt, count = re.subn(r"(?ms)^3\.1\.\s+.*?\Z",
+                            lambda _: "3.1. Транспорт, перекриття доріг\n" + body + "\n", report)
     if count != 1 or transport_link_problems(rebuilt, posts):
         return report
     print("Source-based transport recovery applied: section 1.2")
