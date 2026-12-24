@@ -49,7 +49,7 @@ def source_transport_notices(posts):
             previous.add(target)
     notices = []
     for post in ordered:
-        if post.get("category_hint", "1.2") != "1.2":
+        if post.get("category_hint", "3.1") != "3.1":
             continue
         text = clean_transport_notice(post)
         if post.get('key') in previous:
@@ -65,7 +65,7 @@ def recover_transport_section(report, posts):
     if not posts or not transport_link_problems(report, posts):
         return report
     from transport_state import effective_transport_posts
-    transport = [p for p in posts if p.get('category_hint', '1.2') == '1.2']
+    transport = [p for p in posts if p.get('category_hint', '3.1') == '3.1']
     effective = effective_transport_posts(transport)
     if effective != transport:
         from fallback_report import brief_transport
