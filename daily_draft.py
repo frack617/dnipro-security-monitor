@@ -65,7 +65,7 @@ def reserve_report(posts, checked_at, reason=None):
     overview = built.get("1.1") or empty
     attack_terms = ("обстріл", "атак", "удар", "влуч", "бпла", "безпілотник",
                     "загин", "поран", "постражд", "пошкодж", "пожеж")
-    overview_parts = [p.strip() for p in overview.split("\\n") if p.strip()
+    overview_parts = [p.strip() for p in overview.splitlines() if p.strip()
                       and not any(term in p.casefold() for term in attack_terms)]
     def clean_reserve_service(text):
         # Reserve output must never expose raw alert/feed chatter, secondary
@@ -76,17 +76,17 @@ def reserve_report(posts, checked_at, reason=None):
             "відключ", "графік", "світл", "електро", "ДТЕК", "ЦЕК",
             "НЕК", "укренерго", "енерг", "живлен"
         )
-        for sentence in re.split(r"(?<=[.!?])\\s+", text or ""):
+        for sentence in re.split(r"(?<=[.!?])\s+", text or ""):
             s = sentence.strip()
             if not s:
                 continue
-            s = re.sub(r"^Шановні\\s+(?:споживачі|мешканці)(?:!|\\.|,)?\\s*",
+            s = re.sub(r"^Шановні\s+(?:споживачі|мешканці)(?:!|\.|,)?\s*",
                        "", s, flags=re.I)
             if not s:
                 continue
             if re.search(r"Наразі групи|Повітряна тривога|ЗАПУСТИТИ|"
                          r"Загроза балістики|Працює ППО|до відбою|"
-                         r"Відбій(?:\\s|$)|Дорозвідка|Запусти радар|"
+                         r"Відбій(?:\s|$)|Дорозвідка|Запусти радар|"
                          r"Небезпечна ділянка дороги|мешканц.*заклика",
                          s, re.I):
                 continue
@@ -96,13 +96,40 @@ def reserve_report(posts, checked_at, reason=None):
                 kept.append(s)
         return " ".join(kept).strip()
 
+    def clean_reserve_public(text, *, service=False):
+        # The reserve is a safety net: it may never publish raw Telegram feed
+        # chatter. Split real sentences and discard alert/navigation boilerplate.
+        import re
+        kept = []
+        for sentence in re.split(r"(?<=[.!?])\s+", text or ""):
+            s = sentence.strip()
+            if not s:
+                continue
+            s = re.sub(r"^Шановні\s+(?:споживачі|мешканці)(?:!|\.|,)?\s*", "", s, flags=re.I)
+            if not s:
+                continue
+            if re.search(
+                r"Наразі групи|Повітряна тривога|ЗАПУСТИТИ|Загроза балістики|"
+                r"Працює ППО|до відбою|Відбій(?:\s|$)|Дорозвідка|Запусти радар|"
+                r"Небезпечна ділянка дороги|мешканц.*заклика",
+                s, re.I):
+                continue
+            if service and not any(term.casefold() in s.casefold() for term in (
+                "відключ", "графік", "світл", "електро", "дтек", "цек",
+                "нек", "укренерго", "енерг", "живлен"
+            )):
+                continue
+            if s not in kept:
+                kept.append(s)
+        return " ".join(kept).strip()
+
     sections = {
-        "1.1": clean_reserve_service("\\n".join(overview_parts)) or empty,
-        "1.2": built.get("1.2") or empty,
-        "2.1": built.get("2.1") or empty,
-        "2.2": built.get("2.2") or empty,
-        "2.3": built.get("2.3") or empty,
-        "3.1": built.get("3.1") or empty,
+        "1.1": clean_reserve_service("\n".join(overview_parts)) or empty,
+        "1.2": clean_reserve_public(built.get("1.2")) or empty,
+        "2.1": clean_reserve_public(built.get("2.1")) or empty,
+        "2.2": clean_reserve_public(built.get("2.2")) or empty,
+        "2.3": clean_reserve_public(built.get("2.3")) or empty,
+        "3.1": clean_reserve_public(built.get("3.1")) or empty,
     }
 
     lines = [
