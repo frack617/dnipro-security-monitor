@@ -67,8 +67,26 @@ def reserve_report(posts, checked_at, reason=None):
                     "загин", "поран", "постражд", "пошкодж", "пожеж")
     overview_parts = [p.strip() for p in overview.split("\\n") if p.strip()
                       and not any(term in p.casefold() for term in attack_terms)]
+    def clean_reserve_service(text):
+        # Reserve output must never expose raw alert/feed chatter or source
+        # salutations. Keep only operational service sentences.
+        import re
+        kept = []
+        for sentence in re.split(r"(?<=[.!?])\\s+", text or ""):
+            s = sentence.strip()
+            if not s:
+                continue
+            if re.search(r"Шановні\\s+(?:споживачі|мешканці)|"
+                         r"Наразі групи|Повітряна тривога|ЗАПУСТИТИ|"
+                         r"Загроза балістики|Працює ППО|до відбою|"
+                         r"Відбій(?:\\s|$)|Дорозвідка|Запусти радар",
+                         s, re.I):
+                continue
+            kept.append(s)
+        return " ".join(kept).strip()
+
     sections = {
-        "1.1": "\\n".join(overview_parts) or empty,
+        "1.1": clean_reserve_service("\\n".join(overview_parts)) or empty,
         "1.2": built.get("1.2") or empty,
         "2.1": built.get("2.1") or empty,
         "2.2": built.get("2.2") or empty,
