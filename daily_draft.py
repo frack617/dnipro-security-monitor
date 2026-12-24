@@ -98,10 +98,17 @@ def reserve_report(posts, checked_at, reason=None):
 
     def clean_reserve_public(text, *, service=False):
         # The reserve is a safety net: it may never publish raw Telegram feed
-        # chatter. Split real sentences and discard alert/navigation boilerplate.
+        # chatter. Split both source lines and sentences so copied feed blocks
+        # cannot carry alert/navigation text into output.
         import re
         kept = []
-        for sentence in re.split(r"(?<=[.!?])\s+", text or ""):
+        chunks = []
+        for line in (text or "").splitlines():
+            line = line.strip()
+            if not line:
+                continue
+            chunks.extend(re.split(r"(?<=[.!?])\s+", line))
+        for sentence in chunks:
             s = sentence.strip()
             if not s:
                 continue
@@ -111,7 +118,8 @@ def reserve_report(posts, checked_at, reason=None):
             if re.search(
                 r"Наразі групи|Повітряна тривога|ЗАПУСТИТИ|Загроза балістики|"
                 r"Працює ППО|до відбою|Відбій(?:\s|$)|Дорозвідка|Запусти радар|"
-                r"Небезпечна ділянка дороги|мешканц.*заклика",
+                r"Небезпечна ділянка дороги|мешканц.*заклика|"
+                r"Дніпро\s+ОВА|Дніпропетровщина\s+\d{1,2}\s+\w+\s+\d{1,2}:\d{2}",
                 s, re.I):
                 continue
             if service and not any(term.casefold() in s.casefold() for term in (
@@ -162,6 +170,23 @@ def reserve_report(posts, checked_at, reason=None):
         "3.1. Транспорт, перекриття доріг",
         sections["3.1"],
     ]
+    # Final reserve firewall: no alert/navigation/source-address fragments may
+    # survive into the public artifact even if an upstream formatter returned
+    # a mixed source block.
+    import re
+    report = "\n".join(lines).strip()
+    report = re.sub(
+        r"(?mi)^.*(?:Наразі групи|Повітряна тривога|ЗАПУСТИТИ|Загроза балістики|"
+        r"Працює ППО|до відбою|Запусти радар|Небезпечна ділянка дороги|"
+        r"мешканц.*заклика).*$\n?",
+        "",
+        report,
+    )
+    report = re.sub(r"(?mi)^Шановні (?:споживачі|мешканці)!?\s*", "", report)
+    report = re.sub(r"\n{3,}", "\n\n", report).strip()
+    for required in ("1.1.", "1.2.", "2.1.", "2.2.", "2.3.", "3.1."):
+        if not re.search(rf"(?m)^{re.escape(required)}\s", report):
+            raise RuntimeError("reserve_report lost required section " + required)
     # Internal validation state belongs in report_generation_status.json, not
     # in the reader-facing bulletin.
-    return "\n".join(lines).strip()
+    return report
