@@ -55,7 +55,7 @@ def public_utilities(registry):
     schedules = []
     result = []
     for rec in registry.get('records', []):
-        if rec['section'] != '1.4' or not rec.get('display'):
+        if rec['section'] != '1.1' or not rec.get('display'):
             continue
         raw = rec['source_text']
         published=datetime.fromisoformat(rec['published_at']).astimezone(KYIV)
