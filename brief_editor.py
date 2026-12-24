@@ -81,14 +81,14 @@ def overview(registry):
         r for r in registry.get('records', [])
         if r.get('display')
         and r.get('state') not in {'excluded', 'review', 'mirror'}
-        and r.get('section') in {'1.2', '1.4'}
+        and r.get('section') == '1.1'
     ]
 
     # 1.1 is not a summary of 1.2. It contains only current practical
     # transport/service/weather facts useful to people in the region.
     attack_re = re.compile(
-        r'обстріл|атакw*|ударw*|влучw*|бпла|безпілотник|шахед|'
-        r'загинw*|поранw*|постраждалw*|пошкоджw*|зруйнw*|пожежw*',
+        r'обстріл|атак\w*|удар\w*|влуч\w*|бпла|безпілотник|шахед|'
+        r'загин\w*|поран\w*|постраждал\w*|пошкодж\w*|зруйн\w*|пожеж\w*',
         re.I,
     )
     practical = []
@@ -97,7 +97,7 @@ def overview(registry):
         text = tidy(record.get('display') or record.get('source_text', ''), record.get('published_at'))
         if not text or attack_re.search(text):
             continue
-        normalized = re.sub(r'W+', ' ', text.casefold()).strip()
+        normalized = re.sub(r'\W+', ' ', text.casefold()).strip()
         if normalized in seen:
             continue
         seen.add(normalized)
