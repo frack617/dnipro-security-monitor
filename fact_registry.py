@@ -283,7 +283,7 @@ def regional_segments(posts, audit):
                            source_scope_context=locality(post['text'].splitlines()[0]) if region_header else None,
                            source_section='2.1' if attack_context else None)
             elif piece.strip():
-                audit.append(make_record(post, '1.4', piece.strip(), state='excluded', reason='outside_or_uncertain_region_block'))
+                audit.append(make_record(post, '1.1', piece.strip(), state='excluded', reason='outside_or_uncertain_region_block'))
 
 
 def compile_registry(posts, statuses, checked_at):
@@ -348,7 +348,7 @@ def compile_registry(posts, statuses, checked_at):
         if post.get('security_operation_text'):
             section = '2.2'
         if section == '2.1' and temporary_power_schedule(post):
-            section = '1.4'
+            section = '1.1'
         if not section and REGIONAL.search(post['text']) and re.search(r'\bВже \d+ поранених через ворожий удар|До \d+ зросла кількість (?:загиблих|поранених)|кількість загиблих.{0,90}зросла до \d+',post['text'],re.I):
             section = '2.1'
         if not section:
@@ -563,7 +563,7 @@ def compile_registry(posts, statuses, checked_at):
     if re.search(r'знеструмлен|відключен|електроенергі', utility, re.I):
         pass  # General preparedness advice is outside this evidence synopsis.
     if re.search(r'туман|видиміст', utility, re.I) and not sections['1.2']:
-        sections['1.4'].append('Під час виїздів врахувати можливе збільшення часу в дорозі через погіршення видимості.')
+        sections['1.1'].append('Під час виїздів врахувати можливе збільшення часу в дорозі через погіршення видимості.')
     missing = [name for name, value in statuses.items() if not value.get('ok')]
     coverage_unproven = not statuses or any(not s.get('coverage_complete') for s in statuses.values())
     registry = {'version': 1, 'window': {'start': start.isoformat(), 'end': end.isoformat()},
