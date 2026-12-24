@@ -628,11 +628,11 @@ def repair_actions(error):
             instructions.append("Подай кожен пункт рівно один раз, зі змістом; "
                 "без попереднього порожнього переліку або змісту.")
         elif problem == "current-day weather moved before report cutoff":
-            instructions.append("Попередження стосується дня після 08:00. У 3.1 "
+            instructions.append("Попередження стосується дня після 08:00. У 1.1 "
                 "напиши «На [дату] прогнозуються...» з датою з джерела; "
                 "вилучи помилкове «до кінця звітного періоду».")
         elif problem == "current transport restrictions shifted into completed past":
-            instructions.append("У 1.2 збережи чинний статус оголошених на сьогодні "
+            instructions.append("У 3.1 збережи чинний статус оголошених на сьогодні "
                 "обмежень: «рух призупинено», «автобуси працюють», «зупинку перенесено». "
                 "Не подавай їх як завершені без повідомлення про скасування.")
         elif problem == "casualty total not explicitly supported by source":
