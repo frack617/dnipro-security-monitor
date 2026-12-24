@@ -44,7 +44,7 @@ def reserve_report(posts, checked_at, reason=None):
     end = checked_at.astimezone(KYIV).replace(hour=8, minute=0, second=0, microsecond=0)
     start = end - timedelta(days=1)
     report_posts = c.report_window_posts(posts, checked_at)
-    groups = {key: [] for key in ("1.2", "1.3", "1.4", "2.1", "2.2", "2.3", "2.4")}
+    groups = {key: [] for key in ("1.1", "1.2", "2.1", "2.2", "2.3", "3.1")}
 
     for post in sorted(report_posts, key=lambda item: item.get("published_at", "")):
         try:
@@ -62,17 +62,17 @@ def reserve_report(posts, checked_at, reason=None):
 
     # Reserve output follows the same public rule: 1.1 contains only
     # practical service facts, never attack recaps or casualties.
-    overview = built.get("1.4") or empty
+    overview = built.get("1.1") or empty
     attack_terms = ("обстріл", "атак", "удар", "влуч", "бпла", "безпілотник",
                     "загин", "поран", "постражд", "пошкодж", "пожеж")
     overview_parts = [p.strip() for p in overview.split("\\n") if p.strip()
                       and not any(term in p.casefold() for term in attack_terms)]
     sections = {
         "1.1": "\\n".join(overview_parts) or empty,
-        "1.2": built.get("1.3") or empty,
+        "1.2": built.get("3.1") or empty,
         "2.1": built.get("2.1") or empty,
-        "2.2": " ".join(x for x in (built.get("2.2") or "", built.get("2.3") or "") if x) or empty,
-        "2.3": built.get("2.4") or empty,
+        "2.2": built.get("2.2") or empty,
+        "2.3": built.get("2.3") or empty,
         "3.1": built.get("1.2") or empty,
     }
 
