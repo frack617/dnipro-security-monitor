@@ -25,12 +25,12 @@ class TransportRecoveryTests(unittest.TestCase):
                     validate_report(raw,'19.10.2026',posts=FIXTURE['posts'])
                 recovered=recover_transport_section(raw,FIXTURE['posts'])
                 validate_report(recovered,'19.10.2026',posts=FIXTURE['posts'])
-                for section in ('1.1','1.3','1.4','2.1','2.2','2.3','2.4'):
+                for section in ('1.1','1.2','2.1','2.2','2.3','3.1'):
                     self.assertEqual(report_section(raw,section),report_section(recovered,section))
 
     def test_current_notices_keep_full_route_and_remove_link_captions(self):
         raw=FIXTURE['debug']['attempts'][1]['validated_text']
-        body=report_section(recover_transport_section(raw,FIXTURE['posts']),'1.2')
+        body=report_section(recover_transport_section(raw,FIXTURE['posts']),'3.1')
         for fact in ('№6К','№9К','№23','Королеви Єлизавети II','№6',
                      'ж/м Придніпровський','ж/м Сонячний','Центральний міст',
                      'Січеславська Набережна','пл. Соборна','№18','№134'):
@@ -58,7 +58,7 @@ class TransportRecoveryTests(unittest.TestCase):
         bad=report('Атак немає.').replace(
             '1.2. У перевірених джерелах повідомлень за звітний період не виявлено.',
             '1.2. Через ремонт колії на Соборному мосту тролейбус №77 та автобус №218 курсують через Південний міст.')
-        body=report_section(recover_transport_section(bad,posts),'1.2')
+        body=report_section(recover_transport_section(bad,posts),'3.1')
         self.assertIn('№ 42',body);self.assertIn('площу Миру',body)
         self.assertNotIn('№9К',body)
 
