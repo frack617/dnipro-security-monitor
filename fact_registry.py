@@ -152,6 +152,11 @@ def merge_mirrors(records, diagnostics):
 
 def service_display(post, end):
     raw = post.get('text', '')
+    # Secondary channels may clarify an already-established event, but they
+    # must not inject raw local-news/service/road prose into the general
+    # overview. Primary operator notices are handled below.
+    if post.get('source_tier') == 'secondary':
+        return None
     from operational_notices import service_notice
     asserted = service_notice(post)
     if asserted:
@@ -738,6 +743,27 @@ def render_registry(registry):
         previous_report,
     )
     filtered_attack = [p for p, section in filtered_pairs if section == '2.1']
+    # Remove exact/redundant fragments inside the same report. A short update
+    # such as "Загинула жінка." is already covered by the fuller incident
+    # paragraph and must not become a second public event.
+    def dedupe_attack(paragraphs):
+        out = []
+        norms = []
+        for p in paragraphs:
+            n = normalized(p)
+            if not n or n in norms:
+                continue
+            if any(n in existing or existing in n for existing in norms):
+                # Keep the fuller factual paragraph; discard only strict
+                # substring duplicates, never different episodes.
+                if any(n in existing for existing in norms):
+                    continue
+                out = [old for old in out if normalized(old) not in n]
+                norms = [old for old in norms if old not in n]
+            out.append(p)
+            norms.append(n)
+        return out
+    filtered_attack = dedupe_attack(filtered_attack)
     filtered_security = [p for p, section in filtered_pairs if section == '2.2']
     public = {'1.1': general,
               '1.2': [tidy(t) for t in sections['1.2']] or [EMPTY],
