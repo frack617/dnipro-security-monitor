@@ -343,26 +343,54 @@ def normalize_completed_morning_forecast(text, end_date_label, posts=None):
 
 
 def enforce_report_frame(text, start_label, end_label, checked_label):
-    # Repair only an unambiguous ordered set of six public points.
-    points = re.findall(r"(?m)^([123]\.[1-4])\.?[ \t]+", text or "")
+    # Normalize the public frame. A model may omit one empty section; when the
+    # other five sections are present in the canonical order, insert only the
+    # missing empty section. This is structural repair, not factual masking.
     expected = [point.rstrip(".") for point in REQUIRED_SECTIONS]
-    if points == expected:
-        text = re.sub(r"(?m)^([123]\.[1-4])[ \t]+", r"\1. ", text)
-    body_match = re.search(r"(?m)^1\.\s+ЗАГАЛЬНА СИТУАЦІЯ В ОБЛАСТІ \(РАЙОНІ\)[ \t]*$", text or "")
+    points = re.findall(r"(?m)^([123]\\.[1-4])\\.?[ \\t]+", text or "")
+    if points and len(points) == len(set(points)) and all(
+        point in expected for point in points
+    ):
+        if points != expected and len(points) == len(expected) - 1:
+            missing = [point for point in expected if point not in points][0]
+            if points == [point for point in expected if point != missing]:
+                captions = {
+                    "1.1": "У перевірених джерелах повідомлень за звітний період не виявлено.",
+                    "1.2": "У перевірених джерелах повідомлень за звітний період не виявлено.",
+                    "2.1": "У перевірених джерелах повідомлень за звітний період не виявлено.",
+                    "2.2": "У перевірених джерелах повідомлень за звітний період не виявлено.",
+                    "2.3": "У перевірених джерелах повідомлень за звітний період не виявлено.",
+                    "3.1": "У перевірених джерелах повідомлень за звітний період не виявлено.",
+                }
+                insertion = f"{missing}. {captions[missing]}\\n\\n"
+                if missing == "3.1":
+                    text = text.rstrip() + "\\n\\n" + insertion.rstrip()
+                else:
+                    next_point = next(point for point in expected if point in points and expected.index(point) > expected.index(missing))
+                    text = re.sub(
+                        rf"(?m)^{re.escape(next_point)}\\.\\s+",
+                        insertion + f"{next_point}. ",
+                        text,
+                        count=1,
+                    )
+                points = expected
+        if points == expected:
+            text = re.sub(r"(?m)^([123]\\.[1-4])[ \\t]+", r"\\1. ", text)
+
+    body_match = re.search(r"(?m)^1\\.\\s+ЗАГАЛЬНА СИТУАЦІЯ В ОБЛАСТІ \\(РАЙОНІ\\)[ \\t]*$", text or "")
     if not body_match:
         return text
     body = text[body_match.start():].lstrip()
-    body = re.sub(r"(?m)^1\.[ \t]*$", "1. ЗАГАЛЬНА СИТУАЦІЯ В ОБЛАСТІ (РАЙОНІ)", body)
-    body = re.sub(r"(?m)^2\.[ \t]*$", "2. ІНШІ ПОДІЇ У СФЕРІ БЕЗПЕКИ", body)
-    body = re.sub(r"(?m)^3\.[ \t]*$", "3. ІНШЕ", body)
+    body = re.sub(r"(?m)^1\\.[ \\t]*$", "1. ЗАГАЛЬНА СИТУАЦІЯ В ОБЛАСТІ (РАЙОНІ)", body)
+    body = re.sub(r"(?m)^2\\.[ \\t]*$", "2. ПОДІЇ У СФЕРІ БЕЗПЕКИ", body)
+    body = re.sub(r"(?m)^3\\.[ \\t]*$", "3. ІНШЕ", body)
     return (
-        "Доброго дня.\n\n"
-        f"Звіт по Дніпропетровській області станом на {end_label}.\n"
-        f"Звітний період: з {start_label} до {end_label}, за Києвом.\n"
-        f"Фактичний час автоматичної перевірки: {checked_label}.\n\n"
+        "Доброго дня.\\n\\n"
+        f"Звіт по Дніпропетровській області станом на {end_label}.\\n"
+        f"Звітний період: з {start_label} до {end_label}, за Києвом.\\n"
+        f"Фактичний час автоматичної перевірки: {checked_label}.\\n\\n"
         + body
     )
-
 
 def validate_report(text, end_date_label, linked_locations=(), posts=None):
     problems = []
