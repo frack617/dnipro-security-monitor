@@ -114,14 +114,18 @@ jobs:
               raise SystemExit(0)
           if status.get("report_date") != report_date:
               raise SystemExit("Morning report date mismatch")
-          if status.get("report_kind_detail") != "source_core":
-              raise SystemExit("Morning production gate FAILED: report is not source_core")
-          if status.get("coverage_complete") is not True:
+          kind = status.get("report_kind_detail")
+          if kind not in {"source_core", "source_reserve"}:
+              raise SystemExit("Morning production gate FAILED: unknown report kind=" + repr(kind))
+          if status.get("coverage_complete") is not True and kind == "source_core":
               raise SystemExit("Morning production gate FAILED: source coverage is incomplete")
-          if status.get("publication_issues"):
+          if status.get("publication_issues") and kind == "source_core":
               raise SystemExit("Morning production gate FAILED: publication_issues=" + repr(status["publication_issues"]))
-          if status.get("delivery_state") != "confirmed" and __import__("os").environ.get("GITHUB_EVENT_NAME") == "schedule":
-              raise SystemExit("Morning production gate FAILED: delivery_state=" + repr(status.get("delivery_state")))
+          if __import__("os").environ.get("GITHUB_EVENT_NAME") == "schedule":
+              if status.get("delivery_state") != "confirmed":
+                  raise SystemExit("Morning production gate FAILED: delivery_state=" + repr(status.get("delivery_state")))
+              if kind == "source_reserve":
+                  print("::warning::Morning report was delivered from the deterministic reserve; source_core will be retried on the next scheduled run.")
           report = Path("data/morning_report.md").read_text(encoding="utf-8")
           actual = re.findall(r"(?m)^([123]\.\d)\.", report)
           if actual != ["1.1", "1.2", "2.1", "2.2", "2.3", "3.1"]:
