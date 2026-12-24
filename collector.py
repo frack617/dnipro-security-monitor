@@ -26,7 +26,6 @@ LOOKBACK_HOURS = int(os.getenv("LOOKBACK_HOURS", "72"))
 KEEP_HOURS = int(os.getenv("KEEP_HOURS", "72"))
 MAX_PAGES = int(os.getenv("MAX_PAGES", "12"))
 PARSER_VERSION = 2
-# Canonical six-section migration smoke run marker.
 KYIV = ZoneInfo("Europe/Kyiv")
 
 SECONDARY_CHANNELS = {
