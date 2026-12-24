@@ -23,7 +23,6 @@
     "borys_filatovv/3981",
     "borys_filatovv/3983",
     "borys_filatovv/3984",
-    "dnipropetrovskaODA/34185",
     "dnipropetrovskaODA/34188",
     "dnipropetrovskaODA/34189",
     "dnipropetrovskaODA/34191",
@@ -50,7 +49,7 @@
     "huevuy_nmsk/112274"
   ],
   "last_daily_report": "2026-12-24",
-  "last_alert_scan_at": "2026-12-24T14:43:42.909153+00:00",
+  "last_alert_scan_at": "2026-12-24T15:06:14.119465+00:00",
   "pending_alert_keys": [],
   "last_daily_delivery": {
     "date": "2026-12-24",
