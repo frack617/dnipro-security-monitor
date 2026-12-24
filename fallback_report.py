@@ -232,7 +232,7 @@ def source_weather_normalization(report, posts, end_date_label):
     if not text:
         return report
     result = re.sub(r"(?ms)^1\.4\.\s+.*?(?=^2\.\s+Події:)",
-                    lambda _: "1.4. " + text + "\n\n", report)
+                    lambda _: "1.1. " + text + "\n\n", report)
     if result != report:
         print("Source-based weather validity normalization applied: section 1.1")
     return result
@@ -332,7 +332,7 @@ def build_brief_sections(groups, end_date):
     if groups.get('2.1'):
         result['2.1'] = brief_attacks(groups['2.1'])
     if groups.get('1.1'):
-        result['1.4'] = '\n\n'.join(unique_texts(brief_service(p, end_date) for p in groups['1.1']))
+        result['1.1'] = '\n\n'.join(unique_texts(brief_service(p, end_date) for p in groups['1.1']))
     return result
 
 
