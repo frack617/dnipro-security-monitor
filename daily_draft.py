@@ -68,21 +68,32 @@ def reserve_report(posts, checked_at, reason=None):
     overview_parts = [p.strip() for p in overview.split("\\n") if p.strip()
                       and not any(term in p.casefold() for term in attack_terms)]
     def clean_reserve_service(text):
-        # Reserve output must never expose raw alert/feed chatter or source
-        # salutations. Keep only operational service sentences.
+        # Reserve output must never expose raw alert/feed chatter, secondary
+        # local-news prose, or source salutations. Keep only power/service facts.
         import re
         kept = []
+        service_terms = (
+            "відключ", "графік", "світл", "електро", "ДТЕК", "ЦЕК",
+            "НЕК", "укренерго", "енерг", "живлен"
+        )
         for sentence in re.split(r"(?<=[.!?])\\s+", text or ""):
             s = sentence.strip()
             if not s:
                 continue
-            if re.search(r"Шановні\\s+(?:споживачі|мешканці)|"
-                         r"Наразі групи|Повітряна тривога|ЗАПУСТИТИ|"
+            s = re.sub(r"^Шановні\\s+(?:споживачі|мешканці)(?:!|\\.|,)?\\s*",
+                       "", s, flags=re.I)
+            if not s:
+                continue
+            if re.search(r"Наразі групи|Повітряна тривога|ЗАПУСТИТИ|"
                          r"Загроза балістики|Працює ППО|до відбою|"
-                         r"Відбій(?:\\s|$)|Дорозвідка|Запусти радар",
+                         r"Відбій(?:\\s|$)|Дорозвідка|Запусти радар|"
+                         r"Небезпечна ділянка дороги|мешканц.*заклика",
                          s, re.I):
                 continue
-            kept.append(s)
+            if not any(term.casefold() in s.casefold() for term in service_terms):
+                continue
+            if s not in kept:
+                kept.append(s)
         return " ".join(kept).strip()
 
     sections = {
