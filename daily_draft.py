@@ -73,7 +73,7 @@ def reserve_report(posts, checked_at, reason=None):
         "2.1": built.get("2.1") or empty,
         "2.2": built.get("2.2") or empty,
         "2.3": built.get("2.3") or empty,
-        "3.1": built.get("1.2") or empty,
+        "3.1": built.get("3.1") or empty,
     }
 
     lines = [
