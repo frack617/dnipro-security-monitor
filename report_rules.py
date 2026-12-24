@@ -272,7 +272,7 @@ def transport_link_problems(report, posts):
     from transport_state import transport_routes as routes, restoration_problems, effective_transport_posts, transport_clauses
     body = report_section(report, "3.1")
     sources = [p.get("text", "") for p in effective_transport_posts(
-        [p for p in posts if p.get("category_hint") == "1.2"])]
+        [p for p in posts if p.get("category_hint") == "3.1"])]
 
     # Learn street/bridge names and route identifiers from the current sources.
     # Ambiguous 'через Центральний міст' is a path, not a causal assertion.
@@ -480,7 +480,7 @@ def source_problems(report, posts):
         after_clock = section21[match.end():match.end()+100]
         if match.group(1) not in explicit_clocks and re.search(r"атак|удар|обстріл|ворог", after_clock):
             problems.append("publication clock used as incident time: " + match.group(1))
-    services = normalize(" ".join(p.get("text", "") for p in posts if p.get("category_hint") == "1.4"))
+    services = normalize(" ".join(p.get("text", "") for p in posts if p.get("category_hint") == "1.1"))
     section14 = normalize(report_section(report, "1.1"))
     for label, pattern in (
         ("power restrictions", r"\bгпв\b|відключен\w*|обмеження електропостачання"),
