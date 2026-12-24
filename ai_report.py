@@ -497,9 +497,9 @@ def validate_report(text, end_date_label, linked_locations=(), posts=None):
         rf"\bзагалом\s+{re.escape(end_date_words)}\b", stripped, re.IGNORECASE
     ):
         problems.append("morning summary presented as full calendar day")
-    if section_31 and end_date_words:
+    if section_11 and end_date_words:
         morning_forecast = rf"(?:вночі|уночі|зранку|вранці)[^.]*{re.escape(end_date_words)}[^.]*\b(?:прогнозується|очікується|буде)\b"
-        if re.search(morning_forecast, section_31.group(1), re.IGNORECASE):
+        if re.search(morning_forecast, section_11.group(1), re.IGNORECASE):
             problems.append("completed morning forecast uses future tense")
         from datetime import timedelta
         previous = datetime.strptime(end_date_label, "%d.%m.%Y") - timedelta(days=1)
@@ -540,8 +540,8 @@ def validate_report(text, end_date_label, linked_locations=(), posts=None):
             and re.search(r"впродовж дня|упродовж дня|протягом дня", p.get("text", ""), re.I)
             and re.search(r"погод|дощ|гроз|туман", p.get("text", ""), re.I)
             for p in today_notices)
-        if day_weather and section_31:
-            for sentence in re.split(r"(?<=[.!?])\s+", section_31.group(1)):
+        if day_weather and section_11:
+            for sentence in re.split(r"(?<=[.!?])\s+", section_11.group(1)):
                 if (re.search(r"до кінця звітного періоду", sentence, re.I)
                     and re.search(r"погод|дощ|гроз|туман", sentence, re.I)):
                     problems.append("current-day weather moved before report cutoff")
@@ -556,7 +556,7 @@ def validate_report(text, end_date_label, linked_locations=(), posts=None):
             # Do not reject legitimate past tense after a later cancellation.
             # Matching every individual route/update requires deeper event linking.
             current_transport = False
-        section_12 = re.search(r"(?ms)^1\.2\.\s+(.*?)(?=^1\.3\.)", stripped)
+        section_12 = re.search(r"(?ms)^3\.1\.\s+(.*?)(?=\Z)", stripped)
         if current_transport and section_12:
             transport = section_12.group(1)
             if (re.search(r"призупинявся|працювали|була перенесена|перекривали", transport, re.I)
