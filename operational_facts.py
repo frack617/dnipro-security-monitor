@@ -431,10 +431,10 @@ def queue_power_schedule(post, details=False):
     that all oblast residents or all addresses belong to this operator.
     Unrecognised appended consequences decline this bounded formatter.
     """
-    if post.get('channel','').casefold()!='cek_info':return None
+    if post.get('channel','').casefold() not in {'cek_info'}:return None
     body=clean_lines(post.get('text',''))
     match=re.fullmatch(
-        r'Шановні споживачі! Повідомляємо, що за розпорядженням диспетчерського центру НЕК ["«]Укренерго["»], '
+        r'Шановні споживачі!?\s*Повідомляємо, що за розпорядженням диспетчерського центру НЕК ["«]Укренерго["»], '
         r'(\d{1,2}) ('+'|'.join(MONTHS)+r') з (\d{1,2}:\d{2}) до (\d{1,2}:\d{2}) '
         r'застосовуватимуться відключення наступних черг:\s*(.+?)\s*'
         r'Попереджаємо, що протягом доби, за розпорядженням НЕК ["«]Укренерго["»], графік може змінюватися[.!]?',body,re.I)
@@ -443,7 +443,7 @@ def queue_power_schedule(post, details=False):
         day_number,month,start_clock,end_clock,table=match.groups()
     else:
         updated=re.fullmatch(
-            r'Шановні споживачі! Повідомляємо про зміни у ГПВ з (\d{1,2}:\d{2}) до (\d{1,2}:\d{2}) на '
+            r'Шановні споживачі!?\s*Повідомляємо про зміни у ГПВ з (\d{1,2}:\d{2}) до (\d{1,2}:\d{2}) на '
             r'(\d{1,2}) ('+'|'.join(MONTHS)+r'), за розпорядженням диспетчерського центру НЕК ["«]Укренерго["»]\s*'
             r'(.+?)\s*Попереджаємо, що протягом доби, за розпорядженням НЕК ["«]Укренерго["»], графік може змінюватися[.!]?',body,re.I)
         if not updated:return None
