@@ -350,7 +350,7 @@ def casualty_location_problems(section, posts):
 
 def source_problems(report, posts):
     if any(len(re.findall(rf"(?m)^{re.escape(section)}\.\s", report)) > 1
-           for section in ("1.1", "1.2", "1.3", "1.4", "2.1", "2.2", "2.3", "2.4")):
+           for section in ("1.1", "1.2", "2.1", "2.2", "2.3", "3.1")):
         return ["duplicate report sections; factual checks require an unambiguous structure"]
     problems = []
     attacks = [p for p in posts if p.get("category_hint") == "2.1"]
@@ -481,7 +481,7 @@ def source_problems(report, posts):
         if match.group(1) not in explicit_clocks and re.search(r"атак|удар|обстріл|ворог", after_clock):
             problems.append("publication clock used as incident time: " + match.group(1))
     services = normalize(" ".join(p.get("text", "") for p in posts if p.get("category_hint") == "1.4"))
-    section14 = normalize(report_section(report, "1.4"))
+    section14 = normalize(report_section(report, "1.1"))
     for label, pattern in (
         ("power restrictions", r"\bгпв\b|відключен\w*|обмеження електропостачання"),
         ("weather warning", r"гроз\w*|штормов\w*|рівень небезпечності"),
@@ -525,9 +525,9 @@ EDITORIAL_RULES = """
 - не розподіляй типи зброї або наслідки між громадами, якщо джерело дає лише
   загальний перелік. Не вигадуй точні кількості пошкоджених будинків;
 - 1.1 — стислий регіональний огляд, без загальнодержавних політичних звернень;
-- у 1.4 збережи повідомлення про ГПВ та обмеження електропостачання, а також
-  погодні попередження. Завершені графіки описуй у минулому часі; опубліковані
-  до 08:00 попередження на поточний день подавай як чинні після 08:00;
+- у 1.1 збережи повідомлення про ГПВ, обмеження електропостачання та небезпечні
+  погодні умови, якщо вони мають практичне значення для безпеки. Завершені графіки
+  описуй у минулому часі; чинні попередження подавай як чинні;
 - наслідки удару й ліквідацію спричиненої ним пожежі об'єднуй у 2.1;
 - збережи структуру, але не повторюй шаблонну назву категорії після номера пункту.
 - анонс на поточний день, опублікований до 08:00, не перетворюй на завершену
