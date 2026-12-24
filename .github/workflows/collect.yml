@@ -10,6 +10,10 @@ on:
       - brief_policy.py
       - daily_draft.py
       - tests/test_current_pipeline.py
+      - report_contract.py
+      - source_claims.py
+      - event_brief.py
+      - .github/workflows/collect.yml
   workflow_dispatch:
     inputs:
       report_provider:
