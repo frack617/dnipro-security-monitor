@@ -191,10 +191,10 @@ def weather_text(post, end_date):
 def build_sections(groups, end_date):
     result = {}
     for section, posts in groups.items():
-        if section == "1.2":
+        if section == "3.1":
             texts = unique_texts(source_transport_notices(posts))
             result[section] = " Окремо: ".join(texts) if texts else EMPTY
-        elif section == "1.4":
+        elif section == "1.1":
             texts = unique_texts(weather_text(p, end_date) if WEATHER.search(p.get("text", ""))
                                 and not SERVICE.search(p.get("text", "")) else clean_event(p) for p in posts)
             result[section] = " ".join(texts) if texts else EMPTY
@@ -220,7 +220,7 @@ def build_sections(groups, end_date):
 
 
 def source_weather_normalization(report, posts, end_date_label):
-    services = [p for p in (posts or []) if p.get("category_hint") == "1.4"]
+    services = [p for p in (posts or []) if p.get("category_hint") == "1.1"]
     if len(services) != 1 or not WEATHER.search(services[0].get("text", "")) or SERVICE.search(services[0].get("text", "")):
         return report
     end = datetime.strptime(end_date_label, "%d.%m.%Y").date()
@@ -234,7 +234,7 @@ def source_weather_normalization(report, posts, end_date_label):
     result = re.sub(r"(?ms)^1\.4\.\s+.*?(?=^2\.\s+Події:)",
                     lambda _: "1.4. " + text + "\n\n", report)
     if result != report:
-        print("Source-based weather validity normalization applied: section 1.4")
+        print("Source-based weather validity normalization applied: section 1.1")
     return result
 
 
@@ -331,8 +331,8 @@ def build_brief_sections(groups, end_date):
         result['1.2'] = brief_transport(groups['1.2'])
     if groups.get('2.1'):
         result['2.1'] = brief_attacks(groups['2.1'])
-    if groups.get('1.4'):
-        result['1.4'] = '\n\n'.join(unique_texts(brief_service(p, end_date) for p in groups['1.4']))
+    if groups.get('1.1'):
+        result['1.4'] = '\n\n'.join(unique_texts(brief_service(p, end_date) for p in groups['1.1']))
     return result
 
 
