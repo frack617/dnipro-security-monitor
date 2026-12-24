@@ -6,7 +6,6 @@
     "DniproCityOfficial/17977",
     "DniproCityOfficial/17992",
     "DniproCityOfficial/18008",
-    "adm_dp/47554",
     "adm_dp/47556",
     "adm_dp/47557",
     "adm_dp/47565",
@@ -45,7 +44,7 @@
     "huevuy_nmsk/112274"
   ],
   "last_daily_report": "2026-12-24",
-  "last_alert_scan_at": "2026-12-24T20:04:42.274422+00:00",
+  "last_alert_scan_at": "2026-12-24T20:34:43.379135+00:00",
   "pending_alert_keys": [],
   "last_daily_delivery": {
     "date": "2026-12-24",
@@ -55,5 +54,5 @@
     "confirmed_at": "2026-12-24T06:18:49.579819+00:00"
   },
   "daily_report_block_notice": "2026-10-26",
-  "morning_reserve_retry_count": 4
+  "morning_reserve_retry_count": 5
 }
