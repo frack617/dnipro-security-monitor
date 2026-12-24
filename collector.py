@@ -875,32 +875,35 @@ def process_morning_report(posts, statuses, checked_at):
     report_date = end_local.date().isoformat()
     send_enabled = os.getenv("SEND_MORNING_REPORT", "true").lower() in {"1", "true", "yes"}
     reserve_retry = False
-    if state.get("last_daily_report") == report_date and not force_report:
-        # A reserve report is not the final morning bulletin. If an earlier run
-        # delivered a reserve because generation failed, a later scheduled run
-        # must be allowed to regenerate from the now-fresh source set. Do not
-        # resend the same reserve text repeatedly.
-        try:
-            previous_status = json.loads((DATA_DIR / "report_generation_status.json").read_text(encoding="utf-8"))
-        except (OSError, ValueError):
-            previous_status = {}
-        if previous_status.get("report_date") == report_date and previous_status.get("report_kind_detail") == "source_reserve":
-            previous_hash = previous_status.get("report_sha256")
-            last_hash = state.get("last_daily_delivery", {}).get("report_sha256")
-            if previous_hash and previous_hash == last_hash:
-                retry_count = int(state.get("morning_reserve_retry_count", 0) or 0) + 1
-                state["morning_reserve_retry_count"] = retry_count
-                save_alert_state(state)
-                reserve_retry = True
-                print("Previous morning delivery was reserve; retrying source_core generation on this scheduled run")
-            else:
-                return
-        else:
-            return
+    try:
+        previous_status = json.loads((DATA_DIR / "report_generation_status.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        previous_status = {}
 
-    # A stale pending payload belongs to the already-confirmed reserve. It must
-    # not block the source_core retry. For a genuinely partial delivery, resume
-    # it before starting a new generation.
+    # A confirmed reserve is never terminal. Retry source_core even if the
+    # delivery state was written by an earlier run and the current state file
+    # no longer has last_daily_report set. Match the reserve hash against either
+    # the confirmed delivery receipt or the stale pending payload.
+    if (not force_report
+            and previous_status.get("report_date") == report_date
+            and previous_status.get("report_kind_detail") == "source_reserve"
+            and previous_status.get("delivery_state") == "confirmed"):
+        previous_hash = previous_status.get("report_sha256")
+        last_hash = state.get("last_daily_delivery", {}).get("report_sha256")
+        pending_hash = state.get("pending_daily_report", {}).get("report_sha256")
+        if previous_hash and previous_hash in {last_hash, pending_hash}:
+            retry_count = int(state.get("morning_reserve_retry_count", 0) or 0) + 1
+            state["morning_reserve_retry_count"] = retry_count
+            save_alert_state(state)
+            reserve_retry = True
+            print("Confirmed reserve detected; retrying source_core generation without resending the reserve")
+
+    if state.get("last_daily_report") == report_date and not force_report and not reserve_retry:
+        # A normal already-delivered source_core report is terminal for this date.
+        return
+
+    # A genuinely partial delivery must be resumed before starting a new
+    # generation. A confirmed reserve pending payload is deliberately bypassed.
     pending = state.get("pending_daily_report", {})
     if pending.get("date") == report_date and pending.get("text") and not force_report and not reserve_retry:
         if send_enabled:
