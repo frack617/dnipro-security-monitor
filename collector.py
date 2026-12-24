@@ -659,12 +659,12 @@ def classify_post(post):
     if contains_any(text, ATTACK_TERMS):
         return "2.1"
     if contains_any(text, BLAST_WORK_TERMS):
-        return None
+        return "1.2"
     from transport_state import restored_routes
     if contains_any(text, ROAD_TERMS) or has_stopped_route(text) or restored_routes(text):
-        return "1.2"
+        return "3.1"
     if contains_any(text, SERVICE_TERMS) or is_power_queue_change(post):
-        return "1.4"
+        return "1.1"
     return None
 
 
@@ -700,7 +700,7 @@ def practical_note(section, posts):
     if not posts:
         return ""
     combined_text = " ".join(post.get("text", "").lower() for post in posts)
-    if section == "1.4":
+    if section == "1.1":
         practical = []
         if contains_any(combined_text, ("туман", "видимість", "ожелед")):
             practical.append(
@@ -755,7 +755,7 @@ def section_with_note(section, posts):
 
 
 def build_morning_report(posts, statuses, checked_at, *, brief=False):
-    from fallback_report import build_sections
+    from fallback_report import build_sections, build_brief_sections
     start_local, end_local, start_utc, end_utc = completed_report_window(checked_at)
     report_posts = report_window_posts(posts, checked_at)
     groups = {key: [] for key in ("1.1", "1.2", "2.1", "2.2", "2.3", "3.1")}
@@ -763,7 +763,6 @@ def build_morning_report(posts, statuses, checked_at, *, brief=False):
         category = classify_post(post)
         if category and not is_historical_context(post, start_local):
             groups[category].append(post)
-
     failed = [f"@{channel}" for channel, state in statuses.items()
               if not state.get("ok") and state.get("required_for_report", True)]
     if groups["2.1"]:
@@ -774,29 +773,22 @@ def build_morning_report(posts, statuses, checked_at, *, brief=False):
         general += f" Обмеження перевірки: не отримано актуальні дані з {len(failed)} джерел."
     from report_preparation import prepare_evidence
     groups = {key: prepare_evidence(items) for key, items in groups.items()}
-    from fallback_report import build_brief_sections
     sections = (build_brief_sections if brief else build_sections)(groups, end_local.date())
-
     return (
         "Доброго дня.\n\n"
         f"Звіт по Дніпропетровській області станом на 08:00 {end_local.strftime('%d.%m.%Y')}.\n"
-        f"Звітний період: з 08:00 {start_local.strftime('%d.%m.%Y')} до 08:00 "
-        f"{end_local.strftime('%d.%m.%Y')}, за Києвом.\n"
+        f"Звітний період: з 08:00 {start_local.strftime('%d.%m.%Y')} до 08:00 {end_local.strftime('%d.%m.%Y')}, за Києвом.\n"
         f"Фактичний час автоматичної перевірки: {checked_at.astimezone(KYIV).strftime('%H:%M %d.%m.%Y')}.\n\n"
-        "1. Загальна ситуація в області:\n"
-        f"1.1. {general}\n{'' if brief else practical_note('1.1', report_posts)}\n\n"
-        f"1.2. {sections['1.2']}\n\n"
-        f"1.3. {sections['1.3']}\n\n"
-        f"1.4. {sections['1.4']}\n\n"
-        "2. Події:\n"
-        f"2.1. {sections['2.1']}\n\n"
-        f"2.2. {sections['2.2']}\n\n"
-        f"2.3. {sections['2.3']}\n\n"
-        f"2.4. {sections['2.4']}\n\n"
-        "Примітка: це автоматичний огляд офіційних Telegram-джерел станом на вказаний час. "
-        "Для негайних дій слід стежити за офіційними сповіщеннями про повітряну тривогу."
+        "1. ЗАГАЛЬНА СИТУАЦІЯ В ОБЛАСТІ (РАЙОНІ)\n\n"
+        f"1.1. {general}\n\n"
+        f"1.2. Сповіщення про проведення військових тренувань, навчань чи вибухонебезпечних робіт\n{sections['1.2']}\n\n"
+        "2. ПОДІЇ У СФЕРІ БЕЗПЕКИ\n\n"
+        f"2.1. Обстріли, ракетні атаки та атаки БпЛА\n{sections['2.1']}\n\n"
+        f"2.2. Незаконне поводження зі зброєю та вибухівкою / Резонансні правоохоронні операції\n{sections['2.2']}\n\n"
+        f"2.3. Виявлення вибухонебезпечних предметів (ВНП)\n{sections['2.3']}\n\n"
+        "3. ІНШЕ\n\n"
+        f"3.1. Транспорт, перекриття доріг\n{sections['3.1']}"
     )
-
 
 def send_long_bot_message(text, limit=3900, start_part=0, part_callback=None):
     paragraphs = text.split("\n\n")
