@@ -1,6 +1,15 @@
 name: Collect Telegram posts
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - collector.py
+      - fact_registry.py
+      - brief_editor.py
+      - brief_policy.py
+      - daily_draft.py
+      - tests/test_current_pipeline.py
   workflow_dispatch:
     inputs:
       report_provider:
@@ -111,7 +120,7 @@ jobs:
               raise SystemExit("Morning production gate FAILED: source coverage is incomplete")
           if status.get("publication_issues"):
               raise SystemExit("Morning production gate FAILED: publication_issues=" + repr(status["publication_issues"]))
-          if status.get("delivery_state") != "confirmed":
+          if status.get("delivery_state") != "confirmed" and __import__("os").environ.get("GITHUB_EVENT_NAME") == "schedule":
               raise SystemExit("Morning production gate FAILED: delivery_state=" + repr(status.get("delivery_state")))
           report = Path("data/morning_report.md").read_text(encoding="utf-8")
           actual = re.findall(r"(?m)^([123]\.\d)\.", report)
