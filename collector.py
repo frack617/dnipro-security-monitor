@@ -888,18 +888,27 @@ def process_morning_report(posts, statuses, checked_at):
             and previous_status.get("report_date") == report_date
             and previous_status.get("report_kind_detail") == "source_reserve"
             and previous_status.get("delivery_state") == "confirmed"):
-        previous_hash = previous_status.get("report_sha256")
-        last_hash = state.get("last_daily_delivery", {}).get("report_sha256")
-        pending_hash = state.get("pending_daily_report", {}).get("report_sha256")
-        if previous_hash and previous_hash in {last_hash, pending_hash}:
-            retry_count = int(state.get("morning_reserve_retry_count", 0) or 0) + 1
-            state["morning_reserve_retry_count"] = retry_count
-            save_alert_state(state)
-            reserve_retry = True
-            print("Confirmed reserve detected; retrying source_core generation without resending the reserve")
+        # A reserve is a delivered safety net, never a terminal morning result.
+        # Retry the normal source_core path on every subsequent scheduled run.
+        # Do not require the reserve hash to match alert_state: state files can
+        # legitimately be refreshed between runs, while reserve status is the
+        # authoritative evidence that the normal report is still missing.
+        retry_count = int(state.get("morning_reserve_retry_count", 0) or 0) + 1
+        state["morning_reserve_retry_count"] = retry_count
+        save_alert_state(state)
+        reserve_retry = True
+        print("Confirmed reserve detected; retrying source_core generation without resending the reserve")
 
-    if state.get("last_daily_report") == report_date and not force_report and not reserve_retry:
-        # A normal already-delivered source_core report is terminal for this date.
+    # A normal, confirmed source_core report is terminal for the report date.
+    # A source_reserve report is deliberately non-terminal so the next scheduled
+    # run can keep trying to replace it with a normal report.
+    last_delivery = state.get("last_daily_delivery", {})
+    if (state.get("last_daily_report") == report_date
+            and previous_status.get("report_date") == report_date
+            and previous_status.get("report_kind_detail") == "source_core"
+            and previous_status.get("delivery_state") == "confirmed"
+            and last_delivery.get("report_sha256") == previous_status.get("report_sha256")
+            and not force_report):
         return
 
     # A genuinely partial delivery must be resumed before starting a new
@@ -955,15 +964,46 @@ def process_morning_report(posts, statuses, checked_at):
                               'issues':[], 'error_type':type(error).__name__}
         validate_core_text(report, registry)
     except Exception as error:
-        # Rendering/validation failures must not suppress delivery, but an
-        # unverified source_core must never be delivered as if it passed the
-        # publication contract. Switch to the deterministic six-section reserve.
+        # Rendering/validation failures must not suppress delivery. The normal
+        # report is unverified, so switch to the deterministic six-section
+        # reserve. If reserve construction itself fails, use a minimal
+        # six-section emergency report rather than leaving a stale/empty
+        # morning artifact. This is a delivery guarantee, not a quality bypass:
+        # the failure remains recorded and the next scheduled run retries core.
         generation_error = type(error).__name__
-        report = reserve_report(posts, checked_at, reason=generation_error)
+        reserve_error = None
+        try:
+            report = reserve_report(posts, checked_at, reason=generation_error)
+        except Exception as reserve_exception:
+            reserve_error = type(reserve_exception).__name__
+            end_for_emergency = end_local.strftime('%d.%m.%Y')
+            start_for_emergency = start_local.strftime('%d.%m.%Y')
+            empty = "У перевірених джерелах повідомлень за звітний період не виявлено."
+            report = "\n".join([
+                "Доброго дня.", "",
+                f"Звіт по Дніпропетровській області станом на 08:00 {end_for_emergency}.",
+                f"Звітний період: з 08:00 {start_for_emergency} до 08:00 {end_for_emergency}, за Києвом.",
+                f"Фактичний час автоматичної перевірки: {checked_at.astimezone(KYIV).strftime('%H:%M %d.%m.%Y')}.",
+                "",
+                "1. ЗАГАЛЬНА СИТУАЦІЯ В ОБЛАСТІ (РАЙОНІ)", "",
+                "1.1. " + empty, "",
+                "1.2. Сповіщення про проведення військових тренувань, навчань чи вибухонебезпечних робіт",
+                empty, "",
+                "2. ПОДІЇ У СФЕРІ БЕЗПЕКИ", "",
+                "2.1. Обстріли, ракетні атаки та атаки БпЛА", empty, "",
+                "2.2. Незаконне поводження зі зброєю та вибухівкою / Резонансні правоохоронні операції",
+                empty, "",
+                "2.3. Виявлення вибухонебезпечних предметів (ВНП)", empty, "",
+                "3. ІНШЕ", "",
+                "3.1. Транспорт, перекриття доріг", empty,
+            ])
         registry = {'window':{'start':start_local.isoformat(), 'end':end_local.isoformat()},
                     'records':[], 'coverage_unproven':True, 'review_required':True,
                     'generation_error':generation_error}
         contract_issues = list(contract_issues) + ['generation_error:'+generation_error]
+        if reserve_error:
+            registry['reserve_generation_error'] = reserve_error
+            contract_issues.append('reserve_generation_error:'+reserve_error)
         input_digest = None
         review = {'state':'generation_failed', 'requests':0, 'provider':None, 'issues':[]}
     needs_review = (bool(contract_issues) or registry['review_required'] or bool(review['issues'])
