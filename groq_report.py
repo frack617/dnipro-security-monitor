@@ -164,8 +164,8 @@ def render_groq_sections(text, start_label, end_label, checked_label):
 def completion_capacity(prompt):
     input_estimate = estimated_tokens(prompt) + 100
     completion_limit = min(MAX_COMPLETION, 7900 - input_estimate)
-    if completion_limit < 2200:
-        estimate = input_estimate + 2200
+    if completion_limit < 1200:
+        estimate = input_estimate + 1200
         raise RuntimeError(f"Groq input exceeds conservative free-tier token budget ({estimate}); facts were not truncated")
     return completion_limit
 
@@ -241,7 +241,7 @@ def correction_prompt(posts, start_label, end_label, failed_sources, raw_text, e
     with_draft = actions + "\nREJECTED JSON (not evidence):\n" + raw_text
     candidate = build_compact_prompt(posts, start_label, end_label, failed_sources, with_draft)
     # Omitting a previous draft is allowed; original source facts are never cut.
-    if estimated_tokens(candidate) + 100 + 2200 <= 7900:
+    if estimated_tokens(candidate) + 100 + 1200 <= 7900:
         return candidate
     candidate = build_compact_prompt(posts, start_label, end_label, failed_sources, actions)
     if estimated_tokens(candidate) + 100 + 2200 <= 7900:
