@@ -365,6 +365,35 @@ def enforce_report_frame(text, start_label, end_label, checked_label):
     )
 
 
+def canonicalize_public_frame(text):
+    """Map the legacy eight-point frame to the current six-point public contract."""
+    if not isinstance(text, str) or re.search(r"(?m)^3\.1\.\s", text):
+        return text
+    legacy = dict(re.findall(r"(?ms)^(1\.[1-4]|2\.[1-4])\.\s+(.*?)(?=^\d+\.\d+\.\s|\Z)", text))
+    if not {"1.1","1.2","1.3","1.4","2.1","2.2","2.3"}.issubset(legacy):
+        return text
+    header_match = re.search(r"(?ms)^Доброго дня\..*?(?=^1\.\s)", text)
+    if not header_match:
+        return text
+    overview = legacy["1.1"].strip()
+    services = legacy["1.4"].strip()
+    if services and services.lower() != "у перевірених джерелах повідомлень за звітний період не виявлено.":
+        overview = (overview + "\n\n" + services).strip()
+    empty = "У перевірених джерелах повідомлень за звітний період не виявлено."
+    training = legacy["1.3"].strip() or empty
+    return (
+        header_match.group(0).rstrip() + "\n\n"
+        + "1. ЗАГАЛЬНА СИТУАЦІЯ В ОБЛАСТІ (РАЙОНІ)\n\n"
+        + "1.1. " + overview + "\n\n"
+        + "1.2. " + training + "\n\n"
+        + "2. ПОДІЇ У СФЕРІ БЕЗПЕКИ\n\n"
+        + "2.1. " + legacy["2.1"].strip() + "\n\n"
+        + "2.2. " + legacy["2.2"].strip() + "\n\n"
+        + "2.3. " + legacy["2.3"].strip() + "\n\n"
+        + "3. ІНШЕ\n\n"
+        + "3.1. " + legacy["1.2"].strip()
+    )
+
 def validate_report(text, end_date_label, linked_locations=(), posts=None):
     problems = []
     from detail_policy import clean_detail_prose
@@ -686,6 +715,7 @@ def generate_gemini_report(posts, start_label, end_label, checked_label, end_dat
                 raise RuntimeError(f"Gemini draft rejected: {last_error}; repair unavailable: {error}") from None
             raise
         try:
+            text = canonicalize_public_frame(text)
             text = enforce_report_frame(text, start_label, end_label, checked_label)
             text = normalize_completed_morning_forecast(text, end_date_label, posts)
             recovered = recover_transport_section(text, posts)
@@ -719,6 +749,7 @@ def generate_gemini_report(posts, start_label, end_label, checked_label, end_dat
             retry_note = build_repair_note(reviewed, review_error)
         try:
             reviewed = _request_report(endpoint, api_key, review_prompt + retry_note, budget)
+            reviewed = canonicalize_public_frame(reviewed)
             reviewed = enforce_report_frame(reviewed, start_label, end_label, checked_label)
             reviewed = normalize_completed_morning_forecast(reviewed, end_date_label, posts)
             recovered = recover_transport_section(reviewed, posts)
