@@ -992,6 +992,14 @@ def process_morning_report(posts, statuses, checked_at):
     generation_file = DATA_DIR / "report_generation_status.json"
     generation_file.write_text(json.dumps(status, ensure_ascii=False, indent=2)+"\n", encoding="utf-8")
     print("Morning report prepared: "+("source_reserve" if generation_error else "source_core")+"; review="+review["state"])
+    # A reserve already delivered for this report date must never be sent again.
+    # A later run may regenerate and deliver a new source_core report, but a
+    # failed retry that produces the same reserve is delivery-no-op.
+    if generation_error and state.get("last_daily_report") == report_date:
+        status["delivery_state"] = "confirmed"
+        generation_file.write_text(json.dumps(status, ensure_ascii=False, indent=2)+"\n", encoding="utf-8")
+        print("Morning reserve retry produced no new report; previous reserve delivery retained")
+        return
     if not send_enabled:
         print("Morning report dry run: Telegram sending disabled")
         return
