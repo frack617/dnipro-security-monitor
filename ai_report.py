@@ -685,7 +685,6 @@ def generate_gemini_report(posts, start_label, end_label, checked_label, end_dat
                 raise RuntimeError(f"Gemini draft rejected: {last_error}; repair unavailable: {error}") from None
             raise
         try:
-            text = canonicalize_public_frame(text)
             text = enforce_report_frame(text, start_label, end_label, checked_label)
             text = normalize_completed_morning_forecast(text, end_date_label, posts)
             recovered = recover_transport_section(text, posts)
@@ -719,7 +718,6 @@ def generate_gemini_report(posts, start_label, end_label, checked_label, end_dat
             retry_note = build_repair_note(reviewed, review_error)
         try:
             reviewed = _request_report(endpoint, api_key, review_prompt + retry_note, budget)
-            reviewed = canonicalize_public_frame(reviewed)
             reviewed = enforce_report_frame(reviewed, start_label, end_label, checked_label)
             reviewed = normalize_completed_morning_forecast(reviewed, end_date_label, posts)
             recovered = recover_transport_section(reviewed, posts)
