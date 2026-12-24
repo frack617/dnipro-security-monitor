@@ -886,11 +886,14 @@ def process_morning_report(posts, statuses, checked_at):
         if previous_status.get("report_date") == report_date and previous_status.get("report_kind_detail") == "source_reserve":
             previous_hash = previous_status.get("report_sha256")
             last_hash = state.get("last_daily_delivery", {}).get("report_sha256")
-            retry_count = int(state.get("morning_reserve_retry_count", 0) or 0)
-            if previous_hash and previous_hash == last_hash and retry_count < 1:
-                print("Previous morning delivery was reserve; retrying generation once on this fresh scheduled run")
-                state["morning_reserve_retry_count"] = retry_count + 1
+            # A confirmed reserve is a safety delivery, not a terminal state.
+            # Every later scheduled pass may retry source_core generation, but
+            # the identical reserve is never sent again.
+            if previous_hash and previous_hash == last_hash:
+                retry_count = int(state.get("morning_reserve_retry_count", 0) or 0) + 1
+                state["morning_reserve_retry_count"] = retry_count
                 save_alert_state(state)
+                print("Previous morning delivery was reserve; retrying source_core generation on this scheduled run")
             else:
                 return
         else:
