@@ -19,10 +19,10 @@ def publication_issues(registry, report, statuses, expected_channels=()):
     issues.extend(duplicate_summary_issues(registry,report))
     from operational_notices import notice_kind, emergency_transport
     for record in registry.get('records',[]):
-        if record.get('display') and record['section']=='1.4' and notice_kind(record['source_text'])=='1.4':
+        if record.get('display') and record['section']=='1.1' and notice_kind(record['source_text'])=='1.1':
             if canonical(record['display']) not in canonical(report):
                 issues.append('lost_current_utility_notice')
-        if record['section']=='1.2' and record['state']=='service_input':
+        if record['section']=='3.1' and record['state']=='service_input':
             expected=emergency_transport({'text':record['source_text']})
             if expected and canonical(expected) not in canonical(report):
                 issues.append('lost_current_transport_notice')
