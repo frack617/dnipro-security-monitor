@@ -80,7 +80,7 @@ def recover_transport_section(report, posts):
                             lambda _: "3.1. Транспорт, перекриття доріг\n" + body + "\n", report)
     if count != 1 or transport_link_problems(rebuilt, posts):
         return report
-    print("Source-based transport recovery applied: section 1.2")
+    print("Source-based transport recovery applied: section 3.1")
     return rebuilt
 
 
