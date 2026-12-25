@@ -25,7 +25,7 @@
     "gunpvdp/39260"
   ],
   "last_daily_report": "2026-12-25",
-  "last_alert_scan_at": "2026-12-25T18:34:18.343706+00:00",
+  "last_alert_scan_at": "2026-12-25T19:04:27.268732+00:00",
   "pending_alert_keys": [],
   "last_daily_delivery": {
     "date": "2026-12-25",
@@ -35,5 +35,5 @@
     "confirmed_at": "2026-12-25T06:14:32.779777+00:00"
   },
   "daily_report_block_notice": "2026-10-26",
-  "morning_reserve_retry_count": 34
+  "morning_reserve_retry_count": 35
 }
