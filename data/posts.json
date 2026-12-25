@@ -1,41 +1,5 @@
 [
   {
-    "key": "huevuy_nmsk/112241",
-    "channel": "huevuy_nmsk",
-    "post_id": 112241,
-    "published_at": "2026-12-22T02:31:44+00:00",
-    "url": "https://t.me/huevuy_nmsk/112241",
-    "text": "🔴\nТРИВОГА (Самарівський район)",
-    "source_tier": "primary"
-  },
-  {
-    "key": "dnepr_operativ/120283",
-    "channel": "dnepr_operativ",
-    "post_id": 120283,
-    "published_at": "2026-12-22T02:39:11+00:00",
-    "url": "https://t.me/dnepr_operativ/120283",
-    "text": "🟡\nДніпровський район\n— повітряна тривога, жовтий рівень",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/105073",
-    "channel": "truexadnepr",
-    "post_id": 105073,
-    "published_at": "2026-12-22T02:39:22+00:00",
-    "url": "https://t.me/truexadnepr/105073",
-    "text": "ПОВІТРЯНА ТРИВОГА\n📍\nВідкривайте онлайн мапу польоту БпЛА та ракет для Дніпра та області\n👇\n[ ВІДКРИТИ МАПУ ]",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/105074",
-    "channel": "truexadnepr",
-    "post_id": 105074,
-    "published_at": "2026-12-22T02:41:48+00:00",
-    "url": "https://t.me/truexadnepr/105074",
-    "text": "Дрон на місто.\nUPD 04:47:\nполетів в область.\nUPD 05:30:\nчисто.\nТруха\n⚡️\nДніпро\n|",
-    "source_tier": "secondary"
-  },
-  {
     "key": "truexadnepr/105075",
     "channel": "truexadnepr",
     "post_id": 105075,
