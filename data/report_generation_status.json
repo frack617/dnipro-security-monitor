@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-25T11:59:17.903775+00:00",
+  "checked_at": "2026-12-25T12:29:15.377310+00:00",
   "report_date": "2026-12-25",
-  "run_id": "51781226057",
-  "report_sha256": "4fe7ad2d6ca27a96a342b3fec3b258247a37e6b5858f6586661578d765e24fd6",
+  "run_id": "51784861770",
+  "report_sha256": "aca2d354b2a72794c74e0b7ea1e5e0c8310855ed5c37d343371c209afee05b4b",
   "report_kind": "source_core",
   "author_failure_type": null,
   "prepared_posts": 0,
