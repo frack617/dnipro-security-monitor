@@ -1,14 +1,5 @@
 [
   {
-    "key": "truexadnepr/105170",
-    "channel": "truexadnepr",
-    "post_id": 105170,
-    "published_at": "2026-12-22T22:19:41+00:00",
-    "url": "https://t.me/truexadnepr/105170",
-    "text": "❗️\n❗️\n❗️\nСтежте за повітряною обстановкою в режимі онлайн.\n#реклама\n📡\nАктуальна інформація про повітряні загрози на мапі за посиланням:\nhttps://t.me/+0IeBRrOg0QkzZjBi",
-    "source_tier": "secondary"
-  },
-  {
     "key": "dnepr_operativ/120360",
     "channel": "dnepr_operativ",
     "post_id": 120360,
@@ -5465,5 +5456,32 @@
     "url": "https://t.me/DniproCityOfficial/18127",
     "text": "❗️\nУВАГА\n❗️\nЗа інформацією ПрАТ «ПЕЕМ «ЦЕК» за розпорядженням диспетчерського центру НЕК «Укренерго»,\n26 ГРУДНЯ з 00:00 до 24:00 застосовуватимуться відключення наступних черг:\n🔹\nЧерга 1.1\n08:00-10:00\n🔹\nЧерга 1.2\n08:00-10:00\n🔹\nЧерга 2.1\n17:00-20:00\n🔹\nЧерга 2.2\n17:00-20:30\n🔹\nЧерга 3.1\n10:00-13:30\n🔹\nЧерга 3.2\n10:00-13:30\n20:30-24:00\n🔹\nЧерга 5.1\n13:30-17:00\n🔹\nЧерга 5.2\n13:30-17:00\n❗️\nВАЖЛИВО\n❗️\nПротягом доби, за розпорядженням НЕК «Укренерго», графік може змінюватися\n‼️",
     "source_tier": "primary"
+  },
+  {
+    "key": "dnepr_operativ/120489",
+    "channel": "dnepr_operativ",
+    "post_id": 120489,
+    "published_at": "2026-12-25T22:05:03+00:00",
+    "url": "https://t.me/dnepr_operativ/120489",
+    "text": "🔴\nДніпровський район\n— повітряна тривога, червоний рівень",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/105323",
+    "channel": "truexadnepr",
+    "post_id": 105323,
+    "published_at": "2026-12-25T22:05:11+00:00",
+    "url": "https://t.me/truexadnepr/105323",
+    "text": "❗️\nПовітряна тривога.\nЗапусти радар загроз для Дніпра та області\n👉\n[ ЗАПУСТИТИ ]",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "huevuy_nmsk/112461",
+    "channel": "huevuy_nmsk",
+    "post_id": 112461,
+    "published_at": "2026-12-25T22:05:39+00:00",
+    "url": "https://t.me/huevuy_nmsk/112461",
+    "text": "🔴\nТРИВОГА (Самарівський район)",
+    "source_tier": "secondary"
   }
 ]
