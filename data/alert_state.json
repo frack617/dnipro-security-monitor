@@ -36,7 +36,7 @@
     "huevuy_nmsk/112274"
   ],
   "last_daily_report": "2026-12-25",
-  "last_alert_scan_at": "2026-12-25T12:29:15.377310+00:00",
+  "last_alert_scan_at": "2026-12-25T12:59:32.804526+00:00",
   "pending_alert_keys": [],
   "last_daily_delivery": {
     "date": "2026-12-25",
@@ -46,5 +46,5 @@
     "confirmed_at": "2026-12-25T06:14:32.779777+00:00"
   },
   "daily_report_block_notice": "2026-10-26",
-  "morning_reserve_retry_count": 21
+  "morning_reserve_retry_count": 22
 }
