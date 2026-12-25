@@ -40,15 +40,15 @@
     "gunpvdp/39260",
     "huevuy_nmsk/112274"
   ],
-  "last_daily_report": "2026-12-24",
-  "last_alert_scan_at": "2026-12-25T06:04:32.687797+00:00",
+  "last_daily_report": "2026-12-25",
+  "last_alert_scan_at": "2026-12-25T06:14:26.057430+00:00",
   "pending_alert_keys": [],
   "last_daily_delivery": {
-    "date": "2026-12-24",
-    "report_sha256": "9267825c78b8b3959c36e785ca3dac7084f3b89c5e17eef3ec46a448214c83f6",
-    "run_id": "51525049510",
+    "date": "2026-12-25",
+    "report_sha256": "28e79c7e8ba8de0eb30ddd211d400e6e14f1dfd5439b53d2f801d025a52b6df3",
+    "run_id": "51737484370",
     "confirmed_parts": 2,
-    "confirmed_at": "2026-12-24T06:18:49.579819+00:00"
+    "confirmed_at": "2026-12-25T06:14:32.779777+00:00"
   },
   "daily_report_block_notice": "2026-10-26",
   "morning_reserve_retry_count": 8
