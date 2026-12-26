@@ -11,7 +11,7 @@ from report_rules import DATE_WORDS, MONTHS, NUMBER, PLACE_PATTERNS, asserted_co
 from report_sections import clean_transport_notice, source_transport_notices
 
 
-EMPTY = "У перевірених джерелах повідомлень за звітний період не виявлено."
+EMPTY = "Повідомлень за звітний період не виявлено."
 WEATHER = re.compile(r"\b(?:гроз[аиу]|грозою|грозов\w*|туман\w*|ожелед\w*|погод[аиу]|погодн\w*|шторм\w*|видиміст\w*)\b", re.I)
 SERVICE = re.compile(r"гпв|відключен|електропостач|водопостач|теплопостач", re.I)
 SETTLEMENT_NAME = (r"(?:[А-ЯІЇЄҐ]{2,}(?:[ \t]+[А-ЯІЇЄҐ]{2,})*|"
