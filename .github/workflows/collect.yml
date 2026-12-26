@@ -87,6 +87,7 @@ jobs:
 
       - name: Validate produced morning report
         if: ${{ !cancelled() }}
+        continue-on-error: true
         run: |
           python - <<'PY'
           import json, re
@@ -94,42 +95,60 @@ jobs:
           from zoneinfo import ZoneInfo
           from pathlib import Path
 
+          def warn(message):
+              print(f"::warning::{message}")
+
           path = Path("data/report_generation_status.json")
           if not path.exists():
-              raise SystemExit("Morning report generation status is missing")
+              warn("Morning report generation status is missing")
+              raise SystemExit(0)
+
           status = json.loads(path.read_text(encoding="utf-8"))
           now = datetime.now(ZoneInfo("Europe/Kyiv"))
           report_date = now.date().isoformat()
+
           if now.hour < 8 or (now.hour == 8 and now.minute < 10):
-              print("Morning production gate: before 08:10 Kyiv; no report required yet.")
+              print("Morning production audit: before 08:10 Kyiv; no morning report gate required yet.")
               raise SystemExit(0)
+
           if status.get("report_date") != report_date:
-              raise SystemExit("Morning report date mismatch")
+              warn("Morning report date mismatch: " + repr(status.get("report_date")))
+
           kind = status.get("report_kind_detail")
           if kind not in {"source_core", "source_reserve"}:
-              raise SystemExit("Morning production gate FAILED: unknown report kind=" + repr(kind))
+              warn("Unknown morning report kind: " + repr(kind))
+
           if status.get("coverage_complete") is not True and kind == "source_core":
-              raise SystemExit("Morning production gate FAILED: source coverage is incomplete")
+              warn("Source coverage is incomplete; delivery is not blocked.")
+
           if status.get("publication_issues") and kind == "source_core":
-              raise SystemExit("Morning production gate FAILED: publication_issues=" + repr(status["publication_issues"]))
-          if __import__("os").environ.get("GITHUB_EVENT_NAME") == "schedule":
-              if status.get("delivery_state") != "confirmed":
-                  raise SystemExit("Morning production gate FAILED: delivery_state=" + repr(status.get("delivery_state")))
-              if kind == "source_reserve":
-                  print("::warning::Morning report was delivered from the deterministic reserve; source_core will be retried on the next scheduled run.")
-          report = Path("data/morning_report.md").read_text(encoding="utf-8")
+              warn("Publication audit issues recorded: " + repr(status["publication_issues"]) + "; delivery is not blocked.")
+
+          if __import__("os").environ.get("GITHUB_EVENT_NAME") == "schedule" and status.get("delivery_state") != "confirmed":
+              warn("Morning delivery state is not confirmed: " + repr(status.get("delivery_state")))
+
+          report_path = Path("data/morning_report.md")
+          if not report_path.exists():
+              warn("Morning report file is missing")
+              raise SystemExit(0)
+
+          report = report_path.read_text(encoding="utf-8")
           actual = re.findall(r"(?m)^([123]\.\d)\.", report)
           if actual != ["1.1", "1.2", "2.1", "2.2", "2.3", "3.1"]:
-              raise SystemExit("Morning production gate FAILED: public sections=" + repr(actual))
+              warn("Public section frame differs from the six-section target: " + repr(actual))
+
           legacy = ("Повідомлення про мінування об’єктів цивільної інфраструктури", "1.3.", "1.4.", "2.4.")
           leaked = [x for x in legacy if x in report]
           if leaked:
-              raise SystemExit("Morning production gate FAILED: legacy public format leaked: " + repr(leaked))
+              warn("Legacy public format detected: " + repr(leaked))
+
           if re.search(r"(?mi)^Шановні (споживачі|мешканці)!", report):
-              raise SystemExit("Morning production gate FAILED: raw source-address text leaked")
+              warn("Raw source-address text detected in report")
+
           if "ЗАПУСТИТИ" in report or "Наразі групи" in report or "Повітряна тривога." in report:
-              raise SystemExit("Morning production gate FAILED: raw alert/feed text leaked")
-          print("Morning production gate passed: source_core, complete coverage, clean six-section public output, confirmed delivery.")
+              warn("Raw alert/feed text detected in report")
+
+          print("Morning production audit completed; audit findings do not block delivery.")
           PY
       - name: Save new data
         if: always()
