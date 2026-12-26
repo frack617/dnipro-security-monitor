@@ -1,23 +1,5 @@
 [
   {
-    "key": "dnepr_operativ/120363",
-    "channel": "dnepr_operativ",
-    "post_id": 120363,
-    "published_at": "2026-12-23T00:07:27+00:00",
-    "url": "https://t.me/dnepr_operativ/120363",
-    "text": "🔴\nДніпровський район\n— повітряна тривога, червоний рівень",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "huevuy_nmsk/112310",
-    "channel": "huevuy_nmsk",
-    "post_id": 112310,
-    "published_at": "2026-12-23T00:07:36+00:00",
-    "url": "https://t.me/huevuy_nmsk/112310",
-    "text": "🔴\nТРИВОГА (Самарівський район)",
-    "source_tier": "secondary"
-  },
-  {
     "key": "truexadnepr/105175",
     "channel": "truexadnepr",
     "post_id": 105175,
