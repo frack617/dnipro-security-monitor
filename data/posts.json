@@ -1,32 +1,5 @@
 [
   {
-    "key": "DniproCityOfficial/17960",
-    "channel": "DniproCityOfficial",
-    "post_id": 17960,
-    "published_at": "2026-12-23T04:46:01+00:00",
-    "url": "https://t.me/DniproCityOfficial/17960",
-    "text": "РАНОК У ДНІПРІ\n🏙\nЗа прогнозами синоптиків очікується\nхмарна погода, без істотних опадів.\nТемпература повітря протягом дня\nвід +2° до +4°.\nСхід сонця відбудеться о 07:30, а захід очікується о 15:48.\nТривалість дня –\n08 год. 18 хв.",
-    "source_tier": "primary"
-  },
-  {
-    "key": "dnepr_operativ/120368",
-    "channel": "dnepr_operativ",
-    "post_id": 120368,
-    "published_at": "2026-12-23T04:51:42+00:00",
-    "url": "https://t.me/dnepr_operativ/120368",
-    "text": "🟢\nДніпровський район\n— відбій повітряної тривоги",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "huevuy_nmsk/112315",
-    "channel": "huevuy_nmsk",
-    "post_id": 112315,
-    "published_at": "2026-12-23T04:52:22+00:00",
-    "url": "https://t.me/huevuy_nmsk/112315",
-    "text": "✅\nВІДБІЙ",
-    "source_tier": "secondary"
-  },
-  {
     "key": "dsns_telegram/83745",
     "channel": "dsns_telegram",
     "post_id": 83745,
@@ -5447,5 +5420,23 @@
     "url": "https://t.me/truexadnepr/105329",
     "text": "Відбій\n✅",
     "source_tier": "secondary"
+  },
+  {
+    "key": "DniproCityOfficial/18128",
+    "channel": "DniproCityOfficial",
+    "post_id": 18128,
+    "published_at": "2026-12-26T04:46:02+00:00",
+    "url": "https://t.me/DniproCityOfficial/18128",
+    "text": "РАНОК У ДНІПРІ\n🏙\nЗа прогнозами синоптиків очікується\nхмарна погода, без істотних опадів.\nТемпература повітря протягом дня\nвід 0° до +1°.\nСхід сонця відбудеться о 07:31, а захід очікується о 15:50.\nТривалість дня –\n08 год. 19 хв.",
+    "source_tier": "primary"
+  },
+  {
+    "key": "DniproCityOfficial/18129",
+    "channel": "DniproCityOfficial",
+    "post_id": 18129,
+    "published_at": "2026-12-26T04:52:02+00:00",
+    "url": "https://t.me/DniproCityOfficial/18129",
+    "text": "❗️\nУВАЖНО - ТУМАН\n❗️\n26 грудня у Дніпрі та області прогнозується туман - сповіщає Дніпропетровський РЦГМ.\nВидимість\nу Дніпрі\nта західній половині області 600 - 1000 метрів\n🌁\nУ східній половині області — 200 - 500 метрів\n🌁\nРівень небезпеки\n🟨\nБудьте уважні та обережні\n🩶",
+    "source_tier": "primary"
   }
 ]
