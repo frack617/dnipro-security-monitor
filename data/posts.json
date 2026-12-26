@@ -5420,5 +5420,32 @@
     "url": "https://t.me/truexadnepr/105328",
     "text": "❗️\nПовітряна тривога.\nЗапусти радар загроз для Дніпра та області\n👉\n[ ЗАПУСТИТИ ]",
     "source_tier": "secondary"
+  },
+  {
+    "key": "dnepr_operativ/120495",
+    "channel": "dnepr_operativ",
+    "post_id": 120495,
+    "published_at": "2026-12-26T04:25:02+00:00",
+    "url": "https://t.me/dnepr_operativ/120495",
+    "text": "🟢\nДніпровський район\n— відбій повітряної тривоги",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "huevuy_nmsk/112466",
+    "channel": "huevuy_nmsk",
+    "post_id": 112466,
+    "published_at": "2026-12-26T04:25:21+00:00",
+    "url": "https://t.me/huevuy_nmsk/112466",
+    "text": "✅\nВІДБІЙ",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/105329",
+    "channel": "truexadnepr",
+    "post_id": 105329,
+    "published_at": "2026-12-26T04:25:32+00:00",
+    "url": "https://t.me/truexadnepr/105329",
+    "text": "Відбій\n✅",
+    "source_tier": "secondary"
   }
 ]
