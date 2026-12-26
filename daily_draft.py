@@ -58,7 +58,7 @@ def reserve_report(posts, checked_at, reason=None):
 
     groups = {key: prepare_evidence(items) for key, items in groups.items()}
     built = build_brief_sections(groups, end.date())
-    empty = "У перевірених джерелах повідомлень за звітний період не виявлено."
+    empty = "Повідомлень за звітний період не виявлено."
 
     # Reserve output follows the same public rule: 1.1 contains only
     # practical service facts, never attack recaps or casualties.
