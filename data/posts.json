@@ -4942,5 +4942,41 @@
     "url": "https://t.me/huevuy_nmsk/112529",
     "text": "🔴\nТРИВОГА (Самарівський район)",
     "source_tier": "secondary"
+  },
+  {
+    "key": "dnepr_operativ/120553",
+    "channel": "dnepr_operativ",
+    "post_id": 120553,
+    "published_at": "2026-12-26T22:37:03+00:00",
+    "url": "https://t.me/dnepr_operativ/120553",
+    "text": "🟡\nДніпровський район\n— повітряна тривога, жовтий рівень",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/105412",
+    "channel": "truexadnepr",
+    "post_id": 105412,
+    "published_at": "2026-12-26T22:37:11+00:00",
+    "url": "https://t.me/truexadnepr/105412",
+    "text": "❗️\nПовітряна тривога.\nЗапусти радар загроз для Дніпра та області\n👉\n[ ЗАПУСТИТИ ]",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/105413",
+    "channel": "truexadnepr",
+    "post_id": 105413,
+    "published_at": "2026-12-26T22:37:47+00:00",
+    "url": "https://t.me/truexadnepr/105413",
+    "text": "Загроза РБпЛА.\nТруха\n⚡️\nДніпро\n|",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/105414",
+    "channel": "truexadnepr",
+    "post_id": 105414,
+    "published_at": "2026-12-26T22:38:50+00:00",
+    "url": "https://t.me/truexadnepr/105414",
+    "text": "💡\nГрафіки відключень світла на Дніпропетровщині станом на 00:36.\n▪️\n1.1 – 10:30–14:30;\n▪️\n3.1 – 10:30–14:30, 21:00–24:00;\n▪️\n5.1 – 14:00–18:00;\n▪️\n6.1 – 14:00–18:00;\n▪️\n9.1 – 08:00–11:00, 17:30–20:00;\n▪️\n11.1 – 08:00–11:00;\n▪️\n12.1 – 17:30–21:30;\n▪️\n13.1 – 21:00–24:00;\n▪️\n14.1 – 10:30–14:30;\n▪️\n16.1 – 14:00–18:00;\n▪️\n17.1 – 17:30–21:30;\n▪️\n18.1 – 08:00–11:00.\n⚡️\nГрафіки відключення, оновлені черги, все про світло в Дніпрі та області тут\n➡️\nhttps://svitlo-ua.info",
+    "source_tier": "secondary"
   }
 ]
