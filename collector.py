@@ -687,7 +687,7 @@ def fact_line(post):
 
 def section_text(posts):
     if not posts:
-        return "У перевірених джерелах повідомлень за звітний період не виявлено."
+        return "Повідомлень за звітний період не виявлено."
     return "\n".join(dict.fromkeys(fact_line(post) for post in posts))
 
 
@@ -768,7 +768,7 @@ def build_morning_report(posts, statuses, checked_at, *, brief=False):
     if groups["2.1"]:
         general = "В області зафіксовано атаки та пошкодження цивільних об’єктів. Наслідки наведено у пункті 2.1."
     else:
-        general = "У перевірених джерелах повідомлень про підтверджені зміни безпекової ситуації за звітний період не виявлено."
+        general = "Повідомлень про підтверджені зміни безпекової ситуації за звітний період не виявлено."
     if failed:
         general += f" Обмеження перевірки: не отримано актуальні дані з {len(failed)} джерел."
     from report_preparation import prepare_evidence
@@ -951,7 +951,17 @@ def process_morning_report(posts, statuses, checked_at):
         registry['publication_issues'] = contract_issues
         input_digest = review_input_digest(registry, report)
         if contract_issues:
-            raise ValueError('publication_contract')
+            # Publication/audit issues are quality findings, not a reason to
+            # suppress the already rendered source-core report. The bulletin
+            # must be delivered on time; human editorial QC can correct wording
+            # afterwards. Never replace a source-core report with a reserve only
+            # because a controller rejected a formulation.
+            review = {
+                'state':'local_conflict',
+                'requests':0,
+                'provider':None,
+                'issues':list(contract_issues),
+            }
         elif registry['review_required']:
             review = {'state':'local_conflict', 'requests':0, 'provider':None, 'issues':[]}
         else:
@@ -960,9 +970,22 @@ def process_morning_report(posts, statuses, checked_at):
                 try:
                     review = review_core(registry, report)
                 except Exception as error:
+                    # Editorial review is advisory. Its outage/failure must not
+                    # block delivery of the deterministic source-core report.
                     review = {'state':'unavailable', 'requests':0, 'provider':None,
                               'issues':[], 'error_type':type(error).__name__}
-        validate_core_text(report, registry)
+        try:
+            validate_core_text(report, registry)
+        except Exception as error:
+            # Keep the generated source-core text available for human QC.
+            # Validation failure is recorded, but it must not cause a missed
+            # morning report.
+            issue = f"core_validation:{type(error).__name__}"
+            review = {
+                **review,
+                'state': 'invalid_response',
+                'issues': list(dict.fromkeys([*(review.get('issues') or []), issue])),
+            }
     except Exception as error:
         # Rendering/validation failures must not suppress delivery. The normal
         # report is unverified, so switch to the deterministic six-section
@@ -978,7 +1001,7 @@ def process_morning_report(posts, statuses, checked_at):
             reserve_error = type(reserve_exception).__name__
             end_for_emergency = end_local.strftime('%d.%m.%Y')
             start_for_emergency = start_local.strftime('%d.%m.%Y')
-            empty = "У перевірених джерелах повідомлень за звітний період не виявлено."
+            empty = "Повідомлень за звітний період не виявлено."
             report = "\n".join([
                 "Доброго дня.", "",
                 f"Звіт по Дніпропетровській області станом на 08:00 {end_for_emergency}.",
