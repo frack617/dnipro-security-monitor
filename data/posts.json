@@ -1,23 +1,5 @@
 [
   {
-    "key": "dnepr_operativ/120366",
-    "channel": "dnepr_operativ",
-    "post_id": 120366,
-    "published_at": "2026-12-23T01:35:09+00:00",
-    "url": "https://t.me/dnepr_operativ/120366",
-    "text": "🟢\nДніпровський район\n— відбій повітряної тривоги",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "huevuy_nmsk/112313",
-    "channel": "huevuy_nmsk",
-    "post_id": 112313,
-    "published_at": "2026-12-23T01:35:51+00:00",
-    "url": "https://t.me/huevuy_nmsk/112313",
-    "text": "✅\nВІДБІЙ",
-    "source_tier": "secondary"
-  },
-  {
     "key": "dnepr_operativ/120367",
     "channel": "dnepr_operativ",
     "post_id": 120367,
@@ -5392,6 +5374,33 @@
     "published_at": "2026-12-25T23:35:22+00:00",
     "url": "https://t.me/truexadnepr/105325",
     "text": "Відбій\n✅",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "huevuy_nmsk/112463",
+    "channel": "huevuy_nmsk",
+    "post_id": 112463,
+    "published_at": "2026-12-26T01:39:33+00:00",
+    "url": "https://t.me/huevuy_nmsk/112463",
+    "text": "🔴\nТРИВОГА (Самарівський район)",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "dnepr_operativ/120492",
+    "channel": "dnepr_operativ",
+    "post_id": 120492,
+    "published_at": "2026-12-26T01:47:49+00:00",
+    "url": "https://t.me/dnepr_operativ/120492",
+    "text": "🟡\nДніпровський район\n— повітряна тривога, жовтий рівень",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/105326",
+    "channel": "truexadnepr",
+    "post_id": 105326,
+    "published_at": "2026-12-26T01:48:01+00:00",
+    "url": "https://t.me/truexadnepr/105326",
+    "text": "❗️\nПовітряна тривога.\nЗапусти радар загроз для Дніпра та області\n👉\n[ ЗАПУСТИТИ ]",
     "source_tier": "secondary"
   }
 ]
