@@ -14,15 +14,15 @@
     "dnipropetrovskaODA/34297",
     "dsns_telegram/84041"
   ],
-  "last_daily_report": "2026-12-26",
-  "last_alert_scan_at": "2026-12-27T05:59:36.776055+00:00",
+  "last_daily_report": "2026-12-27",
+  "last_alert_scan_at": "2026-12-27T06:14:19.238027+00:00",
   "pending_alert_keys": [],
   "last_daily_delivery": {
-    "date": "2026-12-26",
-    "report_sha256": "641b66537a36b5b3c28877218340f62ba43af1eb4989dbd07abcbc42c8418ded",
-    "run_id": "51920581811",
+    "date": "2026-12-27",
+    "report_sha256": "868e95eef7af9ba52b034e3820ec3cf1b55ad7907677c84be2544af886ea113e",
+    "run_id": "52067194308",
     "confirmed_parts": 1,
-    "confirmed_at": "2026-12-26T08:19:43.370100+00:00"
+    "confirmed_at": "2026-12-27T06:14:23.578667+00:00"
   },
   "daily_report_block_notice": "2026-10-26"
 }

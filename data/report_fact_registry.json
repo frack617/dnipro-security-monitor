@@ -1,40 +1,42 @@
 {
   "version": 1,
   "window": {
-    "start": "2026-12-25T08:00:00+02:00",
-    "end": "2026-12-26T08:00:00+02:00"
+    "start": "2026-12-26T08:00:00+02:00",
+    "end": "2026-12-27T08:00:00+02:00"
   },
-  "checked_at": "2026-12-26T08:19:37.107340+00:00",
+  "checked_at": "2026-12-27T06:14:19.238027+00:00",
   "records": [
     {
-      "id": "c91ff3157bb97c00e41e",
+      "id": "d9f8ffeb024a8663b669",
       "section": "2.1",
-      "source_key": "hyevuy_dnepr/104699",
-      "source_url": "https://t.me/hyevuy_dnepr/104699",
-      "published_at": "2026-12-25T06:55:04+00:00",
-      "source_text": "Єврейська громада залишає Запоріжжя та область,\nпочинається евакуація в Дніпро\nчерез атаки росіян, — The Jerusalem Post",
+      "source_key": "truexadnepr/105338",
+      "source_url": "https://t.me/truexadnepr/105338",
+      "published_at": "2026-12-26T06:39:11+00:00",
+      "source_text": "Реактивний БпЛА курсом на Дніпро від Самару. 4 хвилини до підльоту.\nТруха\n⚡️\nДніпро\n|",
       "scope": null,
       "casualty_assertions": [],
-      "numbers": [],
+      "numbers": [
+        "4"
+      ],
       "incident_time": null,
       "incident_time_status": "not_established",
       "reporting_period": null,
       "state": "excluded",
       "reason": "no_asserted_operational_attack_fact",
       "source_refs": [
-        "hyevuy_dnepr/104699"
+        "truexadnepr/105338"
       ],
       "display": null,
       "source_recap_day": false,
       "source_tier": "secondary"
     },
     {
-      "id": "8eae6ba2bd56a0e70d71",
+      "id": "ca3bf5e7dff1265eaefa",
       "section": "2.1",
-      "source_key": "adm_dp/47683",
-      "source_url": "https://t.me/adm_dp/47683",
-      "published_at": "2026-12-25T07:40:04+00:00",
-      "source_text": "Україна. Варта Різдва.\nРіздво в Україні буде. Попри війну, тривоги й обстріли. Бо є ті, хто щодня захищає нашу землю, незалежність і право жити у вільній країні.\nЗавдяки Силам оборони ми можемо зустрічати свята, берегти традиції, збиратися з рідними та передавати дітям відчуття різдвяного дива.\nЦе свято – про вдячність тим, хто зараз на передовій, хто захищає кожен наш день і можливість бути вдома.\nУкраїна варта Різдва. І ми маємо пам’ятати, кому завдячуємо можливістю його зустріти.",
+      "source_key": "truexadnepr/105342",
+      "source_url": "https://t.me/truexadnepr/105342",
+      "published_at": "2026-12-26T06:47:27+00:00",
+      "source_text": "Ще один реактивний БпЛА на затоку біля Підгороднього.\nТруха\n⚡️\nДніпро\n|",
       "scope": null,
       "casualty_assertions": [],
       "numbers": [],
@@ -44,225 +46,307 @@
       "state": "excluded",
       "reason": "no_asserted_operational_attack_fact",
       "source_refs": [
-        "adm_dp/47683"
+        "truexadnepr/105342"
+      ],
+      "display": null,
+      "source_recap_day": false,
+      "source_tier": "secondary"
+    },
+    {
+      "id": "d995ae6d33db165ffc3a",
+      "section": "2.1",
+      "source_key": "truexadnepr/105349",
+      "source_url": "https://t.me/truexadnepr/105349",
+      "published_at": "2026-12-26T07:09:17+00:00",
+      "source_text": "Реактивний БпЛА транзитом в сусідню область.\nТруха\n⚡️\nДніпро\n|",
+      "scope": null,
+      "casualty_assertions": [],
+      "numbers": [],
+      "incident_time": null,
+      "incident_time_status": "not_established",
+      "reporting_period": null,
+      "state": "excluded",
+      "reason": "no_asserted_operational_attack_fact",
+      "source_refs": [
+        "truexadnepr/105349"
+      ],
+      "display": null,
+      "source_recap_day": false,
+      "source_tier": "secondary"
+    },
+    {
+      "id": "109cd1d023e8b0b7a116",
+      "section": "2.1",
+      "source_key": "dnepr_operativ/120503",
+      "source_url": "https://t.me/dnepr_operativ/120503",
+      "published_at": "2026-12-26T07:24:46+00:00",
+      "source_text": "🔴\nЖах! Фото з місця ранкової атаки по Дніпру\n. Вирує сильна пожежа.\nРятувальники вже приборкують полумʼя.\n❤\nInstagram\n🟥\n👇\n@dnepr_operativbot",
+      "scope": null,
+      "casualty_assertions": [],
+      "numbers": [],
+      "incident_time": null,
+      "incident_time_status": "not_established",
+      "reporting_period": null,
+      "state": "excluded",
+      "reason": "no_asserted_operational_attack_fact",
+      "source_refs": [
+        "dnepr_operativ/120503"
+      ],
+      "display": null,
+      "source_recap_day": false,
+      "source_tier": "secondary"
+    },
+    {
+      "id": "4edc5e301a1255b93040",
+      "section": "2.1",
+      "source_key": "truexadnepr/105355",
+      "source_url": "https://t.me/truexadnepr/105355",
+      "published_at": "2026-12-26T08:03:48+00:00",
+      "source_text": "Реактивний БпЛА транзитом через Царичанку на Полтавщину.\nUPD 10:15:\nВідбій.\nТруха\n⚡️\nДніпро\n|",
+      "scope": null,
+      "casualty_assertions": [],
+      "numbers": [
+        "10",
+        "15"
+      ],
+      "incident_time": null,
+      "incident_time_status": "not_established",
+      "reporting_period": null,
+      "state": "excluded",
+      "reason": "no_asserted_operational_attack_fact",
+      "source_refs": [
+        "truexadnepr/105355"
+      ],
+      "display": null,
+      "source_recap_day": false,
+      "source_tier": "secondary"
+    },
+    {
+      "id": "15e641881c2f94ffc55c",
+      "section": "2.1",
+      "source_key": "hyevuy_dnepr/104713",
+      "source_url": "https://t.me/hyevuy_dnepr/104713",
+      "published_at": "2026-12-26T09:35:50+00:00",
+      "source_text": "Кадри з місця ранкової атаки",
+      "scope": null,
+      "casualty_assertions": [],
+      "numbers": [],
+      "incident_time": null,
+      "incident_time_status": "not_established",
+      "reporting_period": null,
+      "state": "excluded",
+      "reason": "no_asserted_operational_attack_fact",
+      "source_refs": [
+        "hyevuy_dnepr/104713"
+      ],
+      "display": null,
+      "source_recap_day": false,
+      "source_tier": "secondary"
+    },
+    {
+      "id": "e6ce77f264de3125296d",
+      "section": "2.1",
+      "source_key": "dnepr_operativ/120508",
+      "source_url": "https://t.me/dnepr_operativ/120508",
+      "published_at": "2026-12-26T09:38:10+00:00",
+      "source_text": "🔴\nЖахливі кадри з місця ранкової атаки по Дніпру\n. Горіло сіно на території приватного підприємства.\nЛіквідація пожежі доки триває.\n❤\nInstagram\n🟥\n👇\n@dnepr_operativbot",
+      "scope": null,
+      "casualty_assertions": [],
+      "numbers": [],
+      "incident_time": null,
+      "incident_time_status": "not_established",
+      "reporting_period": null,
+      "state": "excluded",
+      "reason": "no_asserted_operational_attack_fact",
+      "source_refs": [
+        "dnepr_operativ/120508"
+      ],
+      "display": null,
+      "source_recap_day": false,
+      "source_tier": "secondary"
+    },
+    {
+      "id": "3abc5678f799f60b95b1",
+      "section": "2.1",
+      "source_key": "truexadnepr/105359",
+      "source_url": "https://t.me/truexadnepr/105359",
+      "published_at": "2026-12-26T09:38:30+00:00",
+      "source_text": "Масштабна пожежа виникла на місці ранкової атаки на Дніпро,\n– ЗМІ.\nВнаслідок\nвлучання\nгоріло сіно на території приватного підприємства. На щастя, ніхто не постраждав.\nТруха\n⚡️\nДніпро\n|",
+      "scope": null,
+      "casualty_assertions": [],
+      "numbers": [],
+      "incident_time": null,
+      "incident_time_status": "not_established",
+      "reporting_period": null,
+      "state": "excluded",
+      "reason": "no_asserted_operational_attack_fact",
+      "source_refs": [
+        "truexadnepr/105359"
+      ],
+      "display": null,
+      "source_recap_day": false,
+      "source_tier": "secondary"
+    },
+    {
+      "id": "d6d643cbbfabc7cae711",
+      "section": "2.1",
+      "source_key": "huevuy_nmsk/112483",
+      "source_url": "https://t.me/huevuy_nmsk/112483",
+      "published_at": "2026-12-26T09:45:40+00:00",
+      "source_text": "❗️\nКадри з місця ранкової ворожої атаки у Дніпрі.",
+      "scope": null,
+      "casualty_assertions": [],
+      "numbers": [],
+      "incident_time": null,
+      "incident_time_status": "not_established",
+      "reporting_period": null,
+      "state": "excluded",
+      "reason": "no_asserted_operational_attack_fact",
+      "source_refs": [
+        "huevuy_nmsk/112483"
+      ],
+      "display": null,
+      "source_recap_day": false,
+      "source_tier": "secondary"
+    },
+    {
+      "id": "ec851d5cb6571351919c",
+      "section": "2.1",
+      "source_key": "truexadnepr/105361",
+      "source_url": "https://t.me/truexadnepr/105361",
+      "published_at": "2026-12-26T10:35:42+00:00",
+      "source_text": "Реактивний БпЛА з півночі на Дніпро!\nТруха\n⚡️\nДніпро\n|",
+      "scope": null,
+      "casualty_assertions": [],
+      "numbers": [],
+      "incident_time": null,
+      "incident_time_status": "not_established",
+      "reporting_period": null,
+      "state": "excluded",
+      "reason": "no_asserted_operational_attack_fact",
+      "source_refs": [
+        "truexadnepr/105361"
+      ],
+      "display": null,
+      "source_recap_day": false,
+      "source_tier": "secondary"
+    },
+    {
+      "id": "df6bd9efaca1edab7c94",
+      "section": "2.1",
+      "source_key": "truexadnepr/105372",
+      "source_url": "https://t.me/truexadnepr/105372",
+      "published_at": "2026-12-26T11:53:44+00:00",
+      "source_text": "Реактивний БпЛА на кордоні із Запоріжжям курсом на Солоне.\nТруха\n⚡️\nДніпро\n|",
+      "scope": null,
+      "casualty_assertions": [],
+      "numbers": [],
+      "incident_time": null,
+      "incident_time_status": "not_established",
+      "reporting_period": null,
+      "state": "excluded",
+      "reason": "no_asserted_operational_attack_fact",
+      "source_refs": [
+        "truexadnepr/105372"
+      ],
+      "display": null,
+      "source_recap_day": false,
+      "source_tier": "secondary"
+    },
+    {
+      "id": "5759ef59aa1954a609db",
+      "section": "2.3",
+      "source_key": "gunpvdp/39327",
+      "source_url": "https://t.me/gunpvdp/39327",
+      "published_at": "2026-12-26T12:02:46+00:00",
+      "source_text": "❗️\nДекларування зброї — відповідальний крок до безпеки: поліція закликає громадян дотримуватися закону\nДекларування дає можливість офіційно зареєструвати знайдену зброю та надалі зберігати її відповідно до вимог законодавства.\nУ Дніпрі задекларовано 995 одиниць вогнепальної зброї та понад 865 тисяч набоїв.\n🔸\nДля проходження процедури необхідно звернутися до найближчого підрозділу поліції та надати:\n•письмову заяву;\n•паспорт громадянина України та ідентифікаційний код;\n•витяг про місце реєстрації або проживання;\n•фотокартку розміром 3,5 × 4,5 см.\nПісля подання документів поліцейські проведуть необхідні перевірки та оформлять відповідне повідомлення про декларування.\n☝️\nПравоохоронці нагадують: якщо ви знайшли зброю або боєприпаси, не торкайтеся їх, не переміщуйте та не намагайтеся самостійно перевірити. Повідомте про знахідку за номером 102 і дочекайтеся рекомендацій поліції.\n❗️\n🔸\n•письмову заяву;\n•фотокартку розміром 3,5 × 4,5 см.\n☝️",
+      "scope": null,
+      "casualty_assertions": [],
+      "numbers": [
+        "995",
+        "865",
+        "3",
+        "5",
+        "4",
+        "5",
+        "102",
+        "3",
+        "5",
+        "4",
+        "5"
+      ],
+      "incident_time": null,
+      "incident_time_status": "not_established",
+      "reporting_period": null,
+      "state": "excluded",
+      "reason": "prevention_without_asserted_event",
+      "source_refs": [
+        "gunpvdp/39327"
       ],
       "display": null,
       "source_recap_day": false,
       "source_tier": "primary"
     },
     {
-      "id": "787d522422ff4fa8070f",
-      "section": "1.1",
-      "source_key": "cek_info/4646",
-      "source_url": "https://t.me/cek_info/4646",
-      "published_at": "2026-12-25T08:19:30+00:00",
-      "source_text": "📢\nШановні споживачі! Повідомляємо, що у зв'язку з проведенням ремонтних робіт, 26-27 ГРУДНЯ з 08:00 до 17:00 у м. ЖОВТІ ВОДИ буде припинено подачу електроенергії за адресами:\nвул. Баластна: 1, 3-8, 10-19, 21-27, 30-33, 38-41, 44-70 (парні);\nвул. Богдана Ступки: 1-6, 8-11, 13-22, 24, 26, 28-30, 32-35, 37;\nвул. Володимира Великого: 2, 6, 8-10, 12-19, 19А, 21-25, 27-29, 29А, 29Б, 31, 31А, 32-50, 52-60, 62-94, 97-109 (непарні), 111, 113, 117-127 (непарні), 131, 133, 135, 139, 141;\nвул. Євгена Черняхівського: 1, 3, 5-9, 11, 12, 14-18, 22-24, 26-29, 33-37, 39-41, 43-45, 47-49, 51, 53, 61, 65А, 67-75 (непарні), 79;\nвул. Зоряна: 1-18, 20-30 (парні);\nвул. Лісова: 1, 3-6, 6А, 7-29, 31-41 (непарні), 45, 49, 51;\nвул. Львівська: 1, 2, 2А, 3-11 (непарні), 12-14, 16, 17, 22-25, 27, 31, 33, 34-40 (парні), 41-44, 46, 48-50, 52-54, 56, 58, 62, 64-66, 68-77, 81-85, 87-92, 94, 95, 95А, 96-102, 102А, 103-119, 121-148, 150-153, 155-158, 160-179, 181-186, 188, 190-196, 198, 200-202, 204, 208-220 (парні);\nвул. Осіння: 1-5, 6А, 7-19, 21-23, 25, 27-39, 42-45, 45А, 46-56, 56А, 57, 58, 62-66, 66А, 67, 69, 71, 75-81 (непарні), 85-109 (непарні);\nвул. Підгірна: 1, 2, 2А, 3-8, 10-12, 15-21, 24, 26, 27, 29, 30, 34-47, 49, 51, 53-55, 57, 59-88, 90-98, 100, 101, 102А, 103, 104, 106-108, 110, 112-120, 122-127, 129-132, 134;\nвул. Севастопольська: 2, 3, 5, 7-27, 29-31, 33, 35, 37;\nвул. Степова: 1-33 (непарні), 37-45 (непарні);\nпров. Краснокутський: 1, 2;\nпров. Народний: 1-19, 21-31 (непарні);\nпров. Річковий: 1-7, 8А, 9-56, 58-66, 68-78 (парні);\nпров. Робітничий: 1-13, 15, 19-25 (непарні);\nпров. Тупіковий: 2-8, 10-16 (парні);\nс. МИРОЛЮБІВКА:\nвул. Богдана Хмельницького: 1, 2, 4, 6-10, 12, 16-23, 23А;\nс. ПОЛТАВО-БОГОЛЮБІВКА:\nвул. Степова: 1-3, 5-10, 10А, 11-17, 19, 21-26, 29-35, 38, 40, 42-58, 60-78 (парні), 82-88 (парні), 92, 94, 96, 100-106 (парні), 106А, 110, 112, 116, 118.\n📌\n26 ГРУДНЯ з 10:00 до 13:00 за адресами:\nвул. Михайла Грушевського: 30, 32, 34/1, 34-40 (парні), 40А;\nвул. Ярослава Мудрого: 10.\nДякуємо за розуміння та перепрошуємо за тимчасові незручності\n‼️",
+      "id": "7f1406296d15a1c7afe6",
+      "section": "2.1",
+      "source_key": "truexadnepr/105381",
+      "source_url": "https://t.me/truexadnepr/105381",
+      "published_at": "2026-12-26T14:00:38+00:00",
+      "source_text": "❗️\nОбовʼязкову загальну евакуацію просять оголосити із 7 сіл Дубовиківської громади,\n–\nЗМІ\n.\nЙдеться про такі села Синельниківського району, як: Зелений Гай, Копані, Новоандріївка; Таранове, Крутеньке, Довге, Хвилі.\nЧерез постійні ворожі обстріли ситуація тут, на жаль, погіршується. Відповідне звернення вже направили до ОВА для офіційного оголошення евакуації.\nТруха\n⚡️\nДніпро\n|",
       "scope": null,
       "casualty_assertions": [],
       "numbers": [
-        "26-27",
-        "08",
-        "00",
-        "17",
-        "00",
+        "7"
+      ],
+      "incident_time": null,
+      "incident_time_status": "not_established",
+      "reporting_period": null,
+      "state": "excluded",
+      "reason": "no_asserted_operational_attack_fact",
+      "source_refs": [
+        "truexadnepr/105381"
+      ],
+      "display": null,
+      "source_recap_day": false,
+      "source_tier": "secondary"
+    },
+    {
+      "id": "7a36b52b686ebae1b8c3",
+      "section": "2.1",
+      "source_key": "huevuy_nmsk/112500",
+      "source_url": "https://t.me/huevuy_nmsk/112500",
+      "published_at": "2026-12-26T14:07:01+00:00",
+      "source_text": "⚡️\nНа захист Запоріжжя від російських дронів цього року спрямували 210 млн грн, — Корецький\nТакож у регіоні будують тимчасові переправи через Дніпро та посилюють захист автомобільних доріг від ворожих безпілотників.\nКрім того, Мінфін має розробити механізм компенсації громадам витрат на термінове відновлення об’єктів, пошкоджених унаслідок російських обстрілів.",
+      "scope": null,
+      "casualty_assertions": [],
+      "numbers": [
+        "210"
+      ],
+      "incident_time": null,
+      "incident_time_status": "not_established",
+      "reporting_period": null,
+      "state": "excluded",
+      "reason": "no_asserted_operational_attack_fact",
+      "source_refs": [
+        "huevuy_nmsk/112500"
+      ],
+      "display": null,
+      "source_recap_day": false,
+      "source_tier": "secondary"
+    },
+    {
+      "id": "a8f34659626236ece765",
+      "section": "2.2",
+      "source_key": "dnepr_operativ/120520",
+      "source_url": "https://t.me/dnepr_operativ/120520",
+      "published_at": "2026-12-26T14:20:10+00:00",
+      "source_text": "🎁\nДиректору вінницької фабрики надіслали поштою коробку цукерок із гранатою всередині\n.\nВибуховий пристрій виявила служба безпеки підприємства. Усередині коробки граната Ф-1 із запалом, кільце якого було з’єднане з кришкою.\nПоліція затримала підозрюваного. Ним виявився працівник фабрики. Чоловіку загрожує до 15 років ув’язнення.\n❤\nInstagram\n🟥\n👇\n@dnepr_operativbot",
+      "scope": null,
+      "casualty_assertions": [],
+      "numbers": [
         "1",
-        "3-8",
-        "10-19",
-        "21-27",
-        "30-33",
-        "38-41",
-        "44-70",
-        "1-6",
-        "8-11",
-        "13-22",
-        "24",
-        "26",
-        "28-30",
-        "32-35",
-        "37",
-        "2",
-        "6",
-        "8-10",
-        "12-19",
-        "21-25",
-        "27-29",
-        "31",
-        "32-50",
-        "52-60",
-        "62-94",
-        "97-109",
-        "111",
-        "113",
-        "117-127",
-        "131",
-        "133",
-        "135",
-        "139",
-        "141",
-        "1",
-        "3",
-        "5-9",
-        "11",
-        "12",
-        "14-18",
-        "22-24",
-        "26-29",
-        "33-37",
-        "39-41",
-        "43-45",
-        "47-49",
-        "51",
-        "53",
-        "61",
-        "67-75",
-        "79",
-        "1-18",
-        "20-30",
-        "1",
-        "3-6",
-        "7-29",
-        "31-41",
-        "45",
-        "49",
-        "51",
-        "1",
-        "2",
-        "3-11",
-        "12-14",
-        "16",
-        "17",
-        "22-25",
-        "27",
-        "31",
-        "33",
-        "34-40",
-        "41-44",
-        "46",
-        "48-50",
-        "52-54",
-        "56",
-        "58",
-        "62",
-        "64-66",
-        "68-77",
-        "81-85",
-        "87-92",
-        "94",
-        "95",
-        "96-102",
-        "103-119",
-        "121-148",
-        "150-153",
-        "155-158",
-        "160-179",
-        "181-186",
-        "188",
-        "190-196",
-        "198",
-        "200-202",
-        "204",
-        "208-220",
-        "1-5",
-        "7-19",
-        "21-23",
-        "25",
-        "27-39",
-        "42-45",
-        "46-56",
-        "57",
-        "58",
-        "62-66",
-        "67",
-        "69",
-        "71",
-        "75-81",
-        "85-109",
-        "1",
-        "2",
-        "3-8",
-        "10-12",
-        "15-21",
-        "24",
-        "26",
-        "27",
-        "29",
-        "30",
-        "34-47",
-        "49",
-        "51",
-        "53-55",
-        "57",
-        "59-88",
-        "90-98",
-        "100",
-        "101",
-        "103",
-        "104",
-        "106-108",
-        "110",
-        "112-120",
-        "122-127",
-        "129-132",
-        "134",
-        "2",
-        "3",
-        "5",
-        "7-27",
-        "29-31",
-        "33",
-        "35",
-        "37",
-        "1-33",
-        "37-45",
-        "1",
-        "2",
-        "1-19",
-        "21-31",
-        "1-7",
-        "9-56",
-        "58-66",
-        "68-78",
-        "1-13",
-        "15",
-        "19-25",
-        "2-8",
-        "10-16",
-        "1",
-        "2",
-        "4",
-        "6-10",
-        "12",
-        "16-23",
-        "1-3",
-        "5-10",
-        "11-17",
-        "19",
-        "21-26",
-        "29-35",
-        "38",
-        "40",
-        "42-58",
-        "60-78",
-        "82-88",
-        "92",
-        "94",
-        "96",
-        "100-106",
-        "110",
-        "112",
-        "116",
-        "118",
-        "26",
-        "10",
-        "00",
-        "13",
-        "00",
-        "30",
-        "32",
-        "34",
-        "1",
-        "34-40",
-        "10"
+        "15"
       ],
       "incident_time": null,
       "incident_time_status": "not_established",
@@ -270,98 +354,19 @@
       "state": "excluded",
       "reason": "outside_region",
       "source_refs": [
-        "cek_info/4646"
-      ],
-      "display": null,
-      "source_recap_day": false,
-      "source_tier": "primary"
-    },
-    {
-      "id": "8c83649f1aa7eb27c5d2",
-      "section": "2.1",
-      "source_key": "dnepr_operativ/120481",
-      "source_url": "https://t.me/dnepr_operativ/120481",
-      "published_at": "2026-12-25T11:37:31+00:00",
-      "source_text": "😡\nрф звинувачує Україну в порушенні різдвяного перемир’я\n.\nУ міноборони росії заявляють, що їхні війська нібито дотримуються режиму тиші та відкривають вогонь лише у відповідь.\nУ кремлі також заявили, що про продовження перемир’я після свят не йдеться. За їхніми словами, узгоджено лише три тимчасові періоди тиші.\nНагадаємо, п%дари сьогодні\nпонад 500 разів обстрілювали\nЗапорізьку область.\n❤\nInstagram\n🟥\n👇\n@dnepr_operativbot",
-      "scope": null,
-      "casualty_assertions": [],
-      "numbers": [
-        "500"
-      ],
-      "incident_time": null,
-      "incident_time_status": "not_established",
-      "reporting_period": null,
-      "state": "excluded",
-      "reason": "no_asserted_operational_attack_fact",
-      "source_refs": [
-        "dnepr_operativ/120481"
+        "dnepr_operativ/120520"
       ],
       "display": null,
       "source_recap_day": false,
       "source_tier": "secondary"
     },
     {
-      "id": "308d4e8811543da46bb1",
-      "section": "1.1",
-      "source_key": "SBUkr/19404",
-      "source_url": "https://t.me/SBUkr/19404",
-      "published_at": "2026-12-25T12:00:02+00:00",
-      "source_text": "За матеріалами СБУ 15 років тюрми отримав зрадник, який провів колону рашистів у тил ЗСУ під час захоплення Херсонщини у 2022 році\nЗа доказовою базою контррозвідки та слідчих Служби безпеки 15 років ув’язнення з конфіскацією майна отримав зрадник, який допомагав ворогу захоплювати правобережжя Херсонщини на початку повномасштабної війни.\nЯк з’ясувало розслідування, під час вторгнення збройних угруповань рф у 2022 році він показав рашистам «обхідний» шлях, щоб вдарити у тил Сил оборони в районі Високопілля.\nДля цього фігурант на власному авто провів колону російської військової техніки поза мостами та автошляхами, що були заблоковані українськими захисниками.\nКонтррозвідники СБУ викрили зрадника і затримали його наприкінці березня 2022 року на території Бериславського району.\nЗа матеріалами справи, ним виявився місцевий безробітний, який добровільно перейшов на бік ворога після захоплення громади.\nВстановлено, що, крім «супроводження» бронетехніки рф, зрадник надавав окупаційним угрупованням адреси проживання односельців, які допомагали Силам оборони.\nЗа його «наведенням» рашисти викрадали людей і грабували їхнє майно, зокрема транспортні засоби, які потім використовували диверсійно-розвідувальні групи країни-агресора.\nТакож фігурант відстежував для ворога розташування українських блокпостів та маршрути руху українських військ на Криворізькому напрямку.\nЗа матеріалами Служби безпеки суд визнав його винним за ч. 2 ст. 111 Кримінального кодексу України (державна зрада, вчинена в умовах воєнного стану).\nРозслідування проводили співробітники Управління СБУ в Херсонській області за процесуального керівництва Херсонської обласної прокуратури.",
-      "scope": null,
-      "casualty_assertions": [],
-      "numbers": [
-        "15",
-        "2022",
-        "15",
-        "2022",
-        "2022",
-        "2",
-        "111"
-      ],
-      "incident_time": null,
-      "incident_time_status": "not_established",
-      "reporting_period": null,
-      "state": "review",
-      "reason": "mixed_national_prose",
-      "source_refs": [
-        "SBUkr/19404"
-      ],
-      "display": null,
-      "source_recap_day": false,
-      "source_tier": "primary"
-    },
-    {
-      "id": "9f9f6fcedb3e19939847",
+      "id": "571cd424f58e87b78f6c",
       "section": "2.1",
-      "source_key": "truexadnepr/105312",
-      "source_url": "https://t.me/truexadnepr/105312",
-      "published_at": "2026-12-25T13:39:42+00:00",
-      "source_text": "Фіксують пуски БпЛА типу «Шахед» з т.о. Криму\n, – голова Херсонської ОВА.\nНагадаю, так зване «перемирʼя» має закінчитись сьогодні о 23:00.\nТруха\n⚡️\nДніпро\n|",
-      "scope": null,
-      "casualty_assertions": [],
-      "numbers": [
-        "23",
-        "00"
-      ],
-      "incident_time": null,
-      "incident_time_status": "not_established",
-      "reporting_period": null,
-      "state": "excluded",
-      "reason": "no_asserted_operational_attack_fact",
-      "source_refs": [
-        "truexadnepr/105312"
-      ],
-      "display": null,
-      "source_recap_day": false,
-      "source_tier": "secondary"
-    },
-    {
-      "id": "567e40003dd9d9ac0c11",
-      "section": "1.1",
-      "source_key": "huevuy_nmsk/112452",
-      "source_url": "https://t.me/huevuy_nmsk/112452",
-      "published_at": "2026-12-25T17:25:57+00:00",
-      "source_text": "Ми витратили багато часу, щоб посадити Україну та росію за стіл переговорів. Жодна зі сторін не готова йти на поступки, особливо росія,\n— Рубіо",
+      "source_key": "truexadnepr/105387",
+      "source_url": "https://t.me/truexadnepr/105387",
+      "published_at": "2026-12-26T16:12:13+00:00",
+      "source_text": "Реактивний БпЛА транзитом на Полтавщину.\nТруха\n⚡️\nДніпро\n|",
       "scope": null,
       "casualty_assertions": [],
       "numbers": [],
@@ -369,45 +374,280 @@
       "incident_time_status": "not_established",
       "reporting_period": null,
       "state": "excluded",
-      "reason": "background_without_current_incident",
+      "reason": "no_asserted_operational_attack_fact",
       "source_refs": [
-        "huevuy_nmsk/112452"
+        "truexadnepr/105387"
       ],
       "display": null,
       "source_recap_day": false,
       "source_tier": "secondary"
     },
     {
-      "id": "662793ba7b22cf6eb605",
-      "section": "1.1",
-      "source_key": "dnepr_operativ/120487",
-      "source_url": "https://t.me/dnepr_operativ/120487",
-      "published_at": "2026-12-25T17:46:12+00:00",
-      "source_text": "🎄\n🫡\n🇺🇦\n155 ОМБр воює на землі «Щедрика»\nНа Покровському напрямку штурми не вщухають навіть на Різдво. Наші бійці разом із побратимами щодня відбивають атаки та тримають оборону.\nКолись мирний Покровськ сьогодні в руїнах від тисяч авіабомб. Саме тут Микола Леонтович працював над «Щедриком», який тепер знає весь світ.\nРіздво буде — бо є ті, хто його боронить\n🇺🇦\n❤\nInstagram\n🟥\n👇\n@dnepr_operativbot",
+      "id": "dfaa59c2a3f20fe47f35",
+      "section": "2.1",
+      "source_key": "dnepr_operativ/120530",
+      "source_url": "https://t.me/dnepr_operativ/120530",
+      "published_at": "2026-12-26T16:32:52+00:00",
+      "source_text": "У Дніпрі внаслідок влучання безпілотника на території приватного підприємства згоріло сіно.",
+      "scope": null,
+      "casualty_assertions": [],
+      "numbers": [],
+      "incident_time": null,
+      "incident_time_status": "not_established",
+      "reporting_period": null,
+      "state": "excluded",
+      "reason": "no_asserted_operational_attack_fact",
+      "source_refs": [
+        "dnepr_operativ/120530"
+      ],
+      "display": null,
+      "source_recap_day": false,
+      "source_tier": "secondary"
+    },
+    {
+      "id": "2e1cbc76ff3ff3122d37",
+      "section": "2.1",
+      "source_key": "dsns_telegram/84041",
+      "source_url": "https://t.me/dsns_telegram/84041",
+      "published_at": "2026-12-26T16:41:48+00:00",
+      "source_text": "#Дніпропетровщина\n: внаслідок російської атаки на Дніпро на території підприємства загорілося сіно в тюках\nНа місці ще тривають роботи з ліквідації наслідків атаки. Залучено майже 100 рятувальників та 20 одиниць техніки ДСНС.\n#Дніпропетровщина",
       "scope": null,
       "casualty_assertions": [],
       "numbers": [
-        "155"
+        "100",
+        "20"
       ],
       "incident_time": null,
       "incident_time_status": "not_established",
       "reporting_period": null,
       "state": "excluded",
-      "reason": "ceremony_without_asserted_operational_consequence",
+      "reason": "no_asserted_operational_attack_fact",
       "source_refs": [
-        "dnepr_operativ/120487"
+        "dsns_telegram/84041"
+      ],
+      "display": null,
+      "source_recap_day": false,
+      "source_tier": "primary"
+    },
+    {
+      "id": "4dcc9f1e3ea77506d8a3",
+      "section": "2.1",
+      "source_key": "hyevuy_dnepr/104717",
+      "source_url": "https://t.me/hyevuy_dnepr/104717",
+      "published_at": "2026-12-26T16:46:59+00:00",
+      "source_text": "У Дніпрі триває ліквідація пожежі на місці ранкової атаки РФ. На території підприємства загорілося сіно в тюках. Залучено майже 100 рятувальників та 20 одиниць техніки",
+      "scope": null,
+      "casualty_assertions": [],
+      "numbers": [
+        "100",
+        "20"
+      ],
+      "incident_time": null,
+      "incident_time_status": "not_established",
+      "reporting_period": null,
+      "state": "excluded",
+      "reason": "no_asserted_operational_attack_fact",
+      "source_refs": [
+        "hyevuy_dnepr/104717"
       ],
       "display": null,
       "source_recap_day": false,
       "source_tier": "secondary"
     },
     {
-      "id": "ee282a8ea081bb66e10c",
+      "id": "eefd65f4971d50546c5f",
       "section": "2.1",
-      "source_key": "huevuy_nmsk/112458",
-      "source_url": "https://t.me/huevuy_nmsk/112458",
-      "published_at": "2026-12-25T19:01:01+00:00",
-      "source_text": "😢\nУже тиждень жителі острова Хортиця в Запоріжжі залишаються без світла, газу та опалення через російські обстріли\nПопри складну ситуацію, на острові досі перебувають близько тисячі людей. У деяких квартирах температура опустилася до +5°C. Мешканці змушені спати в зимовому одязі, а їжу готувати на вогнищах просто неба.\nПотрапити на острів аварійні бригади та волонтери змогли лише під час різдвяного перемир’я.",
+      "source_key": "dnepr_operativ/120532",
+      "source_url": "https://t.me/dnepr_operativ/120532",
+      "published_at": "2026-12-26T16:52:27+00:00",
+      "source_text": "🔴\nУ Дніпрі продовжують ліквідовувати наслідки російської атаки\n. На території підприємства\nзагорілося сіно в тюках\n.\nДо робіт залучили майже 100 рятувальників та 20 одиниць техніки ДСНС.\n❤\nInstagram\n🟥\n👇\n@dnepr_operativbot",
+      "scope": null,
+      "casualty_assertions": [],
+      "numbers": [
+        "100",
+        "20"
+      ],
+      "incident_time": null,
+      "incident_time_status": "not_established",
+      "reporting_period": null,
+      "state": "excluded",
+      "reason": "no_asserted_operational_attack_fact",
+      "source_refs": [
+        "dnepr_operativ/120532"
+      ],
+      "display": null,
+      "source_recap_day": false,
+      "source_tier": "secondary"
+    },
+    {
+      "id": "c30b504c90d3322b2abc",
+      "section": "2.1",
+      "source_key": "truexadnepr/105389",
+      "source_url": "https://t.me/truexadnepr/105389",
+      "published_at": "2026-12-26T16:52:37+00:00",
+      "source_text": "Досі триває ліквідація пожежі після атаки рф по Дніпру,\n– ДСНС.\nРеактивний БпЛА впав на території приватного підприємства, там загорілося сіно.\nДо гасіння залучено 100 рятувальників та 20 одиниць техніки.",
+      "scope": null,
+      "casualty_assertions": [],
+      "numbers": [
+        "100",
+        "20"
+      ],
+      "incident_time": null,
+      "incident_time_status": "not_established",
+      "reporting_period": null,
+      "state": "excluded",
+      "reason": "no_asserted_operational_attack_fact",
+      "source_refs": [
+        "truexadnepr/105389"
+      ],
+      "display": null,
+      "source_recap_day": false,
+      "source_tier": "secondary"
+    },
+    {
+      "id": "2676e493bbda99ef33af",
+      "section": "2.1",
+      "source_key": "truexadnepr/105396",
+      "source_url": "https://t.me/truexadnepr/105396",
+      "published_at": "2026-12-26T17:39:23+00:00",
+      "source_text": "Реактивний БпЛА транзитом на Полтавщину через Царичанку.\nUPD 19:54:\nВідбій.\nТруха\n⚡️\nДніпро\n|",
+      "scope": null,
+      "casualty_assertions": [],
+      "numbers": [
+        "19",
+        "54"
+      ],
+      "incident_time": null,
+      "incident_time_status": "not_established",
+      "reporting_period": null,
+      "state": "excluded",
+      "reason": "no_asserted_operational_attack_fact",
+      "source_refs": [
+        "truexadnepr/105396"
+      ],
+      "display": null,
+      "source_recap_day": false,
+      "source_tier": "secondary"
+    },
+    {
+      "id": "3ab3b874d73b425990ed",
+      "section": "2.1",
+      "source_key": "huevuy_nmsk/112519",
+      "source_url": "https://t.me/huevuy_nmsk/112519",
+      "published_at": "2026-12-26T17:51:29+00:00",
+      "source_text": "Дніпропетровщина: сталася аварія через атаку на енергетичний обʼєкт\nНаразі без світла Дніпро, Дніпровський, Самарівський та Камʼянський райони, а також частково Кривий Ріг та Криворізький район.\nЕнергетики вже роблять усе можливе, аби якнайшвидше повернути світло. У першу чергу заживлюватимемо критичну інфраструктуру.\nПаралельно працюємо над поверненням світла в оселі мешканців.\n💛\nДТЕК",
+      "scope": null,
+      "casualty_assertions": [],
+      "numbers": [],
+      "incident_time": null,
+      "incident_time_status": "not_established",
+      "reporting_period": null,
+      "state": "excluded",
+      "reason": "no_asserted_operational_attack_fact",
+      "source_refs": [
+        "huevuy_nmsk/112519"
+      ],
+      "display": null,
+      "source_recap_day": false,
+      "source_tier": "secondary"
+    },
+    {
+      "id": "ab358819110aa5341463",
+      "section": "2.1",
+      "source_key": "truexadnepr/105397",
+      "source_url": "https://t.me/truexadnepr/105397",
+      "published_at": "2026-12-26T17:51:59+00:00",
+      "source_text": "Аварія через атаку на енергетичний обʼєкт сталася на Дніпропетровщині\n, –\nДТЕК\n.\nНаразі без світла Дніпро, Дніпровський, Самарівський та Камʼянський райони, а також частково Кривий Ріг та Криворізький район.\nТруха\n⚡️\nДніпро\n|",
+      "scope": null,
+      "casualty_assertions": [],
+      "numbers": [],
+      "incident_time": null,
+      "incident_time_status": "not_established",
+      "reporting_period": null,
+      "state": "excluded",
+      "reason": "no_asserted_operational_attack_fact",
+      "source_refs": [
+        "truexadnepr/105397"
+      ],
+      "display": null,
+      "source_recap_day": false,
+      "source_tier": "secondary"
+    },
+    {
+      "id": "b84c14b8f9cfd9a3b412",
+      "section": "2.1",
+      "source_key": "dnepr_operativ/120541",
+      "source_url": "https://t.me/dnepr_operativ/120541",
+      "published_at": "2026-12-26T17:53:00+00:00",
+      "source_text": "⚠️\nС\nталася аварія через атаку на енергетичний обʼєкт Дніпропетровщини - ДТЕК\nНаразі без світла Дніпро, Дніпровський, Самарівський та Камʼянський райони, а також частково Кривий Ріг та Криворізький район.\nЕнергетики вже роблять усе можливе, аби якнайшвидше повернути світло. У першу чергу заживлюватимемо критичну інфраструктуру.\n❤\nInstagram\n🟥\n👇\n@dnepr_operativbot",
+      "scope": null,
+      "casualty_assertions": [],
+      "numbers": [],
+      "incident_time": null,
+      "incident_time_status": "not_established",
+      "reporting_period": null,
+      "state": "excluded",
+      "reason": "no_asserted_operational_attack_fact",
+      "source_refs": [
+        "dnepr_operativ/120541"
+      ],
+      "display": null,
+      "source_recap_day": false,
+      "source_tier": "secondary"
+    },
+    {
+      "id": "c6206e31eda8c8e2d9ea",
+      "section": "2.1",
+      "source_key": "dnepr_operativ/120545",
+      "source_url": "https://t.me/dnepr_operativ/120545",
+      "published_at": "2026-12-26T18:21:55+00:00",
+      "source_text": "🔥\nНа тюках із сіном досі триває масштабна пожежа після атаки.\nВогонь приборкують понад 100 рятувальників.\n❤\nInstagram\n🟥\n👇\n@dnepr_operativbot",
+      "scope": null,
+      "casualty_assertions": [],
+      "numbers": [
+        "100"
+      ],
+      "incident_time": null,
+      "incident_time_status": "not_established",
+      "reporting_period": null,
+      "state": "excluded",
+      "reason": "no_asserted_operational_attack_fact",
+      "source_refs": [
+        "dnepr_operativ/120545"
+      ],
+      "display": null,
+      "source_recap_day": false,
+      "source_tier": "secondary"
+    },
+    {
+      "id": "e5b008bf2a7dabd1d031",
+      "section": "2.1",
+      "source_key": "truexadnepr/105404",
+      "source_url": "https://t.me/truexadnepr/105404",
+      "published_at": "2026-12-26T19:20:41+00:00",
+      "source_text": "Реактивний БпЛА на Любимівку/Кодаки.\nТруха\n⚡️\nДніпро\n|",
+      "scope": null,
+      "casualty_assertions": [],
+      "numbers": [],
+      "incident_time": null,
+      "incident_time_status": "not_established",
+      "reporting_period": null,
+      "state": "excluded",
+      "reason": "no_asserted_operational_attack_fact",
+      "source_refs": [
+        "truexadnepr/105404"
+      ],
+      "display": null,
+      "source_recap_day": false,
+      "source_tier": "secondary"
+    },
+    {
+      "id": "203f300c3cfd064c135a",
+      "section": "2.1",
+      "source_key": "huevuy_nmsk/112526",
+      "source_url": "https://t.me/huevuy_nmsk/112526",
+      "published_at": "2026-12-26T19:55:01+00:00",
+      "source_text": "Момент падіння реактивного БПЛА «Герань-5» у Польщі",
       "scope": null,
       "casualty_assertions": [],
       "numbers": [
@@ -419,27 +659,24 @@
       "state": "excluded",
       "reason": "no_asserted_operational_attack_fact",
       "source_refs": [
-        "huevuy_nmsk/112458"
+        "huevuy_nmsk/112526"
       ],
       "display": null,
       "source_recap_day": false,
       "source_tier": "secondary"
     },
     {
-      "id": "339010a35ce77d6305c6",
+      "id": "a68997a8785729a0a412",
       "section": "2.1",
-      "source_key": "truexadnepr/105320",
-      "source_url": "https://t.me/truexadnepr/105320",
-      "published_at": "2026-12-25T20:35:13+00:00",
-      "source_text": "❗\n❗\n❗\nВисока загроза ракетного обстрілу після 23:00\n,\nтому радимо заздалегідь підписатися на\nсистему сповіщення\nпро загрози.\n🟢\nЦе оновлена система моніторингу ракет та БПЛА в режимі LIVE.\nПрограма автоматично визначає ваше місто\n, а якщо ціль летить у вашому напрямку, ви її побачите у смартфоні.\n🚨\nПідключення займає 2 секунди, для цього натисніть на кнопку підключитись —\nПІДКЛЮЧИТИСЬ\n*понад 900 000 українців вже підключились\n#реклама\nНе ігноруйте офіційні сигнали повітряної тривоги.",
+      "source_key": "truexadnepr/105410",
+      "source_url": "https://t.me/truexadnepr/105410",
+      "published_at": "2026-12-26T20:30:02+00:00",
+      "source_text": "❗️\nІгнор не на часі — сьогодні готуємось спати в укриттях\nВорог ймовірно запустить велику кількість Шахедів та готує до вильоту авіацію\nЩоб сьогодні вберегти себе та своїх рідних треба зробити всього дві речі:\n1. Перебувати в укритті\n2.\nДодатись\nдо групи інформування та відслідковувати цілі в режимі LIVE\n#реклама\n‼️\nВідслідковувати цілі єдине що може врятувати цілі —\nдодавайтесь\nпоки не пізно\n👇🏻",
       "scope": null,
       "casualty_assertions": [],
       "numbers": [
-        "23",
-        "00",
-        "2",
-        "900",
-        "000"
+        "1",
+        "2"
       ],
       "incident_time": null,
       "incident_time_status": "not_established",
@@ -447,143 +684,307 @@
       "state": "excluded",
       "reason": "no_asserted_operational_attack_fact",
       "source_refs": [
-        "truexadnepr/105320"
+        "truexadnepr/105410"
       ],
       "display": null,
       "source_recap_day": false,
       "source_tier": "secondary"
     },
     {
-      "id": "b777464a55ac95cad30b",
+      "id": "e2e263d094d55d9479ba",
       "section": "2.1",
-      "source_key": "dnepr_operativ/120488",
-      "source_url": "https://t.me/dnepr_operativ/120488",
-      "published_at": "2026-12-25T21:14:21+00:00",
-      "source_text": "На Запоріжжі дрон атакував цивільне авто. Загинула жінка, двоє чоловіків, які намагалися евакуюватися, поранені.",
+      "source_key": "truexadnepr/105413",
+      "source_url": "https://t.me/truexadnepr/105413",
+      "published_at": "2026-12-26T22:37:47+00:00",
+      "source_text": "Загроза РБпЛА.\nUPD 02:33:\nвідбій.\nТруха\n⚡️\nДніпро\n|",
       "scope": null,
-      "casualty_assertions": [
-        1
+      "casualty_assertions": [],
+      "numbers": [
+        "02",
+        "33"
       ],
-      "numbers": [],
       "incident_time": null,
       "incident_time_status": "not_established",
       "reporting_period": null,
       "state": "excluded",
-      "reason": "outside_region",
+      "reason": "no_asserted_operational_attack_fact",
       "source_refs": [
-        "dnepr_operativ/120488"
+        "truexadnepr/105413"
       ],
       "display": null,
       "source_recap_day": false,
       "source_tier": "secondary"
     },
     {
-      "id": "708dbe9d9ff1025c73e2",
+      "id": "42b4e64bfe0f1ca91bc9",
       "section": "2.1",
-      "source_key": "dnepr_operativ/120488",
-      "source_url": "https://t.me/dnepr_operativ/120488",
-      "published_at": "2026-12-25T21:14:21+00:00",
-      "source_text": "На Херсонщині через атаки дронів постраждали п’ятеро людей.",
-      "scope": null,
-      "casualty_assertions": [
-        5
-      ],
-      "numbers": [],
-      "incident_time": null,
-      "incident_time_status": "not_established",
-      "reporting_period": null,
-      "state": "excluded",
-      "reason": "outside_region",
-      "source_refs": [
-        "dnepr_operativ/120488"
-      ],
-      "display": null,
-      "source_recap_day": false,
-      "source_tier": "secondary"
-    },
-    {
-      "id": "74264f593aeb79533d2b",
-      "section": "2.1",
-      "source_key": "dnipropetrovskaODA/34283",
-      "source_url": "https://t.me/dnipropetrovskaODA/34283",
-      "published_at": "2026-12-26T05:30:24+00:00",
-      "source_text": "",
-      "scope": "Дніпропетровська область",
+      "source_key": "dnipropetrovskaODA/34295",
+      "source_url": "https://t.me/dnipropetrovskaODA/34295",
+      "published_at": "2026-12-26T16:30:44+00:00",
+      "source_text": "По Дніпру противник поцілив безпілотником. На території приватного підприємства згоріло сіно.",
+      "scope": "По Дніпру",
       "casualty_assertions": [],
       "numbers": [],
       "incident_time": null,
       "incident_time_status": "regional_bulletin_period",
-      "reporting_period": "2026-12-26T07:30:00+02:00",
+      "reporting_period": "2026-12-26T18:30:00+02:00",
       "state": "included",
       "reason": null,
       "source_refs": [
-        "dnipropetrovskaODA/34283"
+        "dnipropetrovskaODA/34295"
       ],
-      "display": "Обласне зведення на 07:30 26.12.2026: .",
-      "source_recap_day": false,
-      "source_tier": "primary",
-      "claims": []
-    },
-    {
-      "id": "fff86656350954472be7",
-      "section": "2.1",
-      "source_key": "dnipropetrovskaODA/34283",
-      "source_url": "https://t.me/dnipropetrovskaODA/34283",
-      "published_at": "2026-12-26T05:30:24+00:00",
-      "source_text": "Після опівночі ворог атакував безпілотником Синельниківський район. У Славгородській громаді на території приватного домоволодіння виникла пожежа. Є руйнування.",
-      "scope": "Після опівночі",
-      "casualty_assertions": [],
-      "numbers": [],
-      "incident_time": null,
-      "incident_time_status": "regional_bulletin_period",
-      "reporting_period": "2026-12-26T07:30:00+02:00",
-      "state": "included",
-      "reason": null,
-      "source_refs": [
-        "dnipropetrovskaODA/34283"
-      ],
-      "display": "Після опівночі ворог атакував безпілотником Синельниківський район. У Славгородській громаді на території приватного домоволодіння виникла пожежа. Є руйнування.",
+      "display": "По Дніпру противник поцілив безпілотником. На території приватного підприємства згоріло сіно.",
       "source_recap_day": false,
       "source_tier": "primary",
       "claims": [
         {
-          "id": "6073052c63ff29d0f2120bcc",
-          "source_key": "dnipropetrovskaODA/34283",
-          "source_text": "Після опівночі ворог атакував безпілотником Синельниківський район.",
+          "id": "cc76e2ad582070c3ca6c3617",
+          "source_key": "dnipropetrovskaODA/34295",
+          "source_text": "По Дніпру противник поцілив безпілотником.",
           "source_span": {
             "basis": "normalized_selection",
             "start": 0,
-            "end": 67
+            "end": 42
           },
           "numeric_surfaces": [],
           "quantity_roles": {},
-          "published_at": "2026-12-26T05:30:24+00:00",
-          "reporting_period": "2026-12-26T07:30:00+02:00",
-          "scope": "Після опівночі",
+          "published_at": "2026-12-26T16:30:44+00:00",
+          "reporting_period": "2026-12-26T18:30:00+02:00",
+          "scope": "По Дніпру",
           "predicates": [
             "attack"
           ],
           "certainty": "asserted",
           "disposition": "required",
           "reason": "source_consequence_or_opaque",
-          "place": "Синельниківський район"
+          "place": "Дніпро"
         },
         {
-          "id": "285da3b18a9ea5c6536fec6b",
-          "source_key": "dnipropetrovskaODA/34283",
-          "source_text": "У Славгородській громаді на території приватного домоволодіння виникла пожежа.",
+          "id": "fbde5f2a7d5155941d56e3bc",
+          "source_key": "dnipropetrovskaODA/34295",
+          "source_text": "На території приватного підприємства згоріло сіно.",
           "source_span": {
             "basis": "normalized_selection",
-            "start": 68,
-            "end": 146
+            "start": 43,
+            "end": 93
           },
           "numeric_surfaces": [],
           "quantity_roles": {},
-          "published_at": "2026-12-26T05:30:24+00:00",
-          "reporting_period": "2026-12-26T07:30:00+02:00",
-          "scope": "Після опівночі",
+          "published_at": "2026-12-26T16:30:44+00:00",
+          "reporting_period": "2026-12-26T18:30:00+02:00",
+          "scope": "По Дніпру",
           "predicates": [
-            "fire"
+            "opaque"
+          ],
+          "certainty": "asserted",
+          "disposition": "required",
+          "reason": "source_consequence_or_opaque",
+          "place": "Дніпро"
+        }
+      ]
+    },
+    {
+      "id": "c51cd1e29d797687bd72",
+      "section": "2.1",
+      "source_key": "dnipropetrovskaODA/34295",
+      "source_url": "https://t.me/dnipropetrovskaODA/34295",
+      "published_at": "2026-12-26T16:30:44+00:00",
+      "source_text": "Нікопольський район. У Мирівській громаді поранено 70-річного чоловіка. У тяжкому стані його госпіталізували до лікарні. У Нікополі внаслідок влучання зайнялися гараж і легковий автомобіль. Також ворог завдавав ударів по Марганцю та Покровській громаді.",
+      "scope": "Нікопольський район",
+      "casualty_assertions": [],
+      "numbers": [
+        "70"
+      ],
+      "incident_time": null,
+      "incident_time_status": "regional_bulletin_period",
+      "reporting_period": "2026-12-26T18:30:00+02:00",
+      "state": "included",
+      "reason": null,
+      "source_refs": [
+        "dnipropetrovskaODA/34295"
+      ],
+      "display": "У Мирівській громаді поранено 70-річного чоловіка. У тяжкому стані його госпіталізували до лікарні. У Нікополі внаслідок влучання зайнялися гараж і легковий автомобіль. Також ворог завдавав ударів по Марганцю та Покровській громаді.",
+      "source_recap_day": false,
+      "source_tier": "primary",
+      "claims": [
+        {
+          "id": "c052f944206eeef0528cc4af",
+          "source_key": "dnipropetrovskaODA/34295",
+          "source_text": "Нікопольський район.",
+          "source_span": {
+            "basis": "normalized_selection",
+            "start": 0,
+            "end": 20
+          },
+          "numeric_surfaces": [],
+          "quantity_roles": {},
+          "published_at": "2026-12-26T16:30:44+00:00",
+          "reporting_period": "2026-12-26T18:30:00+02:00",
+          "scope": "Нікопольський район",
+          "predicates": [
+            "opaque"
+          ],
+          "certainty": "asserted",
+          "disposition": "excluded",
+          "reason": "complete_non_operational_formula",
+          "place": "Нікопольщина"
+        },
+        {
+          "id": "3a766dddbcae7e7a1862fa8a",
+          "source_key": "dnipropetrovskaODA/34295",
+          "source_text": "У Мирівській громаді поранено 70-річного чоловіка.",
+          "source_span": {
+            "basis": "normalized_selection",
+            "start": 21,
+            "end": 71
+          },
+          "numeric_surfaces": [
+            "70"
+          ],
+          "quantity_roles": {},
+          "published_at": "2026-12-26T16:30:44+00:00",
+          "reporting_period": "2026-12-26T18:30:00+02:00",
+          "scope": "Нікопольський район",
+          "predicates": [
+            "casualty"
+          ],
+          "certainty": "asserted",
+          "disposition": "required",
+          "reason": "source_consequence_or_opaque",
+          "place": "Нікопольщина"
+        },
+        {
+          "id": "3433afce843266168082de16",
+          "source_key": "dnipropetrovskaODA/34295",
+          "source_text": "У тяжкому стані його госпіталізували до лікарні.",
+          "source_span": {
+            "basis": "normalized_selection",
+            "start": 72,
+            "end": 120
+          },
+          "numeric_surfaces": [],
+          "quantity_roles": {},
+          "published_at": "2026-12-26T16:30:44+00:00",
+          "reporting_period": "2026-12-26T18:30:00+02:00",
+          "scope": "Нікопольський район",
+          "predicates": [
+            "casualty"
+          ],
+          "certainty": "asserted",
+          "disposition": "required",
+          "reason": "source_consequence_or_opaque",
+          "place": "Нікопольщина"
+        },
+        {
+          "id": "b85cdf294ffe5ea2abcdf0a7",
+          "source_key": "dnipropetrovskaODA/34295",
+          "source_text": "У Нікополі внаслідок влучання зайнялися гараж і легковий автомобіль.",
+          "source_span": {
+            "basis": "normalized_selection",
+            "start": 121,
+            "end": 189
+          },
+          "numeric_surfaces": [],
+          "quantity_roles": {},
+          "published_at": "2026-12-26T16:30:44+00:00",
+          "reporting_period": "2026-12-26T18:30:00+02:00",
+          "scope": "Нікопольський район",
+          "predicates": [
+            "attack"
+          ],
+          "certainty": "asserted",
+          "disposition": "required",
+          "reason": "source_consequence_or_opaque",
+          "place": "Нікополь"
+        },
+        {
+          "id": "f63ee73388a0fb3571328b71",
+          "source_key": "dnipropetrovskaODA/34295",
+          "source_text": "Також ворог завдавав ударів по Марганцю та Покровській громаді.",
+          "source_span": {
+            "basis": "normalized_selection",
+            "start": 190,
+            "end": 253
+          },
+          "numeric_surfaces": [],
+          "quantity_roles": {},
+          "published_at": "2026-12-26T16:30:44+00:00",
+          "reporting_period": "2026-12-26T18:30:00+02:00",
+          "scope": "Нікопольський район",
+          "predicates": [
+            "opaque"
+          ],
+          "certainty": "asserted",
+          "disposition": "required",
+          "reason": "source_consequence_or_opaque",
+          "place": "Нікополь"
+        }
+      ]
+    },
+    {
+      "id": "1624a6c9e4a71c7f5013",
+      "section": "2.1",
+      "source_key": "dnipropetrovskaODA/34295",
+      "source_url": "https://t.me/dnipropetrovskaODA/34295",
+      "published_at": "2026-12-26T16:30:44+00:00",
+      "source_text": "Синельниківський район. У Слов’янській громаді травми отримали п’ятеро людей. Дніпропетровщина 26 грудня 18:30",
+      "scope": "Синельниківський район",
+      "casualty_assertions": [],
+      "numbers": [
+        "26",
+        "18",
+        "30"
+      ],
+      "incident_time": null,
+      "incident_time_status": "regional_bulletin_period",
+      "reporting_period": "2026-12-26T18:30:00+02:00",
+      "state": "included",
+      "reason": null,
+      "source_refs": [
+        "dnipropetrovskaODA/34295"
+      ],
+      "display": "У Слов’янській громаді травми отримали п’ятеро людей. Дніпропетровщина 26 грудня 18:30.",
+      "source_recap_day": false,
+      "source_tier": "primary",
+      "claims": [
+        {
+          "id": "fb00e5d86c2928a13462441a",
+          "source_key": "dnipropetrovskaODA/34295",
+          "source_text": "Синельниківський район.",
+          "source_span": {
+            "basis": "normalized_selection",
+            "start": 0,
+            "end": 23
+          },
+          "numeric_surfaces": [],
+          "quantity_roles": {},
+          "published_at": "2026-12-26T16:30:44+00:00",
+          "reporting_period": "2026-12-26T18:30:00+02:00",
+          "scope": "Синельниківський район",
+          "predicates": [
+            "opaque"
+          ],
+          "certainty": "asserted",
+          "disposition": "excluded",
+          "reason": "complete_non_operational_formula",
+          "place": "Синельниківський район"
+        },
+        {
+          "id": "ecfee1bf8280f851a66e7cb4",
+          "source_key": "dnipropetrovskaODA/34295",
+          "source_text": "У Слов’янській громаді травми отримали п’ятеро людей.",
+          "source_span": {
+            "basis": "normalized_selection",
+            "start": 24,
+            "end": 77
+          },
+          "numeric_surfaces": [],
+          "quantity_roles": {},
+          "published_at": "2026-12-26T16:30:44+00:00",
+          "reporting_period": "2026-12-26T18:30:00+02:00",
+          "scope": "Синельниківський район",
+          "predicates": [
+            "casualty"
           ],
           "certainty": "asserted",
           "disposition": "required",
@@ -591,19 +992,23 @@
           "place": "Синельниківський район"
         },
         {
-          "id": "8b3a03c8b30b1b0c288d375f",
-          "source_key": "dnipropetrovskaODA/34283",
-          "source_text": "Є руйнування.",
+          "id": "fc9e8273548929fbe0a690b4",
+          "source_key": "dnipropetrovskaODA/34295",
+          "source_text": "Дніпропетровщина 26 грудня 18:30",
           "source_span": {
             "basis": "normalized_selection",
-            "start": 147,
-            "end": 160
+            "start": 78,
+            "end": 110
           },
-          "numeric_surfaces": [],
+          "numeric_surfaces": [
+            "26",
+            "18",
+            "30"
+          ],
           "quantity_roles": {},
-          "published_at": "2026-12-26T05:30:24+00:00",
-          "reporting_period": "2026-12-26T07:30:00+02:00",
-          "scope": "Після опівночі",
+          "published_at": "2026-12-26T16:30:44+00:00",
+          "reporting_period": "2026-12-26T18:30:00+02:00",
+          "scope": "Синельниківський район",
           "predicates": [
             "opaque"
           ],
@@ -615,13 +1020,450 @@
       ]
     },
     {
-      "id": "6a74ca009d62469fc7b5",
+      "id": "5cfcbf68be5e29ddaf6b",
       "section": "2.1",
-      "source_key": "dnepr_operativ/120471",
-      "source_url": "https://t.me/dnepr_operativ/120471",
-      "published_at": "2026-12-25T08:37:44+00:00",
-      "source_text": "⚠️\nЄврейська громада Запоріжжя готує термінову евакуацію до Дніпра через посилення російських атак\n.\nБлизько тисячі людей залишаються в місцевій єврейській громаді, частина з них просить про негайну евакуацію.\nСитуацію ускладнюють пошкоджені російськими ударами мости. Наразі для виїзду з лівобережної частини міста залишається лише один об’їзний шлях.\nУ Дніпрі вже готують місця для прийому евакуйованих, зокрема житло та індивідуальну допомогу людям, які змушені залишити свої домівки.\nНагадаємо, попри різдвяне «перемирʼя»,\nросійські удари\nпо Запорізькій області не припиняються.\n❤\nInstagram\n🟥\n👇\n@dnepr_operativbot",
-      "scope": "Єврейська громада Запоріжжя готує термінову евакуацію до Дніпра через посилення російських атак",
+      "source_key": "dnipropetrovskaODA/34295",
+      "source_url": "https://t.me/dnipropetrovskaODA/34295",
+      "published_at": "2026-12-26T16:30:44+00:00",
+      "source_text": "",
+      "scope": null,
+      "casualty_assertions": [],
+      "numbers": [],
+      "incident_time": null,
+      "incident_time_status": "regional_bulletin_period",
+      "reporting_period": "2026-12-26T18:30:00+02:00",
+      "state": "included",
+      "reason": null,
+      "source_refs": [
+        "dnipropetrovskaODA/34295"
+      ],
+      "display": ".",
+      "source_recap_day": false,
+      "source_tier": "primary",
+      "claims": []
+    },
+    {
+      "id": "5cfcbf68be5e29ddaf6b",
+      "section": "2.1",
+      "source_key": "dnipropetrovskaODA/34295",
+      "source_url": "https://t.me/dnipropetrovskaODA/34295",
+      "published_at": "2026-12-26T16:30:44+00:00",
+      "source_text": "",
+      "scope": null,
+      "casualty_assertions": [],
+      "numbers": [],
+      "incident_time": null,
+      "incident_time_status": "regional_bulletin_period",
+      "reporting_period": "2026-12-26T18:30:00+02:00",
+      "state": "mirror",
+      "reason": "verbatim_subset_same_bulletin",
+      "source_refs": [
+        "dnipropetrovskaODA/34295"
+      ],
+      "display": ".",
+      "source_recap_day": false,
+      "source_tier": "primary"
+    },
+    {
+      "id": "5cfcbf68be5e29ddaf6b",
+      "section": "2.1",
+      "source_key": "dnipropetrovskaODA/34295",
+      "source_url": "https://t.me/dnipropetrovskaODA/34295",
+      "published_at": "2026-12-26T16:30:44+00:00",
+      "source_text": "",
+      "scope": null,
+      "casualty_assertions": [],
+      "numbers": [],
+      "incident_time": null,
+      "incident_time_status": "regional_bulletin_period",
+      "reporting_period": "2026-12-26T18:30:00+02:00",
+      "state": "mirror",
+      "reason": "verbatim_subset_same_bulletin",
+      "source_refs": [
+        "dnipropetrovskaODA/34295"
+      ],
+      "display": ".",
+      "source_recap_day": false,
+      "source_tier": "primary"
+    },
+    {
+      "id": "5278c332a731a15aac2e",
+      "section": "2.1",
+      "source_key": "dnipropetrovskaODA/34297",
+      "source_url": "https://t.me/dnipropetrovskaODA/34297",
+      "published_at": "2026-12-27T05:30:40+00:00",
+      "source_text": "Постраждала людина. Ворог атакував область 9 безпілотниками",
+      "scope": "Дніпропетровська область",
+      "casualty_assertions": [
+        1
+      ],
+      "numbers": [
+        "9"
+      ],
+      "incident_time": null,
+      "incident_time_status": "regional_bulletin_period",
+      "reporting_period": "2026-12-27T07:30:00+02:00",
+      "state": "included",
+      "reason": null,
+      "source_refs": [
+        "dnipropetrovskaODA/34297"
+      ],
+      "display": "Обласне зведення на 07:30 27.12.2026: Постраждала людина. Ворог атакував область 9 безпілотниками.",
+      "source_recap_day": false,
+      "source_tier": "primary",
+      "claims": [
+        {
+          "id": "7af613e8b801821347134a1d",
+          "source_key": "dnipropetrovskaODA/34297",
+          "source_text": "Постраждала людина.",
+          "source_span": {
+            "basis": "normalized_selection",
+            "start": 0,
+            "end": 19
+          },
+          "numeric_surfaces": [],
+          "quantity_roles": {},
+          "published_at": "2026-12-27T05:30:40+00:00",
+          "reporting_period": "2026-12-27T07:30:00+02:00",
+          "scope": "Дніпропетровська область",
+          "predicates": [
+            "casualty"
+          ],
+          "certainty": "asserted",
+          "disposition": "required",
+          "reason": "source_consequence_or_opaque",
+          "place": null
+        },
+        {
+          "id": "f12e02bfd7ee620d345124ba",
+          "source_key": "dnipropetrovskaODA/34297",
+          "source_text": "Ворог атакував область 9 безпілотниками",
+          "source_span": {
+            "basis": "normalized_selection",
+            "start": 20,
+            "end": 59
+          },
+          "numeric_surfaces": [
+            "9"
+          ],
+          "quantity_roles": {},
+          "published_at": "2026-12-27T05:30:40+00:00",
+          "reporting_period": "2026-12-27T07:30:00+02:00",
+          "scope": "Дніпропетровська область",
+          "predicates": [
+            "attack"
+          ],
+          "certainty": "asserted",
+          "disposition": "required",
+          "reason": "source_consequence_or_opaque",
+          "place": null
+        }
+      ]
+    },
+    {
+      "id": "7478ed8459665b5c0f63",
+      "section": "2.1",
+      "source_key": "dnipropetrovskaODA/34297",
+      "source_url": "https://t.me/dnipropetrovskaODA/34297",
+      "published_at": "2026-12-27T05:30:40+00:00",
+      "source_text": "Дніпровський район. Травми отримав 27-річний чоловік. Горів гараж із легковим автомобілем усередині. Окрім цього, у Слобожанській громаді виникло займання на відкритій території.",
+      "scope": "Дніпровський район",
+      "casualty_assertions": [],
+      "numbers": [
+        "27"
+      ],
+      "incident_time": null,
+      "incident_time_status": "regional_bulletin_period",
+      "reporting_period": "2026-12-27T07:30:00+02:00",
+      "state": "included",
+      "reason": null,
+      "source_refs": [
+        "dnipropetrovskaODA/34297"
+      ],
+      "display": "Травми отримав 27-річний чоловік. Горів гараж із легковим автомобілем усередині. Окрім цього, у Слобожанській громаді виникло займання на відкритій території.",
+      "source_recap_day": false,
+      "source_tier": "primary",
+      "claims": [
+        {
+          "id": "44eadd91635ceb48738cc566",
+          "source_key": "dnipropetrovskaODA/34297",
+          "source_text": "Дніпровський район.",
+          "source_span": {
+            "basis": "normalized_selection",
+            "start": 0,
+            "end": 19
+          },
+          "numeric_surfaces": [],
+          "quantity_roles": {},
+          "published_at": "2026-12-27T05:30:40+00:00",
+          "reporting_period": "2026-12-27T07:30:00+02:00",
+          "scope": "Дніпровський район",
+          "predicates": [
+            "opaque"
+          ],
+          "certainty": "asserted",
+          "disposition": "excluded",
+          "reason": "complete_non_operational_formula",
+          "place": "Дніпровський район"
+        },
+        {
+          "id": "9bfa220457271e3e211b52fb",
+          "source_key": "dnipropetrovskaODA/34297",
+          "source_text": "Травми отримав 27-річний чоловік.",
+          "source_span": {
+            "basis": "normalized_selection",
+            "start": 20,
+            "end": 53
+          },
+          "numeric_surfaces": [
+            "27"
+          ],
+          "quantity_roles": {},
+          "published_at": "2026-12-27T05:30:40+00:00",
+          "reporting_period": "2026-12-27T07:30:00+02:00",
+          "scope": "Дніпровський район",
+          "predicates": [
+            "casualty"
+          ],
+          "certainty": "asserted",
+          "disposition": "required",
+          "reason": "source_consequence_or_opaque",
+          "place": "Дніпровський район"
+        },
+        {
+          "id": "c7d63d66525a22eae6c2273d",
+          "source_key": "dnipropetrovskaODA/34297",
+          "source_text": "Горів гараж із легковим автомобілем усередині.",
+          "source_span": {
+            "basis": "normalized_selection",
+            "start": 54,
+            "end": 100
+          },
+          "numeric_surfaces": [],
+          "quantity_roles": {},
+          "published_at": "2026-12-27T05:30:40+00:00",
+          "reporting_period": "2026-12-27T07:30:00+02:00",
+          "scope": "Дніпровський район",
+          "predicates": [
+            "fire"
+          ],
+          "certainty": "asserted",
+          "disposition": "required",
+          "reason": "source_consequence_or_opaque",
+          "place": "Дніпровський район"
+        },
+        {
+          "id": "a81a265d992f19d93145bb4a",
+          "source_key": "dnipropetrovskaODA/34297",
+          "source_text": "Окрім цього, у Слобожанській громаді виникло займання на відкритій території.",
+          "source_span": {
+            "basis": "normalized_selection",
+            "start": 101,
+            "end": 178
+          },
+          "numeric_surfaces": [],
+          "quantity_roles": {},
+          "published_at": "2026-12-27T05:30:40+00:00",
+          "reporting_period": "2026-12-27T07:30:00+02:00",
+          "scope": "Дніпровський район",
+          "predicates": [
+            "fire"
+          ],
+          "certainty": "asserted",
+          "disposition": "required",
+          "reason": "source_consequence_or_opaque",
+          "place": "Дніпровський район"
+        }
+      ]
+    },
+    {
+      "id": "8458c48249d9aa11480f",
+      "section": "2.1",
+      "source_key": "dnipropetrovskaODA/34297",
+      "source_url": "https://t.me/dnipropetrovskaODA/34297",
+      "published_at": "2026-12-27T05:30:40+00:00",
+      "source_text": "Синельниківський район. Ворог атакував Петропавлівську та Миколаївську громади. Внаслідок ударів горіли приватні будинки та надвірні споруди.",
+      "scope": "Синельниківський район",
+      "casualty_assertions": [],
+      "numbers": [],
+      "incident_time": null,
+      "incident_time_status": "regional_bulletin_period",
+      "reporting_period": "2026-12-27T07:30:00+02:00",
+      "state": "included",
+      "reason": null,
+      "source_refs": [
+        "dnipropetrovskaODA/34297"
+      ],
+      "display": "Ворог атакував Петропавлівську та Миколаївську громади. Внаслідок ударів горіли приватні будинки та надвірні споруди.",
+      "source_recap_day": false,
+      "source_tier": "primary",
+      "claims": [
+        {
+          "id": "a2f5068dd5fab3b98ad179c2",
+          "source_key": "dnipropetrovskaODA/34297",
+          "source_text": "Синельниківський район.",
+          "source_span": {
+            "basis": "normalized_selection",
+            "start": 0,
+            "end": 23
+          },
+          "numeric_surfaces": [],
+          "quantity_roles": {},
+          "published_at": "2026-12-27T05:30:40+00:00",
+          "reporting_period": "2026-12-27T07:30:00+02:00",
+          "scope": "Синельниківський район",
+          "predicates": [
+            "opaque"
+          ],
+          "certainty": "asserted",
+          "disposition": "excluded",
+          "reason": "complete_non_operational_formula",
+          "place": "Синельниківський район"
+        },
+        {
+          "id": "f52808448e93d3964dd25b31",
+          "source_key": "dnipropetrovskaODA/34297",
+          "source_text": "Ворог атакував Петропавлівську та Миколаївську громади.",
+          "source_span": {
+            "basis": "normalized_selection",
+            "start": 24,
+            "end": 79
+          },
+          "numeric_surfaces": [],
+          "quantity_roles": {},
+          "published_at": "2026-12-27T05:30:40+00:00",
+          "reporting_period": "2026-12-27T07:30:00+02:00",
+          "scope": "Синельниківський район",
+          "predicates": [
+            "attack"
+          ],
+          "certainty": "asserted",
+          "disposition": "required",
+          "reason": "source_consequence_or_opaque",
+          "place": "Синельниківський район"
+        },
+        {
+          "id": "24efa2c5116acb6a9d727963",
+          "source_key": "dnipropetrovskaODA/34297",
+          "source_text": "Внаслідок ударів горіли приватні будинки та надвірні споруди.",
+          "source_span": {
+            "basis": "normalized_selection",
+            "start": 80,
+            "end": 141
+          },
+          "numeric_surfaces": [],
+          "quantity_roles": {},
+          "published_at": "2026-12-27T05:30:40+00:00",
+          "reporting_period": "2026-12-27T07:30:00+02:00",
+          "scope": "Синельниківський район",
+          "predicates": [
+            "opaque"
+          ],
+          "certainty": "asserted",
+          "disposition": "required",
+          "reason": "source_consequence_or_opaque",
+          "place": "Синельниківський район"
+        }
+      ]
+    },
+    {
+      "id": "2eb786fcf1cf7a8a5fbb",
+      "section": "2.1",
+      "source_key": "dnipropetrovskaODA/34297",
+      "source_url": "https://t.me/dnipropetrovskaODA/34297",
+      "published_at": "2026-12-27T05:30:40+00:00",
+      "source_text": "Кривий Ріг. Під ударом опинився об’єкт енергетичної інфраструктури. Також вогнем пошкоджено автобуси.",
+      "scope": "Кривий Ріг",
+      "casualty_assertions": [],
+      "numbers": [],
+      "incident_time": null,
+      "incident_time_status": "regional_bulletin_period",
+      "reporting_period": "2026-12-27T07:30:00+02:00",
+      "state": "included",
+      "reason": null,
+      "source_refs": [
+        "dnipropetrovskaODA/34297"
+      ],
+      "display": "Кривий Ріг. Під ударом опинився об’єкт енергетичної інфраструктури. Також вогнем пошкоджено автобуси.",
+      "source_recap_day": false,
+      "source_tier": "primary",
+      "claims": [
+        {
+          "id": "fe56e1ba1963270d360fccfb",
+          "source_key": "dnipropetrovskaODA/34297",
+          "source_text": "Кривий Ріг.",
+          "source_span": {
+            "basis": "normalized_selection",
+            "start": 0,
+            "end": 11
+          },
+          "numeric_surfaces": [],
+          "quantity_roles": {},
+          "published_at": "2026-12-27T05:30:40+00:00",
+          "reporting_period": "2026-12-27T07:30:00+02:00",
+          "scope": "Кривий Ріг",
+          "predicates": [
+            "opaque"
+          ],
+          "certainty": "asserted",
+          "disposition": "required",
+          "reason": "source_consequence_or_opaque",
+          "place": "Кривий Ріг"
+        },
+        {
+          "id": "bc0582fc848751e29c61b1f9",
+          "source_key": "dnipropetrovskaODA/34297",
+          "source_text": "Під ударом опинився об’єкт енергетичної інфраструктури.",
+          "source_span": {
+            "basis": "normalized_selection",
+            "start": 12,
+            "end": 67
+          },
+          "numeric_surfaces": [],
+          "quantity_roles": {},
+          "published_at": "2026-12-27T05:30:40+00:00",
+          "reporting_period": "2026-12-27T07:30:00+02:00",
+          "scope": "Кривий Ріг",
+          "predicates": [
+            "opaque"
+          ],
+          "certainty": "asserted",
+          "disposition": "required",
+          "reason": "source_consequence_or_opaque",
+          "place": "Кривий Ріг"
+        },
+        {
+          "id": "e3f2cb6b8a8ee005cc4704a6",
+          "source_key": "dnipropetrovskaODA/34297",
+          "source_text": "Також вогнем пошкоджено автобуси.",
+          "source_span": {
+            "basis": "normalized_selection",
+            "start": 68,
+            "end": 101
+          },
+          "numeric_surfaces": [],
+          "quantity_roles": {},
+          "published_at": "2026-12-27T05:30:40+00:00",
+          "reporting_period": "2026-12-27T07:30:00+02:00",
+          "scope": "Кривий Ріг",
+          "predicates": [
+            "damage"
+          ],
+          "certainty": "asserted",
+          "disposition": "required",
+          "reason": "source_consequence_or_opaque",
+          "place": "Кривий Ріг"
+        }
+      ]
+    },
+    {
+      "id": "cb22491e1fab73547b13",
+      "section": "2.1",
+      "source_key": "hyevuy_dnepr/104709",
+      "source_url": "https://t.me/hyevuy_dnepr/104709",
+      "published_at": "2026-12-26T06:23:58+00:00",
+      "source_text": "Після опівночі ворог атакував безпілотником Синельниківський район\nУ Славгородській громаді на території приватного домоволодіння виникла пожежа. Є руйнування.",
+      "scope": "Після опівночі",
       "casualty_assertions": [],
       "numbers": [],
       "incident_time": null,
@@ -630,393 +1472,18 @@
       "state": "excluded",
       "reason": "secondary_without_primary_episode",
       "source_refs": [
-        "dnepr_operativ/120471"
+        "hyevuy_dnepr/104709"
       ],
       "display": null,
       "source_recap_day": false,
       "source_tier": "secondary"
     },
     {
-      "id": "397cbd98ae3883d43984",
+      "id": "d5cf81190d911c466242",
       "section": "1.1",
-      "source_key": "dnepr_operativ/120474",
-      "source_url": "https://t.me/dnepr_operativ/120474",
-      "published_at": "2026-12-25T09:40:27+00:00",
-      "source_text": "⚠️\nАварія на Запорізькому шосе перед світлофором\n. На місці патрульні.\n❤\nInstagram\n🟥\n👇\n@dnepr_operativbot",
-      "scope": "Аварія на Запорізькому шосе перед світлофором",
-      "casualty_assertions": [],
-      "numbers": [],
-      "incident_time": null,
-      "incident_time_status": "not_established",
-      "reporting_period": null,
-      "state": "excluded",
-      "reason": "no_current_location_specific_information",
-      "source_refs": [
-        "dnepr_operativ/120474"
-      ],
-      "display": null,
-      "source_recap_day": false,
-      "source_tier": "secondary"
-    },
-    {
-      "id": "fea3dbbe74b596eae55b",
-      "section": "1.1",
-      "source_key": "huevuy_nmsk/112441",
-      "source_url": "https://t.me/huevuy_nmsk/112441",
-      "published_at": "2026-12-25T11:37:20+00:00",
-      "source_text": "⚠️\nПопередження про туман у\nм.\nСамар та Дніпрі\n.\n26 грудня вночі та в першій половині дня на Дніпропетровщині очікується туман. Видимість становитиме 200–500 метрів.\nВодіїв закликають бути уважними на дорогах, дотримуватися безпечної швидкості та дистанції.\nПішоходам також варто бути особливо обережними.",
-      "scope": "Попередження про туман у м",
-      "casualty_assertions": [],
-      "numbers": [
-        "26",
-        "200–500"
-      ],
-      "incident_time": null,
-      "incident_time_status": "not_established",
-      "reporting_period": null,
-      "state": "excluded",
-      "reason": "no_current_location_specific_information",
-      "source_refs": [
-        "huevuy_nmsk/112441"
-      ],
-      "display": null,
-      "source_recap_day": false,
-      "source_tier": "secondary"
-    },
-    {
-      "id": "d9324c82a7e11f9a438d",
-      "section": "1.1",
-      "source_key": "DniproCityOfficial/18092",
-      "source_url": "https://t.me/DniproCityOfficial/18092",
-      "published_at": "2026-12-25T11:47:54+00:00",
-      "source_text": "🔋\nСонячна станція, зарядні системи та генератори. У Дніпрі «Прозорий офіс» обладнали багаторівневим резервним живленням\nЗа завданням міського голови Бориса Філатова у «Прозорому офісі», де працює Лівобережне управління соціального захисту населення Дніпровської міської ради, облаштували комплексну систему резервного живлення: сонячну електростанцію, акумулятори, зарядні станції та генератори. Прийом громадян тут продовжується під час тривалих знеструмлень.\n«На покрівлях будівель встановили 96 сонячних панелей загальною потужністю 52,6 кВт — 64 на головному корпусі та 32 на сусідній будівлі. Система обладнана інверторами потужністю 66 кВт та акумуляторами ємністю 214 кВт-год. Інверторне й акумуляторне обладнання винесли в окрему споруду контейнерного типу. Потужностей вистачає на приблизно половину потреб будівлі, насамперед зали прийому громадян та серверне обладнання. У разі знеструмлення система перемикається миттєво. Влітку заклад може бути майже повністю автономним, взимку система працює в режимі накопичення. Наступного року плануємо дообладнати станцію відеоспостереженням і віддаленим моніторингом», — розповів заступник директора — головний інженер КП «Міське управління справами» Дніпровської міської ради Станіслав Левченко.\n📋\nУ «Прозорому офісі» приймають заяви на призначення державних та міських соціальних допомог і компенсацій, надання соціальних послуг, видають посвідчення ветеранам війни та багатодітним сім'ям, оформлюють документи на оздоровлення дітей та осіб з інвалідністю й на реабілітацію захисників і захисниць. Також працюють представники Пенсійного фонду України.\n«Всі робочі місця фахівців, які ведуть прийом громадян, підключені до сонячної станції. Для бек-офісу — бухгалтерії та спеціалістів на третьому й четвертому поверхах — додатково використовуємо зарядні станції та генератори. Загалом в управлінні є 14 зарядних станцій та 2 бензинові генератори», — зазначила заступниця начальника Лівобережного управління соціального захисту населення Дніпровської міської ради Тамара Горобець.\n♿️\nУ приміщенні облаштовано дитячу кімнату, пандус, поручні, покажчики руху, тактильну плитку, адаптовану вбиральню, понижений термінал електронної черги, електронні табло та систему голосового сповіщення. Для людей із порушеннями слуху та мовлення на робочих місцях розміщені QR-коди для зв'язку з перекладачем жестової мови.\n🔋\n📋\n♿️",
-      "scope": "Сонячна станція, зарядні системи та генератори",
-      "casualty_assertions": [],
-      "numbers": [
-        "96",
-        "52",
-        "6",
-        "64",
-        "32",
-        "66",
-        "214",
-        "14",
-        "2"
-      ],
-      "incident_time": null,
-      "incident_time_status": "not_established",
-      "reporting_period": null,
-      "state": "excluded",
-      "reason": "no_current_location_specific_information",
-      "source_refs": [
-        "DniproCityOfficial/18092"
-      ],
-      "display": null,
-      "source_recap_day": false,
-      "source_tier": "primary"
-    },
-    {
-      "id": "4dd7311c244959fac931",
-      "section": "1.1",
-      "source_key": "DniproCityOfficial/18116",
-      "source_url": "https://t.me/DniproCityOfficial/18116",
-      "published_at": "2026-12-25T15:23:02+00:00",
-      "source_text": "❗️\nУВАЖНО - ТУМАН\n❗️\n26 грудня у Дніпрі та області прогнозується туман - сповіщає Дніпропетровський РЦГМ.\nВидимість\nу Дніпрі\nта західній половині області 600 - 1000 метрів\n🌁\nУ східній половині області — 200 - 500 метрів\n🌁\nРівень небезпеки\n🟨\nБудьте уважні та обережні\n🩶",
-      "scope": "УВАЖНО - ТУМАН 26 грудня у Дніпрі та області прогнозується туман - сповіщає Дніпропетровський РЦГМ",
-      "casualty_assertions": [],
-      "numbers": [
-        "26",
-        "600",
-        "1000",
-        "200",
-        "500"
-      ],
-      "incident_time": null,
-      "incident_time_status": "not_established",
-      "reporting_period": null,
-      "state": "included",
-      "reason": null,
-      "source_refs": [
-        "DniproCityOfficial/18116"
-      ],
-      "display": "26 грудня у Дніпрі та області прогнозується туман - сповіщає Дніпропетровський РЦГМ. Видимість у Дніпрі та західній половині області 600 - 1000 метрів У східній половині області — 200 - 500 метрів Рівень небезпеки",
-      "source_recap_day": false,
-      "source_tier": "primary"
-    },
-    {
-      "id": "c8f316ea36b2268f3222",
-      "section": "1.1",
-      "source_key": "truexadnepr/105315",
-      "source_url": "https://t.me/truexadnepr/105315",
-      "published_at": "2026-12-25T16:26:18+00:00",
-      "source_text": "Сильний туман затягне завтра Дніпропетровщину\n, – ГМЦ.\nВночі та до обіду видимість місцями впаде до 200-500 метрів. У західній частині області та Дніпрі очікується слабший туман – до 600-1000 метрів.\nТруха\n⚡️\nДніпро\n|",
-      "scope": "Сильний туман затягне завтра Дніпропетровщину, – ГМЦ",
-      "casualty_assertions": [],
-      "numbers": [
-        "200-500",
-        "600-1000"
-      ],
-      "incident_time": null,
-      "incident_time_status": "not_established",
-      "reporting_period": null,
-      "state": "excluded",
-      "reason": "no_current_location_specific_information",
-      "source_refs": [
-        "truexadnepr/105315"
-      ],
-      "display": null,
-      "source_recap_day": false,
-      "source_tier": "secondary"
-    },
-    {
-      "id": "3880627778383f7a959a",
-      "section": "1.1",
-      "source_key": "huevuy_nmsk/112451",
-      "source_url": "https://t.me/huevuy_nmsk/112451",
-      "published_at": "2026-12-25T17:10:01+00:00",
-      "source_text": "Із 579 офіційних бомбосховищ не діє жодне. У разі загрози людям доведеться укриватися в метро, підвалах і підземних паркінгах.",
-      "scope": "Із 579 офіційних бомбосховищ не діє жодне",
-      "casualty_assertions": [],
-      "numbers": [
-        "579"
-      ],
-      "incident_time": null,
-      "incident_time_status": "not_established",
-      "reporting_period": null,
-      "state": "excluded",
-      "reason": "no_current_location_specific_information",
-      "source_refs": [
-        "huevuy_nmsk/112451"
-      ],
-      "display": null,
-      "source_recap_day": false,
-      "source_tier": "secondary"
-    },
-    {
-      "id": "3cbad071abadaa7e35cc",
-      "section": "1.1",
-      "source_key": "cek_info/4651",
-      "source_url": "https://t.me/cek_info/4651",
-      "published_at": "2026-12-25T17:17:05+00:00",
-      "source_text": "📢\nШановні мешканці м. ПАВЛОГРАД\n‼️\nГПВ на 26 ГРУДНЯ для споживачів міста, які тимчасово вимикаються за окремим графіком:\n📌\n2.2 черга:\n✔️\n01:00 - 06:00\n✔️\n11:00 - 16:00\n✔️\n21:00 - 24:00\n📌\n6.2 черга:\n✔️\n00:00 - 01:00\n✔️\n06:00 - 11:00\n✔️\n16:00 - 21:00\nДякуємо за розуміння та вибачаємося за тимчасові незручності\n‼️",
-      "scope": "Шановні мешканці м",
-      "casualty_assertions": [],
-      "numbers": [
-        "26",
-        "2",
-        "2",
-        "01",
-        "00",
-        "06",
-        "00",
-        "11",
-        "00",
-        "16",
-        "00",
-        "21",
-        "00",
-        "24",
-        "00",
-        "6",
-        "2",
-        "00",
-        "00",
-        "01",
-        "00",
-        "06",
-        "00",
-        "11",
-        "00",
-        "16",
-        "00",
-        "21",
-        "00"
-      ],
-      "incident_time": null,
-      "incident_time_status": "not_established",
-      "reporting_period": null,
-      "state": "excluded",
-      "reason": "no_current_location_specific_information",
-      "source_refs": [
-        "cek_info/4651"
-      ],
-      "display": null,
-      "source_recap_day": false,
-      "source_tier": "primary"
-    },
-    {
-      "id": "21a28b8585bb5c9d6962",
-      "section": "1.1",
-      "source_key": "huevuy_nmsk/112456",
-      "source_url": "https://t.me/huevuy_nmsk/112456",
-      "published_at": "2026-12-25T18:22:53+00:00",
-      "source_text": "❗\nПідвищена загроза ракетних ударів триватиме до 30 грудня,\n– монітори.\nНебезпека зберігатиметься відсьогодні й до вечора 30 грудня – до початку так званого новорічного перемир’я.",
-      "scope": "Підвищена загроза ракетних ударів триватиме до 30 грудня, – монітори",
-      "casualty_assertions": [],
-      "numbers": [
-        "30",
-        "30"
-      ],
-      "incident_time": null,
-      "incident_time_status": "not_established",
-      "reporting_period": null,
-      "state": "excluded",
-      "reason": "no_current_location_specific_information",
-      "source_refs": [
-        "huevuy_nmsk/112456"
-      ],
-      "display": null,
-      "source_recap_day": false,
-      "source_tier": "secondary"
-    },
-    {
-      "id": "de138c34e1ea8ba96b7c",
-      "section": "1.1",
-      "source_key": "cek_info/4652",
-      "source_url": "https://t.me/cek_info/4652",
-      "published_at": "2026-12-25T21:25:53+00:00",
-      "source_text": "📢\nШановні споживачі\n‼️\nПовідомляємо, що за розпорядженням диспетчерського центру НЕК \"Укренерго\", 26 ГРУДНЯ з 00:00 до 24:00 застосовуватимуться відключення наступних черг:\n🔹\nЧерга 1.1\n08:00-10:00\n🔹\nЧерга 1.2\n08:00-10:00\n🔹\nЧерга 2.1\n17:00-20:00\n🔹\nЧерга 2.2\n17:00-20:30\n🔹\nЧерга 3.1\n10:00-13:30\n🔹\nЧерга 3.2\n10:00-13:30\n20:30-24:00\n🔹\nЧерга 5.1\n13:30-17:00\n🔹\nЧерга 5.2\n13:30-17:00\nПопереджаємо, що протягом доби, за розпорядженням НЕК \"Укренерго\", графік може змінюватися\n‼️",
-      "scope": null,
-      "casualty_assertions": [],
-      "numbers": [
-        "26",
-        "00",
-        "00",
-        "24",
-        "00",
-        "1",
-        "1",
-        "08",
-        "00-10",
-        "00",
-        "1",
-        "2",
-        "08",
-        "00-10",
-        "00",
-        "2",
-        "1",
-        "17",
-        "00-20",
-        "00",
-        "2",
-        "2",
-        "17",
-        "00-20",
-        "30",
-        "3",
-        "1",
-        "10",
-        "00-13",
-        "30",
-        "3",
-        "2",
-        "10",
-        "00-13",
-        "30",
-        "20",
-        "30-24",
-        "00",
-        "5",
-        "1",
-        "13",
-        "30-17",
-        "00",
-        "5",
-        "2",
-        "13",
-        "30-17",
-        "00"
-      ],
-      "incident_time": null,
-      "incident_time_status": "not_established",
-      "reporting_period": null,
-      "state": "included",
-      "reason": null,
-      "source_refs": [
-        "cek_info/4652"
-      ],
-      "display": "ЦЕК: відключення електроенергії. Шановні споживачі Повідомляємо, що за розпорядженням диспетчерського центру НЕК \"Укренерго\", 26 ГРУДНЯ з 00:00 до 24:00 застосовуватимуться відключення наступних черг: Черга 1.1 08:00-10:00 Черга 1.2 08:00-10:00 Черга 2.1 17:00-20:00 Черга 2.2 17:00-20:30 Черга 3.1 10:00-13:30 Черга 3.2 10:00-13:30 20:30-24:00 Черга 5.1 13:30-17:00 Черга 5.2 13:30-17:00 Попереджаємо, що протягом доби, за розпорядженням НЕК \"Укренерго\", графік може змінюватися",
-      "source_recap_day": false,
-      "source_tier": "primary"
-    },
-    {
-      "id": "5536a1b8d42281c2b2e2",
-      "section": "1.1",
-      "source_key": "DniproCityOfficial/18127",
-      "source_url": "https://t.me/DniproCityOfficial/18127",
-      "published_at": "2026-12-25T21:33:43+00:00",
-      "source_text": "❗️\nУВАГА\n❗️\nЗа інформацією ПрАТ «ПЕЕМ «ЦЕК» за розпорядженням диспетчерського центру НЕК «Укренерго»,\n26 ГРУДНЯ з 00:00 до 24:00 застосовуватимуться відключення наступних черг:\n🔹\nЧерга 1.1\n08:00-10:00\n🔹\nЧерга 1.2\n08:00-10:00\n🔹\nЧерга 2.1\n17:00-20:00\n🔹\nЧерга 2.2\n17:00-20:30\n🔹\nЧерга 3.1\n10:00-13:30\n🔹\nЧерга 3.2\n10:00-13:30\n20:30-24:00\n🔹\nЧерга 5.1\n13:30-17:00\n🔹\nЧерга 5.2\n13:30-17:00\n❗️\nВАЖЛИВО\n❗️\nПротягом доби, за розпорядженням НЕК «Укренерго», графік може змінюватися\n‼️",
-      "scope": null,
-      "casualty_assertions": [],
-      "numbers": [
-        "26",
-        "00",
-        "00",
-        "24",
-        "00",
-        "1",
-        "1",
-        "08",
-        "00-10",
-        "00",
-        "1",
-        "2",
-        "08",
-        "00-10",
-        "00",
-        "2",
-        "1",
-        "17",
-        "00-20",
-        "00",
-        "2",
-        "2",
-        "17",
-        "00-20",
-        "30",
-        "3",
-        "1",
-        "10",
-        "00-13",
-        "30",
-        "3",
-        "2",
-        "10",
-        "00-13",
-        "30",
-        "20",
-        "30-24",
-        "00",
-        "5",
-        "1",
-        "13",
-        "30-17",
-        "00",
-        "5",
-        "2",
-        "13",
-        "30-17",
-        "00"
-      ],
-      "incident_time": null,
-      "incident_time_status": "not_established",
-      "reporting_period": null,
-      "state": "included",
-      "reason": null,
-      "source_refs": [
-        "DniproCityOfficial/18127"
-      ],
-      "display": "УВАГА За інформацією ПрАТ «ПЕЕМ «ЦЕК» за розпорядженням диспетчерського центру НЕК «Укренерго», 26 ГРУДНЯ з 00:00 до 24:00 застосовуватимуться відключення наступних черг: Черга 1.1 08:00-10:00 Черга 1.2 08:00-10:00 Черга 2.1 17:00-20:00 Черга 2.2 17:00-20:30 Черга 3.1 10:00-13:30 Черга 3.2 10:00-13:30 20:30-24:00 Черга 5.1 13:30-17:00 Черга 5.2 13:30-17:00 ВАЖЛИВО Протягом доби, за розпорядженням НЕК «Укренерго», графік може змінюватися.",
-      "source_recap_day": false,
-      "source_tier": "primary"
-    },
-    {
-      "id": "19c97b49bbbc7793ecab",
-      "section": "1.1",
-      "source_key": "truexadnepr/105323",
-      "source_url": "https://t.me/truexadnepr/105323",
-      "published_at": "2026-12-25T22:05:11+00:00",
+      "source_key": "truexadnepr/105337",
+      "source_url": "https://t.me/truexadnepr/105337",
+      "published_at": "2026-12-26T06:39:02+00:00",
       "source_text": "❗️\nПовітряна тривога.\nЗапусти радар загроз для Дніпра та області\n👉\n[ ЗАПУСТИТИ ]",
       "scope": "Повітряна тривога",
       "casualty_assertions": [],
@@ -1027,97 +1494,699 @@
       "state": "excluded",
       "reason": "no_current_location_specific_information",
       "source_refs": [
-        "truexadnepr/105323"
+        "truexadnepr/105337"
       ],
       "display": null,
       "source_recap_day": false,
       "source_tier": "secondary"
     },
     {
-      "id": "131d5543f410576f449c",
+      "id": "fdf980805abae9dd7634",
       "section": "1.1",
-      "source_key": "DniproCityOfficial/18129",
-      "source_url": "https://t.me/DniproCityOfficial/18129",
-      "published_at": "2026-12-26T04:52:02+00:00",
-      "source_text": "❗️\nУВАЖНО - ТУМАН\n❗️\n26 грудня у Дніпрі та області прогнозується туман - сповіщає Дніпропетровський РЦГМ.\nВидимість\nу Дніпрі\nта західній половині області 600 - 1000 метрів\n🌁\nУ східній половині області — 200 - 500 метрів\n🌁\nРівень небезпеки\n🟨\nБудьте уважні та обережні\n🩶",
-      "scope": "УВАЖНО - ТУМАН 26 грудня у Дніпрі та області прогнозується туман - сповіщає Дніпропетровський РЦГМ",
+      "source_key": "huevuy_nmsk/112472",
+      "source_url": "https://t.me/huevuy_nmsk/112472",
+      "published_at": "2026-12-26T07:10:18+00:00",
+      "source_text": "🚨\nУВАГА! АВАРІЙНИЙ ПОРИВ\nУ зв’язку з поривом тимчасово припинено водопостачання за такими адресами:\n📍\nвул. Красний Кут\n📍\nвул. Барикадна\n📍\nвул. Йорданська\n📍\nвул. Ковальська\n📍\nпров. Олексія Цокура\n💧\nВодопостачання буде відновлено сьогодні, 26 грудня 2026 року, одразу після завершення аварійно-ремонтних робіт.",
+      "scope": null,
       "casualty_assertions": [],
       "numbers": [
         "26",
-        "600",
-        "1000",
-        "200",
-        "500"
+        "2026"
       ],
+      "incident_time": null,
+      "incident_time_status": "not_established",
+      "reporting_period": null,
+      "state": "excluded",
+      "reason": "no_current_location_specific_information",
+      "source_refs": [
+        "huevuy_nmsk/112472"
+      ],
+      "display": null,
+      "source_recap_day": false,
+      "source_tier": "secondary"
+    },
+    {
+      "id": "317679b799d649e8bb16",
+      "section": "1.1",
+      "source_key": "dnepr_operativ/120502",
+      "source_url": "https://t.me/dnepr_operativ/120502",
+      "published_at": "2026-12-26T07:17:17+00:00",
+      "source_text": "❗️\nМасштабна пожежа на лівому березі міста після ранкового вибуху\n❤\nInstagram\n🟥\n👇\n@dnepr_operativbot",
+      "scope": null,
+      "casualty_assertions": [],
+      "numbers": [],
+      "incident_time": null,
+      "incident_time_status": "not_established",
+      "reporting_period": null,
+      "state": "excluded",
+      "reason": "no_current_location_specific_information",
+      "source_refs": [
+        "dnepr_operativ/120502"
+      ],
+      "display": null,
+      "source_recap_day": false,
+      "source_tier": "secondary"
+    },
+    {
+      "id": "1fe7ee528e93ce31667f",
+      "section": "2.1",
+      "source_key": "dnipropetrovskaODA/34284",
+      "source_url": "https://t.me/dnipropetrovskaODA/34284",
+      "published_at": "2026-12-26T07:28:52+00:00",
+      "source_text": "❗️\nВранці ворог атакував Дніпро безпілотником. Загорілося сіно на території приватного підприємства.\nНа місці працюють надзвичайники. Триває ліквідація пожежі.",
+      "scope": "Вранці",
+      "casualty_assertions": [],
+      "numbers": [],
       "incident_time": null,
       "incident_time_status": "not_established",
       "reporting_period": null,
       "state": "included",
       "reason": null,
       "source_refs": [
-        "DniproCityOfficial/18129"
+        "dnipropetrovskaODA/34284"
       ],
-      "display": "26 грудня у Дніпрі та області прогнозується туман - сповіщає Дніпропетровський РЦГМ. Видимість у Дніпрі та західній половині області 600 - 1000 метрів У східній половині області — 200 - 500 метрів Рівень небезпеки",
+      "display": "Вранці ворог атакував Дніпро безпілотником. Загорілося сіно на території приватного підприємства. На місці працюють надзвичайники. Триває ліквідація пожежі.",
+      "source_recap_day": false,
+      "source_tier": "primary",
+      "selection_input": "Вранці ворог атакував Дніпро безпілотником. Загорілося сіно на території приватного підприємства. На місці працюють надзвичайники. Триває ліквідація пожежі.",
+      "selection_method": "conservative_operational_clauses",
+      "claims": [
+        {
+          "id": "4fb4dbc755fda80935185a5a",
+          "source_key": "dnipropetrovskaODA/34284",
+          "source_text": "Вранці ворог атакував Дніпро безпілотником.",
+          "source_span": {
+            "basis": "normalized_selection",
+            "start": 0,
+            "end": 43
+          },
+          "numeric_surfaces": [],
+          "quantity_roles": {},
+          "published_at": "2026-12-26T07:28:52+00:00",
+          "reporting_period": null,
+          "scope": "Вранці",
+          "predicates": [
+            "attack"
+          ],
+          "certainty": "asserted",
+          "disposition": "required",
+          "reason": "source_consequence_or_opaque",
+          "place": "Дніпро"
+        },
+        {
+          "id": "3c6f4d1ac2d8060d791ca5ed",
+          "source_key": "dnipropetrovskaODA/34284",
+          "source_text": "Загорілося сіно на території приватного підприємства.",
+          "source_span": {
+            "basis": "normalized_selection",
+            "start": 44,
+            "end": 97
+          },
+          "numeric_surfaces": [],
+          "quantity_roles": {},
+          "published_at": "2026-12-26T07:28:52+00:00",
+          "reporting_period": null,
+          "scope": "Вранці",
+          "predicates": [
+            "opaque"
+          ],
+          "certainty": "asserted",
+          "disposition": "required",
+          "reason": "source_consequence_or_opaque",
+          "place": "Дніпро"
+        },
+        {
+          "id": "ebe6c0f15197d73ff4c6e2c8",
+          "source_key": "dnipropetrovskaODA/34284",
+          "source_text": "На місці працюють надзвичайники.",
+          "source_span": {
+            "basis": "normalized_selection",
+            "start": 98,
+            "end": 130
+          },
+          "numeric_surfaces": [],
+          "quantity_roles": {},
+          "published_at": "2026-12-26T07:28:52+00:00",
+          "reporting_period": null,
+          "scope": "Вранці",
+          "predicates": [
+            "opaque"
+          ],
+          "certainty": "asserted",
+          "disposition": "required",
+          "reason": "source_consequence_or_opaque",
+          "place": "Дніпро"
+        },
+        {
+          "id": "e72b2a3f3cc4edff23d8caad",
+          "source_key": "dnipropetrovskaODA/34284",
+          "source_text": "Триває ліквідація пожежі.",
+          "source_span": {
+            "basis": "normalized_selection",
+            "start": 131,
+            "end": 156
+          },
+          "numeric_surfaces": [],
+          "quantity_roles": {},
+          "published_at": "2026-12-26T07:28:52+00:00",
+          "reporting_period": null,
+          "scope": "Вранці",
+          "predicates": [
+            "fire"
+          ],
+          "certainty": "asserted",
+          "disposition": "required",
+          "reason": "source_consequence_or_opaque",
+          "place": "Дніпро"
+        }
+      ],
+      "claim_decisions": [
+        {
+          "source_text": "Вранці ворог атакував Дніпро безпілотником.",
+          "disposition": "rendered",
+          "place": "Дніпро",
+          "reason": "uncovered_source_clause"
+        },
+        {
+          "source_text": "Загорілося сіно на території приватного підприємства.",
+          "disposition": "rendered",
+          "place": "Дніпро",
+          "reason": "uncovered_source_clause"
+        },
+        {
+          "source_text": "На місці працюють надзвичайники.",
+          "disposition": "rendered",
+          "place": "Дніпро",
+          "reason": "uncovered_source_clause"
+        },
+        {
+          "source_text": "Триває ліквідація пожежі.",
+          "disposition": "rendered",
+          "place": "Дніпро",
+          "reason": "uncovered_source_clause"
+        }
+      ],
+      "resolved_chunks": [
+        [
+          "Дніпро",
+          "Вранці ворог атакував Дніпро безпілотником. Загорілося сіно на території приватного підприємства. На місці працюють надзвичайники. Триває ліквідація пожежі."
+        ]
+      ],
+      "scope_context": "Дніпро"
+    },
+    {
+      "id": "b650e02381a9318c064f",
+      "section": "2.1",
+      "source_key": "truexadnepr/105351",
+      "source_url": "https://t.me/truexadnepr/105351",
+      "published_at": "2026-12-26T07:29:06+00:00",
+      "source_text": "❗️\nВранці ворог атакував Дніпро безпілотником,\n– ОВА.\nЗагорілося сіно на території приватного підприємства. На місці працюють надзвичайники. Триває ліквідація пожежі.\nUPD 09:48:\nВідбій.\nТруха\n⚡️\nДніпро\n|",
+      "scope": "Вранці",
+      "casualty_assertions": [],
+      "numbers": [
+        "09",
+        "48"
+      ],
+      "incident_time": null,
+      "incident_time_status": "not_established",
+      "reporting_period": null,
+      "state": "excluded",
+      "reason": "secondary_without_primary_episode",
+      "source_refs": [
+        "truexadnepr/105351"
+      ],
+      "display": null,
+      "source_recap_day": false,
+      "source_tier": "secondary"
+    },
+    {
+      "id": "2a1f0be0e0aee85ac6ed",
+      "section": "2.1",
+      "source_key": "dnepr_operativ/120504",
+      "source_url": "https://t.me/dnepr_operativ/120504",
+      "published_at": "2026-12-26T07:29:43+00:00",
+      "source_text": "❗️\nВранці ворог атакував Дніпро безпілотником. Загорілося сіно на території приватного підприємства\n. - ДніпроОВА\nНа місці працюють надзвичайники. Триває ліквідація пожежі.\n❤\nInstagram\n🟥\n👇\n@dnepr_operativbot",
+      "scope": "Вранці",
+      "casualty_assertions": [],
+      "numbers": [],
+      "incident_time": null,
+      "incident_time_status": "not_established",
+      "reporting_period": null,
+      "state": "excluded",
+      "reason": "secondary_without_primary_episode",
+      "source_refs": [
+        "dnepr_operativ/120504"
+      ],
+      "display": null,
+      "source_recap_day": false,
+      "source_tier": "secondary"
+    },
+    {
+      "id": "e9289b12aa4338de2436",
+      "section": "2.1",
+      "source_key": "hyevuy_dnepr/104712",
+      "source_url": "https://t.me/hyevuy_dnepr/104712",
+      "published_at": "2026-12-26T07:39:04+00:00",
+      "source_text": "Вранці ворог атакував Дніпро безпілотником\nЗагорілося сіно на території приватного підприємства.\nТриває ліквідація пожежі.",
+      "scope": "Вранці",
+      "casualty_assertions": [],
+      "numbers": [],
+      "incident_time": null,
+      "incident_time_status": "not_established",
+      "reporting_period": null,
+      "state": "excluded",
+      "reason": "secondary_without_primary_episode",
+      "source_refs": [
+        "hyevuy_dnepr/104712"
+      ],
+      "display": null,
+      "source_recap_day": false,
+      "source_tier": "secondary"
+    },
+    {
+      "id": "6daa90db567deaf5eee1",
+      "section": "1.1",
+      "source_key": "truexadnepr/105357",
+      "source_url": "https://t.me/truexadnepr/105357",
+      "published_at": "2026-12-26T08:26:27+00:00",
+      "source_text": "Густим туманом накрило сьогодні Дніпро\n😶‍🌫️\nВидимість сягає лише 200–500 м. Будьте обережні на дорогах.\n🧵\n: anna.okhotnyk.\nТруха\n⚡️\nДніпро\n|",
+      "scope": "Густим туманом накрило сьогодні Дніпро Видимість сягає лише 200–500 м",
+      "casualty_assertions": [],
+      "numbers": [
+        "200–500"
+      ],
+      "incident_time": null,
+      "incident_time_status": "not_established",
+      "reporting_period": null,
+      "state": "excluded",
+      "reason": "no_current_location_specific_information",
+      "source_refs": [
+        "truexadnepr/105357"
+      ],
+      "display": null,
+      "source_recap_day": false,
+      "source_tier": "secondary"
+    },
+    {
+      "id": "5f00d3febe52df892d2c",
+      "section": "1.1",
+      "source_key": "truexadnepr/105358",
+      "source_url": "https://t.me/truexadnepr/105358",
+      "published_at": "2026-12-26T09:03:03+00:00",
+      "source_text": "Через стан доріг скасовують деякі автобуси у Самарівському районі,\n– ЗМІ.\nЗ 1 січня 2027 року автобус з с. Попасне до с. Голубівки більше не курсуватиме. Відповідне оголошення вже висить у салоні автобуса.\nМісцеві повідомляють, що Кільчені маршрутники відмовилися їздити через стан доріг. А до Герасимівки уже рік не ходить жоден громадський транспорт.\nТруха\n⚡️\nДніпро\n|",
+      "scope": "Через стан доріг скасовують деякі автобуси у Самарівському районі, – ЗМІ",
+      "casualty_assertions": [],
+      "numbers": [
+        "1",
+        "2027"
+      ],
+      "incident_time": null,
+      "incident_time_status": "not_established",
+      "reporting_period": null,
+      "state": "excluded",
+      "reason": "no_current_location_specific_information",
+      "source_refs": [
+        "truexadnepr/105358"
+      ],
+      "display": null,
+      "source_recap_day": false,
+      "source_tier": "secondary"
+    },
+    {
+      "id": "82072fa66a8941d0e009",
+      "section": "1.1",
+      "source_key": "dnepr_operativ/120511",
+      "source_url": "https://t.me/dnepr_operativ/120511",
+      "published_at": "2026-12-26T10:49:41+00:00",
+      "source_text": "⚠️\nАварія на перехресті Короленка і Святослава Хороброго\n. Рух дещо ускладнений.\n❤\nInstagram\n🟥\n👇\n@dnepr_operativbot",
+      "scope": "Аварія на перехресті Короленка і Святослава Хороброго",
+      "casualty_assertions": [],
+      "numbers": [],
+      "incident_time": null,
+      "incident_time_status": "not_established",
+      "reporting_period": null,
+      "state": "excluded",
+      "reason": "no_current_location_specific_information",
+      "source_refs": [
+        "dnepr_operativ/120511"
+      ],
+      "display": null,
+      "source_recap_day": false,
+      "source_tier": "secondary"
+    },
+    {
+      "id": "297325c922dc2669e021",
+      "section": "1.1",
+      "source_key": "truexadnepr/105369",
+      "source_url": "https://t.me/truexadnepr/105369",
+      "published_at": "2026-12-26T11:28:34+00:00",
+      "source_text": "👀\nВодій влетів у стійку шлагбауму на парковці на Європейській площі.\nАварія на рівному місці. Тепер ще й шлагбаум не працює.\nТруха\n⚡️\nДніпро\n|",
+      "scope": "Водій влетів у стійку шлагбауму на парковці на Європейській площі",
+      "casualty_assertions": [],
+      "numbers": [],
+      "incident_time": null,
+      "incident_time_status": "not_established",
+      "reporting_period": null,
+      "state": "excluded",
+      "reason": "no_current_location_specific_information",
+      "source_refs": [
+        "truexadnepr/105369"
+      ],
+      "display": null,
+      "source_recap_day": false,
+      "source_tier": "secondary"
+    },
+    {
+      "id": "cd37627aceca9f84bab2",
+      "section": "2.1",
+      "source_key": "huevuy_nmsk/112498",
+      "source_url": "https://t.me/huevuy_nmsk/112498",
+      "published_at": "2026-12-26T13:36:19+00:00",
+      "source_text": "⚡️\nУночі росіяни атакували залізничні мости, три підстанції та інші об’єкти Укрзалізниці\n, — Перцовський\nПостраждалих немає. Попри обстріли, потяги курсують за графіком.",
+      "scope": "Уночі",
+      "casualty_assertions": [],
+      "numbers": [],
+      "incident_time": null,
+      "incident_time_status": "not_established",
+      "reporting_period": null,
+      "state": "excluded",
+      "reason": "secondary_without_primary_episode",
+      "source_refs": [
+        "huevuy_nmsk/112498"
+      ],
+      "display": null,
+      "source_recap_day": false,
+      "source_tier": "secondary"
+    },
+    {
+      "id": "3e64f7b53ba1a2c8bd4f",
+      "section": "1.1",
+      "source_key": "huevuy_nmsk/112516",
+      "source_url": "https://t.me/huevuy_nmsk/112516",
+      "published_at": "2026-12-26T17:13:07+00:00",
+      "source_text": "⚡️\nУ місті Самар та по Дніпропетровській області застосовано аварійні відключення електроенергії.\nПеред цим мешканці повідомляли про значні перепади та критично низьку напругу в електромережі. Також у деяких районах світло миготіло перед зникненням електроенергії.\nУ Вас є світло?\nТак -\n👍\nНі -\n👎",
+      "scope": "місті Самар та по Дніпропетровській області застосовано аварійні відключення електроенергії",
+      "casualty_assertions": [],
+      "numbers": [],
+      "incident_time": null,
+      "incident_time_status": "not_established",
+      "reporting_period": null,
+      "state": "excluded",
+      "reason": "no_current_location_specific_information",
+      "source_refs": [
+        "huevuy_nmsk/112516"
+      ],
+      "display": null,
+      "source_recap_day": false,
+      "source_tier": "secondary"
+    },
+    {
+      "id": "b8044d6e0c8580bd44e1",
+      "section": "1.1",
+      "source_key": "truexadnepr/105393",
+      "source_url": "https://t.me/truexadnepr/105393",
+      "published_at": "2026-12-26T17:16:34+00:00",
+      "source_text": "Зупинився весь електротранспорт через знеструмлення у Дніпрі,\n– ДепТранс.\nСтанції метро працюють як укриття.\nТруха\n⚡️\nДніпро\n|",
+      "scope": "Зупинився весь електротранспорт через знеструмлення у Дніпрі, – ДепТранс",
+      "casualty_assertions": [],
+      "numbers": [],
+      "incident_time": null,
+      "incident_time_status": "not_established",
+      "reporting_period": null,
+      "state": "excluded",
+      "reason": "no_current_location_specific_information",
+      "source_refs": [
+        "truexadnepr/105393"
+      ],
+      "display": null,
+      "source_recap_day": false,
+      "source_tier": "secondary"
+    },
+    {
+      "id": "518475bf2918058bafc2",
+      "section": "1.1",
+      "source_key": "dnepr_operativ/120538",
+      "source_url": "https://t.me/dnepr_operativ/120538",
+      "published_at": "2026-12-26T17:16:42+00:00",
+      "source_text": "❌\nУ Дніпрі зупинили весь електротранспорт та метро через знеструмлення\n.\nНе працюють усі трамвайні та тролейбусні маршрути. Також призупинено рух поїздів метро.\nСтанції метрополітену продовжують працювати як укриття.\n❤\nInstagram\n🟥\n👇\n@dnepr_operativbot",
+      "scope": "Дніпрі зупинили весь електротранспорт та метро через знеструмлення",
+      "casualty_assertions": [],
+      "numbers": [],
+      "incident_time": null,
+      "incident_time_status": "not_established",
+      "reporting_period": null,
+      "state": "excluded",
+      "reason": "no_current_location_specific_information",
+      "source_refs": [
+        "dnepr_operativ/120538"
+      ],
+      "display": null,
+      "source_recap_day": false,
+      "source_tier": "secondary"
+    },
+    {
+      "id": "04ef36a5f241aa8b2a54",
+      "section": "3.1",
+      "source_key": "DniproCityOfficial/18149",
+      "source_url": "https://t.me/DniproCityOfficial/18149",
+      "published_at": "2026-12-26T17:18:41+00:00",
+      "source_text": "❗️\nОперативна інформація щодо роботи електротранспорту у Дніпрі\n❗️\n🚃\n🚎\nЧерез знеструмлення тягових підстанцій, які живлять контактну мережу електротранспорту, роботу всіх трамвайних та тролейбусних маршрутів призупинено.\n🚇\nУ зв’язку з аварійним відключенням живлення метрополітену рух поїздів призупинено. Станції працюють як укриття.\nℹ️\nДепартамент транспорту та транспортної інфраструктури Дніпровської міської ради",
+      "scope": null,
+      "casualty_assertions": [],
+      "numbers": [],
+      "incident_time": null,
+      "incident_time_status": "not_established",
+      "reporting_period": null,
+      "state": "service_input",
+      "reason": null,
+      "source_refs": [
+        "DniproCityOfficial/18149"
+      ],
+      "display": null,
       "source_recap_day": false,
       "source_tier": "primary"
     },
     {
-      "id": "2a660cca00432591bc78",
+      "id": "6cd19ded50fdbedcc9b4",
       "section": "1.1",
-      "source_key": "DniproCityOfficial/18130",
-      "source_url": "https://t.me/DniproCityOfficial/18130",
-      "published_at": "2026-12-26T05:03:02+00:00",
-      "source_text": "❗️\nУВАГА\n❗️\nЗа інформацією ПрАТ «ПЕЕМ «ЦЕК» за розпорядженням диспетчерського центру НЕК «Укренерго»,\n26 ГРУДНЯ з 00:00 до 24:00 застосовуватимуться відключення наступних черг:\n🔹\nЧерга 1.1\n08:00-10:00\n🔹\nЧерга 1.2\n08:00-10:00\n🔹\nЧерга 2.1\n17:00-20:00\n🔹\nЧерга 2.2\n17:00-20:30\n🔹\nЧерга 3.1\n10:00-13:30\n🔹\nЧерга 3.2\n10:00-13:30\n20:30-24:00\n🔹\nЧерга 5.1\n13:30-17:00\n🔹\nЧерга 5.2\n13:30-17:00\n❗️\nВАЖЛИВО\n❗️\nПротягом доби, за розпорядженням НЕК «Укренерго», графік може змінюватися\n‼️",
+      "source_key": "truexadnepr/105394",
+      "source_url": "https://t.me/truexadnepr/105394",
+      "published_at": "2026-12-26T17:33:56+00:00",
+      "source_text": "💡\nАварійні відключення світла сталися у Дніпрі та районі,\n– ДТЕК.\nФахівці вже працюють на відновленням електропостачання.\nТруха\n⚡️\nДніпро\n|",
+      "scope": "Аварійні відключення світла сталися у Дніпрі та районі, – ДТЕК",
+      "casualty_assertions": [],
+      "numbers": [],
+      "incident_time": null,
+      "incident_time_status": "not_established",
+      "reporting_period": null,
+      "state": "excluded",
+      "reason": "no_current_location_specific_information",
+      "source_refs": [
+        "truexadnepr/105394"
+      ],
+      "display": null,
+      "source_recap_day": false,
+      "source_tier": "secondary"
+    },
+    {
+      "id": "058389ffa6e4d9f4a43c",
+      "section": "1.1",
+      "source_key": "dnepr_operativ/120539",
+      "source_url": "https://t.me/dnepr_operativ/120539",
+      "published_at": "2026-12-26T17:34:46+00:00",
+      "source_text": "⚡️\nАварійні відключення електроенергії запровадили у Дніпрі та Дніпровському районі,\n– ДТЕК\n❤\nInstagram\n🟥\n👇\n@dnepr_operativbot",
+      "scope": null,
+      "casualty_assertions": [],
+      "numbers": [],
+      "incident_time": null,
+      "incident_time_status": "not_established",
+      "reporting_period": null,
+      "state": "excluded",
+      "reason": "no_current_location_specific_information",
+      "source_refs": [
+        "dnepr_operativ/120539"
+      ],
+      "display": null,
+      "source_recap_day": false,
+      "source_tier": "secondary"
+    },
+    {
+      "id": "9441b9c83c062e918d06",
+      "section": "1.1",
+      "source_key": "huevuy_nmsk/112518",
+      "source_url": "https://t.me/huevuy_nmsk/112518",
+      "published_at": "2026-12-26T17:39:30+00:00",
+      "source_text": "‼️\nУ Дніпрі блекаут: зупинили весь електротранспорт та метро через знеструмлення, — місцеві ЗМІ\nНе працюють усі трамвайні та тролейбусні маршрути. Також призупинено рух поїздів метро. Станції метрополітену продовжують працювати як укриття.",
+      "scope": "Дніпрі блекаут",
+      "casualty_assertions": [],
+      "numbers": [],
+      "incident_time": null,
+      "incident_time_status": "not_established",
+      "reporting_period": null,
+      "state": "excluded",
+      "reason": "no_current_location_specific_information",
+      "source_refs": [
+        "huevuy_nmsk/112518"
+      ],
+      "display": null,
+      "source_recap_day": false,
+      "source_tier": "secondary"
+    },
+    {
+      "id": "7508e088ddd7dc7133f0",
+      "section": "1.1",
+      "source_key": "cek_info/4653",
+      "source_url": "https://t.me/cek_info/4653",
+      "published_at": "2026-12-26T17:42:21+00:00",
+      "source_text": "📢\nШановні споживачі\n‼️\nПрипинено подачу електроенергії на енергообладнання ПрАТ \"ПЕЕМ \"ЦЕК\".\nПоки що, на жаль, неможливо спрогнозувати терміни відновлення електропостачання.\nОчікуємо на подачу напруги на наші енергооб'єкти та сподіваємося на розуміння.",
+      "scope": "Шановні споживачі Припинено подачу електроенергії на енергообладнання ПрАТ \"ПЕЕМ \"ЦЕК\"",
+      "casualty_assertions": [],
+      "numbers": [],
+      "incident_time": null,
+      "incident_time_status": "not_established",
+      "reporting_period": null,
+      "state": "included",
+      "reason": null,
+      "source_refs": [
+        "cek_info/4653"
+      ],
+      "display": "Шановні споживачі Припинено подачу електроенергії на енергообладнання ПрАТ \"ПЕЕМ \"ЦЕК\". Поки що, на жаль, неможливо спрогнозувати терміни відновлення електропостачання. Очікуємо на подачу напруги на наші енергооб'єкти та сподіваємося на розуміння.",
+      "source_recap_day": false,
+      "source_tier": "primary"
+    },
+    {
+      "id": "56df553389ac77e17b0e",
+      "section": "1.1",
+      "source_key": "cek_info/4655",
+      "source_url": "https://t.me/cek_info/4655",
+      "published_at": "2026-12-26T18:38:00+00:00",
+      "source_text": "📢\nШановні мешканці м. ПАВЛОГРАД\n‼️\nГПВ на 27 ГРУДНЯ для споживачів міста, які тимчасово вимикаються за окремим графіком:\n📌\n2.2 черга:\n✔️\n00:00 - 02:00\n✔️\n07:00 - 12:00\n✔️\n17:00 - 22:00\n📌\n6.2 черга:\n✔️\n02:00 - 07:00\n✔️\n12:00 - 17:00\n✔️\n22:00 - 24:00\nДякуємо за розуміння та вибачаємося за тимчасові незручності\n‼️",
+      "scope": "Шановні мешканці м",
+      "casualty_assertions": [],
+      "numbers": [
+        "27",
+        "2",
+        "2",
+        "00",
+        "00",
+        "02",
+        "00",
+        "07",
+        "00",
+        "12",
+        "00",
+        "17",
+        "00",
+        "22",
+        "00",
+        "6",
+        "2",
+        "02",
+        "00",
+        "07",
+        "00",
+        "12",
+        "00",
+        "17",
+        "00",
+        "22",
+        "00",
+        "24",
+        "00"
+      ],
+      "incident_time": null,
+      "incident_time_status": "not_established",
+      "reporting_period": null,
+      "state": "excluded",
+      "reason": "no_current_location_specific_information",
+      "source_refs": [
+        "cek_info/4655"
+      ],
+      "display": null,
+      "source_recap_day": false,
+      "source_tier": "primary"
+    },
+    {
+      "id": "92eff200237e33d78bd5",
+      "section": "1.1",
+      "source_key": "truexadnepr/105408",
+      "source_url": "https://t.me/truexadnepr/105408",
+      "published_at": "2026-12-26T19:33:42+00:00",
+      "source_text": "😱\nBMW знесла стовп біля ТРЦ «Neo Plaza» на проспекті Науки,\n– ЗМІ.\nУ напрямку «Дафі» стовп упав, а у зворотному боці через дорогу звисають дроти. На ділянці темно, тож видимість погана, будьте дуже обережні.\nТруха\n⚡️\nДніпро\n|",
+      "scope": "BMW знесла стовп біля ТРЦ «Neo Plaza» на проспекті Науки, – ЗМІ",
+      "casualty_assertions": [],
+      "numbers": [],
+      "incident_time": null,
+      "incident_time_status": "not_established",
+      "reporting_period": null,
+      "state": "excluded",
+      "reason": "no_current_location_specific_information",
+      "source_refs": [
+        "truexadnepr/105408"
+      ],
+      "display": null,
+      "source_recap_day": false,
+      "source_tier": "secondary"
+    },
+    {
+      "id": "e3cf47b9e4c5d704786e",
+      "section": "1.1",
+      "source_key": "DniproCityOfficial/18151",
+      "source_url": "https://t.me/DniproCityOfficial/18151",
+      "published_at": "2026-12-26T21:53:38+00:00",
+      "source_text": "❗️\nУВАГА\n❗️\nЗа інформацією ПрАТ «ПЕЕМ «ЦЕК» за розпорядженням диспетчерського центру НЕК «Укренерго»,\n27 ГРУДНЯ з 00:00 до 24:00 застосовуватимуться відключення наступних черг:\n🔹\nЧерга 2.1\n14:00-17:30\n🔹\nЧерга 2.2\n14:00-17:30\n🔹\nЧерга 3.1\n08:00-10:30\n🔹\nЧерга 3.2\n08:00-10:30\n🔹\nЧерга 4.1\n17:30-20:00\n🔹\nЧерга 4.2\n17:30-21:00\n🔹\nЧерга 5.1\n10:30-14:00\n🔹\nЧерга 5.2\n10:30-14:00\n🔹\nЧерга 6.1\n21:00-24:00\n❗️\nВАЖЛИВО\n❗️\nПротягом доби, за розпорядженням НЕК «Укренерго», графік може змінюватися\n‼️",
       "scope": null,
       "casualty_assertions": [],
       "numbers": [
-        "26",
+        "27",
         "00",
         "00",
         "24",
         "00",
-        "1",
-        "1",
-        "08",
-        "00-10",
-        "00",
-        "1",
-        "2",
-        "08",
-        "00-10",
-        "00",
         "2",
         "1",
-        "17",
-        "00-20",
-        "00",
+        "14",
+        "00-17",
+        "30",
         "2",
         "2",
-        "17",
-        "00-20",
+        "14",
+        "00-17",
         "30",
         "3",
         "1",
-        "10",
-        "00-13",
+        "08",
+        "00-10",
         "30",
         "3",
         "2",
-        "10",
-        "00-13",
+        "08",
+        "00-10",
         "30",
-        "20",
-        "30-24",
+        "4",
+        "1",
+        "17",
+        "30-20",
+        "00",
+        "4",
+        "2",
+        "17",
+        "30-21",
         "00",
         "5",
         "1",
-        "13",
-        "30-17",
+        "10",
+        "30-14",
         "00",
         "5",
         "2",
-        "13",
-        "30-17",
+        "10",
+        "30-14",
+        "00",
+        "6",
+        "1",
+        "21",
+        "00-24",
         "00"
       ],
       "incident_time": null,
@@ -1126,18 +2195,148 @@
       "state": "included",
       "reason": null,
       "source_refs": [
-        "DniproCityOfficial/18130"
+        "DniproCityOfficial/18151"
       ],
-      "display": "УВАГА За інформацією ПрАТ «ПЕЕМ «ЦЕК» за розпорядженням диспетчерського центру НЕК «Укренерго», 26 ГРУДНЯ з 00:00 до 24:00 застосовуватимуться відключення наступних черг: Черга 1.1 08:00-10:00 Черга 1.2 08:00-10:00 Черга 2.1 17:00-20:00 Черга 2.2 17:00-20:30 Черга 3.1 10:00-13:30 Черга 3.2 10:00-13:30 20:30-24:00 Черга 5.1 13:30-17:00 Черга 5.2 13:30-17:00 ВАЖЛИВО Протягом доби, за розпорядженням НЕК «Укренерго», графік може змінюватися.",
+      "display": "УВАГА За інформацією ПрАТ «ПЕЕМ «ЦЕК» за розпорядженням диспетчерського центру НЕК «Укренерго», 27 ГРУДНЯ з 00:00 до 24:00 застосовуватимуться відключення наступних черг: Черга 2.1 14:00-17:30 Черга 2.2 14:00-17:30 Черга 3.1 08:00-10:30 Черга 3.2 08:00-10:30 Черга 4.1 17:30-20:00 Черга 4.2 17:30-21:00 Черга 5.1 10:30-14:00 Черга 5.2 10:30-14:00 Черга 6.1 21:00-24:00 ВАЖЛИВО Протягом доби, за розпорядженням НЕК «Укренерго», графік може змінюватися.",
       "source_recap_day": false,
       "source_tier": "primary"
     },
     {
-      "id": "ab965b21be1379c6875d",
+      "id": "f6e8ca26c147e93a8394",
+      "section": "1.1",
+      "source_key": "truexadnepr/105414",
+      "source_url": "https://t.me/truexadnepr/105414",
+      "published_at": "2026-12-26T22:38:50+00:00",
+      "source_text": "18.1 – 08:00–11:00.\n⚡️\nГрафіки відключення, оновлені черги, все про світло в Дніпрі та області тут\n➡️\nhttps://svitlo-ua.info",
+      "scope": "18",
+      "casualty_assertions": [],
+      "numbers": [
+        "18",
+        "1",
+        "08",
+        "00–11",
+        "00"
+      ],
+      "incident_time": null,
+      "incident_time_status": "not_established",
+      "reporting_period": null,
+      "state": "excluded",
+      "reason": "no_current_location_specific_information",
+      "source_refs": [
+        "truexadnepr/105414"
+      ],
+      "display": null,
+      "source_recap_day": false,
+      "source_tier": "secondary"
+    },
+    {
+      "id": "8a6240f98632f92dc1d6",
+      "section": "1.1",
+      "source_key": "DniproCityOfficial/18153",
+      "source_url": "https://t.me/DniproCityOfficial/18153",
+      "published_at": "2026-12-27T05:02:01+00:00",
+      "source_text": "❗️\nУВАГА\n❗️\nЗа інформацією ПрАТ «ПЕЕМ «ЦЕК» за розпорядженням диспетчерського центру НЕК «Укренерго»,\n27 ГРУДНЯ з 00:00 до 24:00 застосовуватимуться відключення наступних черг:\n🔹\nЧерга 2.1\n14:00-17:30\n🔹\nЧерга 2.2\n14:00-17:30\n🔹\nЧерга 3.1\n08:00-10:30\n🔹\nЧерга 3.2\n08:00-10:30\n🔹\nЧерга 4.1\n17:30-20:00\n🔹\nЧерга 4.2\n17:30-21:00\n🔹\nЧерга 5.1\n10:30-14:00\n🔹\nЧерга 5.2\n10:30-14:00\n🔹\nЧерга 6.1\n21:00-24:00\n❗️\nВАЖЛИВО\n❗️\nПротягом доби, за розпорядженням НЕК «Укренерго», графік може змінюватися\n‼️",
+      "scope": null,
+      "casualty_assertions": [],
+      "numbers": [
+        "27",
+        "00",
+        "00",
+        "24",
+        "00",
+        "2",
+        "1",
+        "14",
+        "00-17",
+        "30",
+        "2",
+        "2",
+        "14",
+        "00-17",
+        "30",
+        "3",
+        "1",
+        "08",
+        "00-10",
+        "30",
+        "3",
+        "2",
+        "08",
+        "00-10",
+        "30",
+        "4",
+        "1",
+        "17",
+        "30-20",
+        "00",
+        "4",
+        "2",
+        "17",
+        "30-21",
+        "00",
+        "5",
+        "1",
+        "10",
+        "30-14",
+        "00",
+        "5",
+        "2",
+        "10",
+        "30-14",
+        "00",
+        "6",
+        "1",
+        "21",
+        "00-24",
+        "00"
+      ],
+      "incident_time": null,
+      "incident_time_status": "not_established",
+      "reporting_period": null,
+      "state": "included",
+      "reason": null,
+      "source_refs": [
+        "DniproCityOfficial/18153"
+      ],
+      "display": "УВАГА За інформацією ПрАТ «ПЕЕМ «ЦЕК» за розпорядженням диспетчерського центру НЕК «Укренерго», 27 ГРУДНЯ з 00:00 до 24:00 застосовуватимуться відключення наступних черг: Черга 2.1 14:00-17:30 Черга 2.2 14:00-17:30 Черга 3.1 08:00-10:30 Черга 3.2 08:00-10:30 Черга 4.1 17:30-20:00 Черга 4.2 17:30-21:00 Черга 5.1 10:30-14:00 Черга 5.2 10:30-14:00 Черга 6.1 21:00-24:00 ВАЖЛИВО Протягом доби, за розпорядженням НЕК «Укренерго», графік може змінюватися.",
+      "source_recap_day": false,
+      "source_tier": "primary"
+    },
+    {
+      "id": "852204cdc05bd25d756e",
+      "section": "1.1",
+      "source_key": "truexadnepr/105431",
+      "source_url": "https://t.me/truexadnepr/105431",
+      "published_at": "2026-12-27T05:16:18+00:00",
+      "source_text": "18.1: 08:00 – 11:00;\n⚡️\nГрафіки відключення, оновлені черги, все про світло в Дніпрі та області тут\n➡️\nhttps://svitlo-ua.info",
+      "scope": "18",
+      "casualty_assertions": [],
+      "numbers": [
+        "18",
+        "1",
+        "08",
+        "00",
+        "11",
+        "00"
+      ],
+      "incident_time": null,
+      "incident_time_status": "not_established",
+      "reporting_period": null,
+      "state": "excluded",
+      "reason": "no_current_location_specific_information",
+      "source_refs": [
+        "truexadnepr/105431"
+      ],
+      "display": null,
+      "source_recap_day": false,
+      "source_tier": "secondary"
+    },
+    {
+      "id": "0dbbcca2780370096a84",
       "section": "3.1",
-      "source_key": "DniproCityOfficial/18131",
-      "source_url": "https://t.me/DniproCityOfficial/18131",
-      "published_at": "2026-12-26T05:27:01+00:00",
+      "source_key": "DniproCityOfficial/18154",
+      "source_url": "https://t.me/DniproCityOfficial/18154",
+      "published_at": "2026-12-27T05:27:01+00:00",
       "source_text": "Сьогодні у Дніпрі діють зміни у русі громадського транспорту\n⛔️\nПерекриють рух по вул. Західний шлях через будівництво водоводу. У зв’язку з цим\nдіятимуть тимчасові зміни у русі громадського та приватного транспорту\n.",
       "scope": "Сьогодні у Дніпрі діють зміни у русі громадського транспорту Перекриють рух по вул",
       "casualty_assertions": [],
@@ -1148,20 +2347,20 @@
       "state": "service_input",
       "reason": null,
       "source_refs": [
-        "DniproCityOfficial/18131"
+        "DniproCityOfficial/18154"
       ],
       "display": null,
       "source_recap_day": false,
       "source_tier": "primary"
     },
     {
-      "id": "2588b4663d798526990c",
+      "id": "bfdbe3f3dc664c5e4234",
       "section": "2.1",
-      "source_key": "dnepr_operativ/120497",
-      "source_url": "https://t.me/dnepr_operativ/120497",
-      "published_at": "2026-12-26T05:31:27+00:00",
-      "source_text": "❗️\nПісля опівночі ворог атакував безпілотником Синельниківський район\n— ДніпроОВА\nУ Славгородській громаді на території приватного домоволодіння виникла пожежа. Є руйнування.\n❤\nInstagram\n🟥\n👇\n@dnepr_operativbot",
-      "scope": "Після опівночі",
+      "source_key": "dnepr_operativ/120558",
+      "source_url": "https://t.me/dnepr_operativ/120558",
+      "published_at": "2026-12-27T05:32:29+00:00",
+      "source_text": "Синельниківський район. Ворог атакував Петропавлівську та Миколаївську громади. Внаслідок ударів горіли приватні будинки та надвірні споруди.",
+      "scope": "Синельниківський район",
       "casualty_assertions": [],
       "numbers": [],
       "incident_time": null,
@@ -1170,7 +2369,7 @@
       "state": "excluded",
       "reason": "secondary_without_primary_episode",
       "source_refs": [
-        "dnepr_operativ/120497"
+        "dnepr_operativ/120558"
       ],
       "display": null,
       "source_recap_day": false,
@@ -1184,13 +2383,20 @@
     ],
     "1.2": [],
     "2.1": [
-      "Обласне зведення на 07:30 26.12.2026: .",
-      "Після опівночі ворог атакував безпілотником Синельниківський район. У Славгородській громаді на території приватного домоволодіння виникла пожежа. Є руйнування."
+      "Вранці ворог атакував Дніпро безпілотником. Загорілося сіно на території приватного підприємства. На місці працюють надзвичайники. Триває ліквідація пожежі.",
+      "По Дніпру противник поцілив безпілотником. На території приватного підприємства згоріло сіно.",
+      "У Мирівській громаді поранено 70-річного чоловіка. У тяжкому стані його госпіталізували до лікарні. У Нікополі внаслідок влучання зайнялися гараж і легковий автомобіль. Також ворог завдавав ударів по Марганцю та Покровській громаді.",
+      "У Слов’янській громаді травми отримали п’ятеро людей. Дніпропетровщина 26 грудня 18:30.",
+      ".",
+      "Обласне зведення на 07:30 27.12.2026: Постраждала людина. Ворог атакував область 9 безпілотниками.",
+      "Травми отримав 27-річний чоловік. Горів гараж із легковим автомобілем усередині. Окрім цього, у Слобожанській громаді виникло займання на відкритій території.",
+      "Ворог атакував Петропавлівську та Миколаївську громади. Внаслідок ударів горіли приватні будинки та надвірні споруди.",
+      "Кривий Ріг. Під ударом опинився об’єкт енергетичної інфраструктури. Також вогнем пошкоджено автобуси."
     ],
     "2.2": [],
     "2.3": [],
     "3.1": [
-      "26 грудня у Дніпрі діють зміни у русі громадського транспорту: Перекриють рух по вул. Західний шлях через будівництво водоводу. У зв’язку з цим діятимуть тимчасові зміни у русі громадського та приватного транспорту."
+      "Дніпро: Оперативна інформація щодо роботи електротранспорту у Дніпрі Через знеструмлення тягових підстанцій, які живлять контактну мережу електротранспорту, роботу всіх трамвайних та тролейбусних маршрутів призупинено. У зв’язку з аварійним відключенням живлення метрополітену рух поїздів призупинено. Станції працюють як укриття. Департамент транспорту та транспортної інфраструктури Дніпровської міської ради 27 грудня у Дніпрі діють зміни у русі громадського транспорту: Перекриють рух по вул. Західний шлях через будівництво водоводу. У зв’язку з цим діятимуть тимчасові зміни у русі громадського та приватного транспорту."
     ]
   },
   "failed_sources": [],
@@ -1200,46 +2406,113 @@
   "casualty_summary_links": [],
   "public_projection": {
     "paragraphs": [
-      "26 грудня (станом на 07:30): .",
-      "Синельниківський район:\n26 грудня: Після опівночі ворог атакував безпілотником Синельниківський район. У Славгородській громаді на території приватного домоволодіння виникла пожежа. Є руйнування."
+      "27 грудня (станом на 07:30): Постраждала людина. Ворог атакував область 9 безпілотниками.",
+      "Дніпро:\nВранці ворог атакував Дніпро безпілотником. Загорілося сіно на території приватного підприємства. На місці працюють надзвичайники. Триває ліквідація пожежі. За 26 грудня: По Дніпру противник поцілив безпілотником. На території приватного підприємства згоріло сіно.",
+      "Нікополь:\n26 грудня у Мирівській громаді поранено 70-річного чоловіка. У тяжкому стані його госпіталізували до лікарні. У Нікополі внаслідок влучання зайнялися гараж і легковий автомобіль. Також ворог завдавав ударів по Марганцю та Покровській громаді.",
+      "Інші підтверджені наслідки:\n26 грудня у Слов’янській громаді травми отримали п’ятеро людей. Дніпропетровщина 26 грудня 18:30. . 27 грудня: Травми отримав 27-річний чоловік. Горів гараж із легковим автомобілем усередині. Окрім цього, у Слобожанській громаді виникло займання на відкритій території. Ворог атакував Петропавлівську та Миколаївську громади. Внаслідок ударів горіли приватні будинки та надвірні споруди.",
+      "Кривий Ріг:\n27 грудня: Кривий Ріг. Під ударом опинився об’єкт енергетичної інфраструктури. Також вогнем пошкоджено автобуси."
     ],
     "provenance": [
       {
-        "text": "26 грудня (станом на 07:30): .",
+        "text": "Вранці ворог атакував Дніпро безпілотником. Загорілося сіно на території приватного підприємства. На місці працюють надзвичайники. Триває ліквідація пожежі.",
         "record_ids": [
-          "74264f593aeb79533d2b"
+          "1fe7ee528e93ce31667f"
         ],
-        "reporting_period": "2026-12-26T07:30:00+02:00",
+        "reporting_period": null,
+        "place": "Дніпро"
+      },
+      {
+        "text": "По Дніпру противник поцілив безпілотником. На території приватного підприємства згоріло сіно.",
+        "record_ids": [
+          "42b4e64bfe0f1ca91bc9"
+        ],
+        "reporting_period": "2026-12-26T18:30:00+02:00",
+        "place": "Дніпро"
+      },
+      {
+        "text": "У Мирівській громаді поранено 70-річного чоловіка. У тяжкому стані його госпіталізували до лікарні.",
+        "record_ids": [
+          "c51cd1e29d797687bd72"
+        ],
+        "reporting_period": "2026-12-26T18:30:00+02:00",
+        "place": "Нікополь"
+      },
+      {
+        "text": "У Нікополі внаслідок влучання зайнялися гараж і легковий автомобіль. Також ворог завдавав ударів по Марганцю та Покровській громаді.",
+        "record_ids": [
+          "c51cd1e29d797687bd72"
+        ],
+        "reporting_period": "2026-12-26T18:30:00+02:00",
+        "place": "Нікополь"
+      },
+      {
+        "text": "У Слов’янській громаді травми отримали п’ятеро людей. Дніпропетровщина 26 грудня 18:30.",
+        "record_ids": [
+          "1624a6c9e4a71c7f5013"
+        ],
+        "reporting_period": "2026-12-26T18:30:00+02:00",
+        "place": null
+      },
+      {
+        "text": ".",
+        "record_ids": [
+          "5cfcbf68be5e29ddaf6b"
+        ],
+        "reporting_period": "2026-12-26T18:30:00+02:00",
+        "place": null
+      },
+      {
+        "text": "27 грудня (станом на 07:30): Постраждала людина. Ворог атакував область 9 безпілотниками.",
+        "record_ids": [
+          "5278c332a731a15aac2e"
+        ],
+        "reporting_period": "2026-12-27T07:30:00+02:00",
         "place": "Область"
       },
       {
-        "text": "Після опівночі ворог атакував безпілотником Синельниківський район. У Славгородській громаді на території приватного домоволодіння виникла пожежа. Є руйнування.",
+        "text": "Травми отримав 27-річний чоловік. Горів гараж із легковим автомобілем усередині. Окрім цього, у Слобожанській громаді виникло займання на відкритій території.",
         "record_ids": [
-          "fff86656350954472be7"
+          "7478ed8459665b5c0f63"
         ],
-        "reporting_period": "2026-12-26T07:30:00+02:00",
-        "place": "Синельниківський район"
+        "reporting_period": "2026-12-27T07:30:00+02:00",
+        "place": null
+      },
+      {
+        "text": "Ворог атакував Петропавлівську та Миколаївську громади. Внаслідок ударів горіли приватні будинки та надвірні споруди.",
+        "record_ids": [
+          "8458c48249d9aa11480f"
+        ],
+        "reporting_period": "2026-12-27T07:30:00+02:00",
+        "place": null
+      },
+      {
+        "text": "Кривий Ріг. Під ударом опинився об’єкт енергетичної інфраструктури. Також вогнем пошкоджено автобуси.",
+        "record_ids": [
+          "2eb786fcf1cf7a8a5fbb"
+        ],
+        "reporting_period": "2026-12-27T07:30:00+02:00",
+        "place": "Кривий Ріг"
       }
     ],
     "conflicts": [],
     "name_normalizations": [],
-    "overview": "26 грудня у Дніпрі та області прогнозується туман - сповіщає Дніпропетровський РЦГМ. Видимість у Дніпрі та західній половині області 600 - 1000 метрів У східній половині області — 200 - 500 метрів Рівень небезпеки ЦЕК: відключення електроенергії. Шановні споживачі Повідомляємо, що за розпорядженням диспетчерського центру НЕК \"Укренерго\", 26 ГРУДНЯ з 00:00 до 24:00 застосовуватимуться відключення наступних черг: Черга 1.1 08:00-10:00 Черга 1.2 08:00-10:00 Черга 2.1 17:00-20:00 Черга 2.2 17:00-20:30 Черга 3.1 10:00-13:30 Черга 3.2 10:00-13:30 20:30-24:00 Черга 5.1 13:30-17:00 Черга 5.2 13:30-17:00 Попереджаємо, що протягом доби, за розпорядженням НЕК \"Укренерго\", графік може змінюватися",
+    "overview": "Шановні споживачі Припинено подачу електроенергії на енергообладнання ПрАТ \"ПЕЕМ \"ЦЕК\". Поки що, на жаль, неможливо спрогнозувати терміни відновлення електропостачання. Очікуємо на подачу напруги на наші енергооб'єкти та сподіваємося на розуміння. УВАГА За інформацією ПрАТ «ПЕЕМ «ЦЕК» за розпорядженням диспетчерського центру НЕК «Укренерго», 27 ГРУДНЯ з 00:00 до 24:00 застосовуватимуться відключення наступних черг: Черга 2.1 14:00-17:30 Черга 2.2 14:00-17:30 Черга 3.1 08:00-10:30 Черга 3.2 08:00-10:30 Черга 4.1 17:30-20:00 Черга 4.2 17:30-21:00 Черга 5.1 10:30-14:00 Черга 5.2 10:30-14:00 Черга 6.1 21:00-24:00 ВАЖЛИВО Протягом доби, за розпорядженням НЕК «Укренерго», графік може змінюватися.",
     "reference_checked_on": "2026-10-24"
   },
   "budget_plan": {
     "limit": 500,
-    "initial_words": 166,
-    "final_words": 166,
+    "initial_words": 303,
+    "final_words": 303,
     "operations": [],
     "status": "fits"
   },
   "claim_plan": [
     {
-      "claim_id": "6073052c63ff29d0f2120bcc",
-      "record_id": "fff86656350954472be7",
-      "source_key": "dnipropetrovskaODA/34283",
-      "source_text": "Після опівночі ворог атакував безпілотником Синельниківський район.",
-      "place": "Синельниківський район",
+      "claim_id": "cc76e2ad582070c3ca6c3617",
+      "record_id": "42b4e64bfe0f1ca91bc9",
+      "source_key": "dnipropetrovskaODA/34295",
+      "source_text": "По Дніпру противник поцілив безпілотником.",
+      "place": "Дніпро",
       "predicates": [
         "attack"
       ],
@@ -1247,41 +2520,321 @@
       "reason": "verbatim_or_morphological_rendering"
     },
     {
-      "claim_id": "285da3b18a9ea5c6536fec6b",
-      "record_id": "fff86656350954472be7",
-      "source_key": "dnipropetrovskaODA/34283",
-      "source_text": "У Славгородській громаді на території приватного домоволодіння виникла пожежа.",
-      "place": "Синельниківський район",
+      "claim_id": "fbde5f2a7d5155941d56e3bc",
+      "record_id": "42b4e64bfe0f1ca91bc9",
+      "source_key": "dnipropetrovskaODA/34295",
+      "source_text": "На території приватного підприємства згоріло сіно.",
+      "place": "Дніпро",
       "predicates": [
-        "fire"
+        "opaque"
       ],
       "disposition": "rendered",
       "reason": "verbatim_or_morphological_rendering"
     },
     {
-      "claim_id": "8b3a03c8b30b1b0c288d375f",
-      "record_id": "fff86656350954472be7",
-      "source_key": "dnipropetrovskaODA/34283",
-      "source_text": "Є руйнування.",
+      "claim_id": "c052f944206eeef0528cc4af",
+      "record_id": "c51cd1e29d797687bd72",
+      "source_key": "dnipropetrovskaODA/34295",
+      "source_text": "Нікопольський район.",
+      "place": "Нікопольщина",
+      "predicates": [
+        "opaque"
+      ],
+      "disposition": "excluded",
+      "reason": "complete_non_operational_formula"
+    },
+    {
+      "claim_id": "3a766dddbcae7e7a1862fa8a",
+      "record_id": "c51cd1e29d797687bd72",
+      "source_key": "dnipropetrovskaODA/34295",
+      "source_text": "У Мирівській громаді поранено 70-річного чоловіка.",
+      "place": "Нікопольщина",
+      "predicates": [
+        "casualty"
+      ],
+      "disposition": "unresolved",
+      "reason": null
+    },
+    {
+      "claim_id": "3433afce843266168082de16",
+      "record_id": "c51cd1e29d797687bd72",
+      "source_key": "dnipropetrovskaODA/34295",
+      "source_text": "У тяжкому стані його госпіталізували до лікарні.",
+      "place": "Нікопольщина",
+      "predicates": [
+        "casualty"
+      ],
+      "disposition": "unresolved",
+      "reason": null
+    },
+    {
+      "claim_id": "b85cdf294ffe5ea2abcdf0a7",
+      "record_id": "c51cd1e29d797687bd72",
+      "source_key": "dnipropetrovskaODA/34295",
+      "source_text": "У Нікополі внаслідок влучання зайнялися гараж і легковий автомобіль.",
+      "place": "Нікополь",
+      "predicates": [
+        "attack"
+      ],
+      "disposition": "unresolved",
+      "reason": null
+    },
+    {
+      "claim_id": "f63ee73388a0fb3571328b71",
+      "record_id": "c51cd1e29d797687bd72",
+      "source_key": "dnipropetrovskaODA/34295",
+      "source_text": "Також ворог завдавав ударів по Марганцю та Покровській громаді.",
+      "place": "Нікополь",
+      "predicates": [
+        "opaque"
+      ],
+      "disposition": "unresolved",
+      "reason": null
+    },
+    {
+      "claim_id": "fb00e5d86c2928a13462441a",
+      "record_id": "1624a6c9e4a71c7f5013",
+      "source_key": "dnipropetrovskaODA/34295",
+      "source_text": "Синельниківський район.",
       "place": "Синельниківський район",
       "predicates": [
         "opaque"
+      ],
+      "disposition": "excluded",
+      "reason": "complete_non_operational_formula"
+    },
+    {
+      "claim_id": "ecfee1bf8280f851a66e7cb4",
+      "record_id": "1624a6c9e4a71c7f5013",
+      "source_key": "dnipropetrovskaODA/34295",
+      "source_text": "У Слов’янській громаді травми отримали п’ятеро людей.",
+      "place": "Синельниківський район",
+      "predicates": [
+        "casualty"
+      ],
+      "disposition": "unresolved",
+      "reason": null
+    },
+    {
+      "claim_id": "fc9e8273548929fbe0a690b4",
+      "record_id": "1624a6c9e4a71c7f5013",
+      "source_key": "dnipropetrovskaODA/34295",
+      "source_text": "Дніпропетровщина 26 грудня 18:30",
+      "place": "Синельниківський район",
+      "predicates": [
+        "opaque"
+      ],
+      "disposition": "unresolved",
+      "reason": null
+    },
+    {
+      "claim_id": "7af613e8b801821347134a1d",
+      "record_id": "5278c332a731a15aac2e",
+      "source_key": "dnipropetrovskaODA/34297",
+      "source_text": "Постраждала людина.",
+      "place": null,
+      "predicates": [
+        "casualty"
+      ],
+      "disposition": "rendered",
+      "reason": "verbatim_or_morphological_rendering"
+    },
+    {
+      "claim_id": "f12e02bfd7ee620d345124ba",
+      "record_id": "5278c332a731a15aac2e",
+      "source_key": "dnipropetrovskaODA/34297",
+      "source_text": "Ворог атакував область 9 безпілотниками",
+      "place": null,
+      "predicates": [
+        "attack"
+      ],
+      "disposition": "rendered",
+      "reason": "verbatim_or_morphological_rendering"
+    },
+    {
+      "claim_id": "44eadd91635ceb48738cc566",
+      "record_id": "7478ed8459665b5c0f63",
+      "source_key": "dnipropetrovskaODA/34297",
+      "source_text": "Дніпровський район.",
+      "place": "Дніпровський район",
+      "predicates": [
+        "opaque"
+      ],
+      "disposition": "excluded",
+      "reason": "complete_non_operational_formula"
+    },
+    {
+      "claim_id": "9bfa220457271e3e211b52fb",
+      "record_id": "7478ed8459665b5c0f63",
+      "source_key": "dnipropetrovskaODA/34297",
+      "source_text": "Травми отримав 27-річний чоловік.",
+      "place": "Дніпровський район",
+      "predicates": [
+        "casualty"
+      ],
+      "disposition": "unresolved",
+      "reason": null
+    },
+    {
+      "claim_id": "c7d63d66525a22eae6c2273d",
+      "record_id": "7478ed8459665b5c0f63",
+      "source_key": "dnipropetrovskaODA/34297",
+      "source_text": "Горів гараж із легковим автомобілем усередині.",
+      "place": "Дніпровський район",
+      "predicates": [
+        "fire"
+      ],
+      "disposition": "unresolved",
+      "reason": null
+    },
+    {
+      "claim_id": "a81a265d992f19d93145bb4a",
+      "record_id": "7478ed8459665b5c0f63",
+      "source_key": "dnipropetrovskaODA/34297",
+      "source_text": "Окрім цього, у Слобожанській громаді виникло займання на відкритій території.",
+      "place": "Дніпровський район",
+      "predicates": [
+        "fire"
+      ],
+      "disposition": "unresolved",
+      "reason": null
+    },
+    {
+      "claim_id": "a2f5068dd5fab3b98ad179c2",
+      "record_id": "8458c48249d9aa11480f",
+      "source_key": "dnipropetrovskaODA/34297",
+      "source_text": "Синельниківський район.",
+      "place": "Синельниківський район",
+      "predicates": [
+        "opaque"
+      ],
+      "disposition": "excluded",
+      "reason": "complete_non_operational_formula"
+    },
+    {
+      "claim_id": "f52808448e93d3964dd25b31",
+      "record_id": "8458c48249d9aa11480f",
+      "source_key": "dnipropetrovskaODA/34297",
+      "source_text": "Ворог атакував Петропавлівську та Миколаївську громади.",
+      "place": "Синельниківський район",
+      "predicates": [
+        "attack"
+      ],
+      "disposition": "unresolved",
+      "reason": null
+    },
+    {
+      "claim_id": "24efa2c5116acb6a9d727963",
+      "record_id": "8458c48249d9aa11480f",
+      "source_key": "dnipropetrovskaODA/34297",
+      "source_text": "Внаслідок ударів горіли приватні будинки та надвірні споруди.",
+      "place": "Синельниківський район",
+      "predicates": [
+        "opaque"
+      ],
+      "disposition": "unresolved",
+      "reason": null
+    },
+    {
+      "claim_id": "fe56e1ba1963270d360fccfb",
+      "record_id": "2eb786fcf1cf7a8a5fbb",
+      "source_key": "dnipropetrovskaODA/34297",
+      "source_text": "Кривий Ріг.",
+      "place": "Кривий Ріг",
+      "predicates": [
+        "opaque"
+      ],
+      "disposition": "rendered",
+      "reason": "verbatim_or_morphological_rendering"
+    },
+    {
+      "claim_id": "bc0582fc848751e29c61b1f9",
+      "record_id": "2eb786fcf1cf7a8a5fbb",
+      "source_key": "dnipropetrovskaODA/34297",
+      "source_text": "Під ударом опинився об’єкт енергетичної інфраструктури.",
+      "place": "Кривий Ріг",
+      "predicates": [
+        "opaque"
+      ],
+      "disposition": "rendered",
+      "reason": "verbatim_or_morphological_rendering"
+    },
+    {
+      "claim_id": "e3f2cb6b8a8ee005cc4704a6",
+      "record_id": "2eb786fcf1cf7a8a5fbb",
+      "source_key": "dnipropetrovskaODA/34297",
+      "source_text": "Також вогнем пошкоджено автобуси.",
+      "place": "Кривий Ріг",
+      "predicates": [
+        "damage"
+      ],
+      "disposition": "rendered",
+      "reason": "verbatim_or_morphological_rendering"
+    },
+    {
+      "claim_id": "4fb4dbc755fda80935185a5a",
+      "record_id": "1fe7ee528e93ce31667f",
+      "source_key": "dnipropetrovskaODA/34284",
+      "source_text": "Вранці ворог атакував Дніпро безпілотником.",
+      "place": "Дніпро",
+      "predicates": [
+        "attack"
+      ],
+      "disposition": "rendered",
+      "reason": "verbatim_or_morphological_rendering"
+    },
+    {
+      "claim_id": "3c6f4d1ac2d8060d791ca5ed",
+      "record_id": "1fe7ee528e93ce31667f",
+      "source_key": "dnipropetrovskaODA/34284",
+      "source_text": "Загорілося сіно на території приватного підприємства.",
+      "place": "Дніпро",
+      "predicates": [
+        "opaque"
+      ],
+      "disposition": "rendered",
+      "reason": "verbatim_or_morphological_rendering"
+    },
+    {
+      "claim_id": "ebe6c0f15197d73ff4c6e2c8",
+      "record_id": "1fe7ee528e93ce31667f",
+      "source_key": "dnipropetrovskaODA/34284",
+      "source_text": "На місці працюють надзвичайники.",
+      "place": "Дніпро",
+      "predicates": [
+        "opaque"
+      ],
+      "disposition": "rendered",
+      "reason": "verbatim_or_morphological_rendering"
+    },
+    {
+      "claim_id": "e72b2a3f3cc4edff23d8caad",
+      "record_id": "1fe7ee528e93ce31667f",
+      "source_key": "dnipropetrovskaODA/34284",
+      "source_text": "Триває ліквідація пожежі.",
+      "place": "Дніпро",
+      "predicates": [
+        "fire"
       ],
       "disposition": "rendered",
       "reason": "verbatim_or_morphological_rendering"
     }
   ],
   "publication_issues": [
-    "public_format"
+    "public_format",
+    "raw_address_to_readers",
+    "lost_source_claim"
   ],
-  "run_id": "51920581811",
-  "report_sha256": "641b66537a36b5b3c28877218340f62ba43af1eb4989dbd07abcbc42c8418ded",
+  "run_id": "52067194308",
+  "report_sha256": "868e95eef7af9ba52b034e3820ec3cf1b55ad7907677c84be2544af886ea113e",
   "review": {
     "state": "local_conflict",
     "requests": 0,
     "provider": null,
     "issues": [
-      "public_format"
+      "public_format",
+      "raw_address_to_readers",
+      "lost_source_claim"
     ]
   }
 }
