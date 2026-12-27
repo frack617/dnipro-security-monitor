@@ -8,7 +8,6 @@
     "adm_dp/47710",
     "adm_dp/47712",
     "adm_dp/47714",
-    "dnipropetrovskaODA/34261",
     "dnipropetrovskaODA/34283",
     "dnipropetrovskaODA/34284",
     "dnipropetrovskaODA/34295",
@@ -17,7 +16,7 @@
     "dsns_telegram/84041"
   ],
   "last_daily_report": "2026-12-27",
-  "last_alert_scan_at": "2026-12-27T12:49:26.970888+00:00",
+  "last_alert_scan_at": "2026-12-27T13:19:24.661279+00:00",
   "pending_alert_keys": [],
   "last_daily_delivery": {
     "date": "2026-12-27",
