@@ -7,15 +7,17 @@
     "adm_dp/47698",
     "adm_dp/47710",
     "adm_dp/47712",
+    "adm_dp/47714",
     "dnipropetrovskaODA/34261",
     "dnipropetrovskaODA/34283",
     "dnipropetrovskaODA/34284",
     "dnipropetrovskaODA/34295",
     "dnipropetrovskaODA/34297",
+    "dnipropetrovskaODA/34298",
     "dsns_telegram/84041"
   ],
   "last_daily_report": "2026-12-27",
-  "last_alert_scan_at": "2026-12-27T08:44:18.764330+00:00",
+  "last_alert_scan_at": "2026-12-27T09:14:27.358203+00:00",
   "pending_alert_keys": [],
   "last_daily_delivery": {
     "date": "2026-12-27",
