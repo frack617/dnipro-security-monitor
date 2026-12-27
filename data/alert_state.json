@@ -2,20 +2,20 @@
   "initialized": true,
   "alerted_keys": [
     "SBUkr/19404",
-    "adm_dp/47637",
     "adm_dp/47683",
     "adm_dp/47696",
     "adm_dp/47698",
     "adm_dp/47710",
-    "dnipropetrovskaODA/34250",
+    "adm_dp/47712",
     "dnipropetrovskaODA/34261",
     "dnipropetrovskaODA/34283",
     "dnipropetrovskaODA/34284",
     "dnipropetrovskaODA/34295",
+    "dnipropetrovskaODA/34297",
     "dsns_telegram/84041"
   ],
   "last_daily_report": "2026-12-26",
-  "last_alert_scan_at": "2026-12-27T05:29:25.378692+00:00",
+  "last_alert_scan_at": "2026-12-27T05:59:36.776055+00:00",
   "pending_alert_keys": [],
   "last_daily_delivery": {
     "date": "2026-12-26",
