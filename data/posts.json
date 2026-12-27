@@ -1,14 +1,5 @@
 [
   {
-    "key": "dnepr_operativ/120466",
-    "channel": "dnepr_operativ",
-    "post_id": 120466,
-    "published_at": "2026-12-24T20:47:38+00:00",
-    "url": "https://t.me/dnepr_operativ/120466",
-    "text": "🤩\nСьогодні на ж/м Перемога було по-справжньому святково\n. Районом ходили колядники з зіркою та в костюмах — вітали перехожих і співали.\nСтворювали перехожим гарний настрій\n. Дякуємо\n🫶\n❤\nInstagram\n🟥\n👇\n@dnepr_operativbot",
-    "source_tier": "secondary"
-  },
-  {
     "key": "hyevuy_dnepr/104698",
     "channel": "hyevuy_dnepr",
     "post_id": 104698,
@@ -5511,6 +5502,24 @@
     "published_at": "2026-12-27T20:43:11+00:00",
     "url": "https://t.me/huevuy_nmsk/112584",
     "text": "⚡️\nГРАФІКИ стабілізаційних відключень від ДТЕК на 28 ГРУДНЯ\n💡",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "dnepr_operativ/120594",
+    "channel": "dnepr_operativ",
+    "post_id": 120594,
+    "published_at": "2026-12-27T20:47:11+00:00",
+    "url": "https://t.me/dnepr_operativ/120594",
+    "text": "🟢\nДніпровський район\n— відбій повітряної тривоги",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "huevuy_nmsk/112585",
+    "channel": "huevuy_nmsk",
+    "post_id": 112585,
+    "published_at": "2026-12-27T20:47:16+00:00",
+    "url": "https://t.me/huevuy_nmsk/112585",
+    "text": "✅\nВІДБІЙ",
     "source_tier": "secondary"
   }
 ]
