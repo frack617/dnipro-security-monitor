@@ -1,23 +1,5 @@
 [
   {
-    "key": "dnepr_operativ/120490",
-    "channel": "dnepr_operativ",
-    "post_id": 120490,
-    "published_at": "2026-12-25T23:01:13+00:00",
-    "url": "https://t.me/dnepr_operativ/120490",
-    "text": "🟡\nДніпровський район\n— повітряна тривога, жовтий рівень",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/105324",
-    "channel": "truexadnepr",
-    "post_id": 105324,
-    "published_at": "2026-12-25T23:25:13+00:00",
-    "url": "https://t.me/truexadnepr/105324",
-    "text": "Дрон на Південний міст\n.\nUPD 01:30:\nдорозвідка.\nТруха\n⚡️\nДніпро\n|",
-    "source_tier": "secondary"
-  },
-  {
     "key": "dnepr_operativ/120491",
     "channel": "dnepr_operativ",
     "post_id": 120491,
@@ -6787,6 +6769,33 @@
     "published_at": "2026-12-28T22:14:40+00:00",
     "url": "https://t.me/dnepr_operativ/120666",
     "text": "🟢\nДніпровський район\n— відбій повітряної тривоги",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "dnepr_operativ/120667",
+    "channel": "dnepr_operativ",
+    "post_id": 120667,
+    "published_at": "2026-12-28T23:08:09+00:00",
+    "url": "https://t.me/dnepr_operativ/120667",
+    "text": "🟡\nДніпровський район\n— повітряна тривога, жовтий рівень",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "dnepr_operativ/120668",
+    "channel": "dnepr_operativ",
+    "post_id": 120668,
+    "published_at": "2026-12-28T23:22:29+00:00",
+    "url": "https://t.me/dnepr_operativ/120668",
+    "text": "🟢\nДніпровський район\n— відбій повітряної тривоги",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/105579",
+    "channel": "truexadnepr",
+    "post_id": 105579,
+    "published_at": "2026-12-28T23:22:52+00:00",
+    "url": "https://t.me/truexadnepr/105579",
+    "text": "Відбій\n✅",
     "source_tier": "secondary"
   }
 ]
