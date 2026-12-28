@@ -2,7 +2,6 @@
   "initialized": true,
   "alerted_keys": [
     "SBUkr/19404",
-    "adm_dp/47683",
     "adm_dp/47696",
     "adm_dp/47698",
     "adm_dp/47710",
@@ -19,7 +18,7 @@
     "dsns_telegram/84041"
   ],
   "last_daily_report": "2026-12-28",
-  "last_alert_scan_at": "2026-12-28T07:24:11.071351+00:00",
+  "last_alert_scan_at": "2026-12-28T07:54:40.627377+00:00",
   "pending_alert_keys": [],
   "last_daily_delivery": {
     "date": "2026-12-28",
