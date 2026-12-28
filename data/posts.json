@@ -5692,5 +5692,23 @@
     "url": "https://t.me/truexadnepr/105507",
     "text": "Відбій\n✅",
     "source_tier": "secondary"
+  },
+  {
+    "key": "dnepr_operativ/120601",
+    "channel": "dnepr_operativ",
+    "post_id": 120601,
+    "published_at": "2026-12-28T02:27:13+00:00",
+    "url": "https://t.me/dnepr_operativ/120601",
+    "text": "🟡\nДніпровський район\n— повітряна тривога, жовтий рівень",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/105508",
+    "channel": "truexadnepr",
+    "post_id": 105508,
+    "published_at": "2026-12-28T02:27:22+00:00",
+    "url": "https://t.me/truexadnepr/105508",
+    "text": "❗️\nПовітряна тривога.\nЗапусти радар загроз для Дніпра та області\n👉\n[ ЗАПУСТИТИ ]",
+    "source_tier": "secondary"
   }
 ]
