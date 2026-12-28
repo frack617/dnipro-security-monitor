@@ -1,7 +1,6 @@
 {
   "initialized": true,
   "alerted_keys": [
-    "SBUkr/19404",
     "adm_dp/47696",
     "adm_dp/47698",
     "adm_dp/47710",
@@ -19,7 +18,7 @@
     "gunpvdp/39348"
   ],
   "last_daily_report": "2026-12-28",
-  "last_alert_scan_at": "2026-12-28T11:54:36.281703+00:00",
+  "last_alert_scan_at": "2026-12-28T12:24:32.410539+00:00",
   "pending_alert_keys": [],
   "last_daily_delivery": {
     "date": "2026-12-28",
