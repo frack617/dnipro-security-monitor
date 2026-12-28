@@ -5710,5 +5710,14 @@
     "url": "https://t.me/truexadnepr/105508",
     "text": "❗️\nПовітряна тривога.\nЗапусти радар загроз для Дніпра та області\n👉\n[ ЗАПУСТИТИ ]",
     "source_tier": "secondary"
+  },
+  {
+    "key": "dnepr_operativ/120602",
+    "channel": "dnepr_operativ",
+    "post_id": 120602,
+    "published_at": "2026-12-28T03:02:57+00:00",
+    "url": "https://t.me/dnepr_operativ/120602",
+    "text": "🟢\nДніпровський район\n— відбій повітряної тривоги",
+    "source_tier": "secondary"
   }
 ]
