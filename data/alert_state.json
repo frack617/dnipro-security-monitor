@@ -15,10 +15,11 @@
     "dnipropetrovskaODA/34297",
     "dnipropetrovskaODA/34298",
     "dnipropetrovskaODA/34301",
+    "dnipropetrovskaODA/34302",
     "dsns_telegram/84041"
   ],
   "last_daily_report": "2026-12-27",
-  "last_alert_scan_at": "2026-12-28T05:14:39.556714+00:00",
+  "last_alert_scan_at": "2026-12-28T05:44:14.860879+00:00",
   "pending_alert_keys": [],
   "last_daily_delivery": {
     "date": "2026-12-27",
