@@ -8,6 +8,7 @@
     "adm_dp/47754",
     "adm_dp/47758",
     "adm_dp/47764",
+    "adm_dp/47778",
     "dnipropetrovskaODA/34295",
     "dnipropetrovskaODA/34297",
     "dnipropetrovskaODA/34298",
@@ -16,12 +17,13 @@
     "dnipropetrovskaODA/34314",
     "dnipropetrovskaODA/34318",
     "dnipropetrovskaODA/34322",
+    "dnipropetrovskaODA/34325",
     "dsns_telegram/84041",
     "gunpvdp/39348",
     "gunpvdp/39358"
   ],
   "last_daily_report": "2026-12-29",
-  "last_alert_scan_at": "2026-12-29T10:24:32.627551+00:00",
+  "last_alert_scan_at": "2026-12-29T10:55:53.821100+00:00",
   "pending_alert_keys": [],
   "last_daily_delivery": {
     "date": "2026-12-29",
