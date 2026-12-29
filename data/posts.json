@@ -1,14 +1,5 @@
 [
   {
-    "key": "huevuy_nmsk/112477",
-    "channel": "huevuy_nmsk",
-    "post_id": 112477,
-    "published_at": "2026-12-26T08:40:01+00:00",
-    "url": "https://t.me/huevuy_nmsk/112477",
-    "text": "Україна приєдналася до клубу країн, які мають балістичні ракети. До нього входять 13 держав, — Fire Point",
-    "source_tier": "secondary"
-  },
-  {
     "key": "huevuy_nmsk/112478",
     "channel": "huevuy_nmsk",
     "post_id": 112478,
@@ -6634,6 +6625,33 @@
     "published_at": "2026-12-29T08:30:29+00:00",
     "url": "https://t.me/truexadnepr/105599",
     "text": "Гучно.\nТруха\n⚡️\nДніпро\n|",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "dnepr_operativ/120684",
+    "channel": "dnepr_operativ",
+    "post_id": 120684,
+    "published_at": "2026-12-29T08:34:43+00:00",
+    "url": "https://t.me/dnepr_operativ/120684",
+    "text": "🟢\nДніпровський район\n— відбій повітряної тривоги",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "huevuy_nmsk/112694",
+    "channel": "huevuy_nmsk",
+    "post_id": 112694,
+    "published_at": "2026-12-29T08:34:59+00:00",
+    "url": "https://t.me/huevuy_nmsk/112694",
+    "text": "✅\nВІДБІЙ",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/105600",
+    "channel": "truexadnepr",
+    "post_id": 105600,
+    "published_at": "2026-12-29T08:35:01+00:00",
+    "url": "https://t.me/truexadnepr/105600",
+    "text": "Відбій\n✅",
     "source_tier": "secondary"
   }
 ]
