@@ -1,7 +1,6 @@
 {
   "initialized": true,
   "alerted_keys": [
-    "adm_dp/47698",
     "adm_dp/47710",
     "adm_dp/47712",
     "adm_dp/47714",
@@ -9,7 +8,6 @@
     "adm_dp/47754",
     "adm_dp/47758",
     "adm_dp/47764",
-    "dnipropetrovskaODA/34284",
     "dnipropetrovskaODA/34295",
     "dnipropetrovskaODA/34297",
     "dnipropetrovskaODA/34298",
@@ -23,7 +21,7 @@
     "gunpvdp/39358"
   ],
   "last_daily_report": "2026-12-29",
-  "last_alert_scan_at": "2026-12-29T07:04:34.938421+00:00",
+  "last_alert_scan_at": "2026-12-29T07:34:16.889920+00:00",
   "pending_alert_keys": [],
   "last_daily_delivery": {
     "date": "2026-12-29",
