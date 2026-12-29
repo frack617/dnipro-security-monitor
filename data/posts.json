@@ -1,14 +1,5 @@
 [
   {
-    "key": "dsns_telegram/84070",
-    "channel": "dsns_telegram",
-    "post_id": 84070,
-    "published_at": "2026-12-26T21:21:18+00:00",
-    "url": "https://t.me/dsns_telegram/84070",
-    "text": "#Донеччина\n: у Слов’янську внаслідок російського авіаудару загинула жінка, з-під завалів врятували чоловіка\nУдар частково зруйнував п’ятиповерхівку з першого по п’ятий поверх.\nНадзвичайники врятували з-під завалів чоловіка та передали його медикам. Також дістали тіло загиблої жінки. Ще 3 постраждалим рятувальники надали домедичну допомогу.\nАварійно-рятувальні роботи завершені.\n#Донеччина\nАварійно-рятувальні роботи завершені.",
-    "source_tier": "primary"
-  },
-  {
     "key": "cek_info/4656",
     "channel": "cek_info",
     "post_id": 4656,
@@ -6633,6 +6624,42 @@
     "published_at": "2026-12-29T20:42:22+00:00",
     "url": "https://t.me/truexadnepr/105645",
     "text": "Відбій\n✅",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/105646",
+    "channel": "truexadnepr",
+    "post_id": 105646,
+    "published_at": "2026-12-29T21:15:43+00:00",
+    "url": "https://t.me/truexadnepr/105646",
+    "text": "❗️\n❗️\nПовітряна тривога.",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "huevuy_nmsk/112741",
+    "channel": "huevuy_nmsk",
+    "post_id": 112741,
+    "published_at": "2026-12-29T21:15:48+00:00",
+    "url": "https://t.me/huevuy_nmsk/112741",
+    "text": "🔴\nТРИВОГА (Самарівський район)",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/105647",
+    "channel": "truexadnepr",
+    "post_id": 105647,
+    "published_at": "2026-12-29T21:16:00+00:00",
+    "url": "https://t.me/truexadnepr/105647",
+    "text": "Загроза балістики з Брянська.\nТруха\n⚡️\nДніпро\n|",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "dnepr_operativ/120729",
+    "channel": "dnepr_operativ",
+    "post_id": 120729,
+    "published_at": "2026-12-29T21:16:16+00:00",
+    "url": "https://t.me/dnepr_operativ/120729",
+    "text": "🔴\nДніпровський район\n— повітряна тривога, червоний рівень",
     "source_tier": "secondary"
   }
 ]
