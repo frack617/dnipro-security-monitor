@@ -1,86 +1,5 @@
 [
   {
-    "key": "DniproCityOfficial/18156",
-    "channel": "DniproCityOfficial",
-    "post_id": 18156,
-    "published_at": "2026-12-27T06:58:57+00:00",
-    "url": "https://t.me/DniproCityOfficial/18156",
-    "text": "09:00. Зупинись. Згадай.",
-    "source_tier": "primary"
-  },
-  {
-    "key": "dnepr_operativ/120561",
-    "channel": "dnepr_operativ",
-    "post_id": 120561,
-    "published_at": "2026-12-27T06:59:37+00:00",
-    "url": "https://t.me/dnepr_operativ/120561",
-    "text": "🟡\nДніпровський район\n— повітряна тривога, жовтий рівень",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "adm_dp/47713",
-    "channel": "adm_dp",
-    "post_id": 47713,
-    "published_at": "2026-12-27T07:00:10+00:00",
-    "url": "https://t.me/adm_dp/47713",
-    "text": "Загальнонаціональна хвилина мовчання. Вшануймо пам'ять тих, чию долю обірвав ворог. Тих, хто віддав життя за Україну!",
-    "source_tier": "primary"
-  },
-  {
-    "key": "hyevuy_dnepr/104724",
-    "channel": "hyevuy_dnepr",
-    "post_id": 104724,
-    "published_at": "2026-12-27T07:00:47+00:00",
-    "url": "https://t.me/hyevuy_dnepr/104724",
-    "text": "⚡️\nЗ 1 січня в Дніпрі стартує програма\n«\nДоступна робота\n».\nЇї мета — збільшити кількість вакансій із зарплатою від 40 000 грн, для яких не потрібен досвід, освіта чи знання мов.\nНаразі доступно більше 1500 вакансій\nПриєднатися можна тут\n👇\nhttps://t.me/+bNCtB8X2C21lMjZi",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/105435",
-    "channel": "truexadnepr",
-    "post_id": 105435,
-    "published_at": "2026-12-27T07:00:51+00:00",
-    "url": "https://t.me/truexadnepr/105435",
-    "text": "Реактивні БпЛА через Магдалинівку транзитом на Полтавщину.\nUPD 09:30:\nЧисто.\nТруха\n⚡️\nДніпро\n|",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "huevuy_nmsk/112541",
-    "channel": "huevuy_nmsk",
-    "post_id": 112541,
-    "published_at": "2026-12-27T07:06:01+00:00",
-    "url": "https://t.me/huevuy_nmsk/112541",
-    "text": "«Київстар» підвищує ціни на мобільний інтернет з 1-го січня\n, — GSMinfo.\nЗросте вартість послуг:\n• Турбо зі 100 до 150 грн;\n• Турбо XL зі 150 до 200 грн;\nЗміна торкнеться всіх абонентів.",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "dnepr_operativ/120562",
-    "channel": "dnepr_operativ",
-    "post_id": 120562,
-    "published_at": "2026-12-27T07:12:28+00:00",
-    "url": "https://t.me/dnepr_operativ/120562",
-    "text": "🟢\nДніпровський район\n— відбій повітряної тривоги",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "huevuy_nmsk/112542",
-    "channel": "huevuy_nmsk",
-    "post_id": 112542,
-    "published_at": "2026-12-27T07:12:49+00:00",
-    "url": "https://t.me/huevuy_nmsk/112542",
-    "text": "✅\nВІДБІЙ",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/105436",
-    "channel": "truexadnepr",
-    "post_id": 105436,
-    "published_at": "2026-12-27T07:12:52+00:00",
-    "url": "https://t.me/truexadnepr/105436",
-    "text": "Відбій\n✅",
-    "source_tier": "secondary"
-  },
-  {
     "key": "DniproCityOfficial/18157",
     "channel": "DniproCityOfficial",
     "post_id": 18157,
@@ -6949,6 +6868,80 @@
     "published_at": "2026-12-30T06:51:42+00:00",
     "url": "https://t.me/hyevuy_dnepr/104779",
     "text": "З ночі Дніпропетровська область без світла через аварію, яка сталася внаслідок масштабної атаки на енергосистему України, — ДТЕК\nЕнергетики вже працюють, щоб поступово повернути світло у домівки та обʼєктам критичної інфраструктури.",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "DniproCityOfficial/18270",
+    "channel": "DniproCityOfficial",
+    "post_id": 18270,
+    "published_at": "2026-12-30T06:58:57+00:00",
+    "url": "https://t.me/DniproCityOfficial/18270",
+    "text": "09:00. Зупинись. Згадай.",
+    "source_tier": "primary"
+  },
+  {
+    "key": "huevuy_nmsk/112760",
+    "channel": "huevuy_nmsk",
+    "post_id": 112760,
+    "published_at": "2026-12-30T07:06:12+00:00",
+    "url": "https://t.me/huevuy_nmsk/112760",
+    "text": "🗣\nЗагроза БАЛІСТИКИ для області.",
+    "reply_to": "huevuy_nmsk/112755",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "dsns_telegram/84319",
+    "channel": "dsns_telegram",
+    "post_id": 84319,
+    "published_at": "2026-12-30T07:06:34+00:00",
+    "url": "https://t.me/dsns_telegram/84319",
+    "text": "‼\n#Київ\n: одна людина постраждала внаслідок чергової російської атаки\nУ Дніпровському районі зафіксовано влучання на проїжджу частину, внаслідок чого виникла пожежа на відкритій території. Також пошкоджений житловий будинок та 5 автомобілів.\nПожежу рятувальники ліквідували.\n🆘\nСайт\n•\nFb\n•\nX\n•\nIG\n•\nYT\n•\nTT",
+    "source_tier": "primary"
+  },
+  {
+    "key": "huevuy_nmsk/112761",
+    "channel": "huevuy_nmsk",
+    "post_id": 112761,
+    "published_at": "2026-12-30T07:09:15+00:00",
+    "url": "https://t.me/huevuy_nmsk/112761",
+    "text": "Через аварійний порив тимчасово відсутнє водопостачання в мікрорайоні Решкут\nУ зв’язку з поривом на водопровідній мережі тимчасово припинено водопостачання в мікрорайоні Решкут.\nПодачу води планують відновити сьогодні, 30 грудня, одразу після завершення аварійно-ремонтних робіт.",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "dnepr_operativ/120751",
+    "channel": "dnepr_operativ",
+    "post_id": 120751,
+    "published_at": "2026-12-30T07:10:51+00:00",
+    "url": "https://t.me/dnepr_operativ/120751",
+    "text": "🙏🏻\n77 шахтарів уже підняли на поверхню після знеструмлення шахт у Кривому Розі\n.\nЩе 146 працівників станом на 8:20 залишалися під землею.\n❤\nInstagram\n🟥\n👇\n@dnepr_operativbot",
+    "reply_to": "dnepr_operativ/120744",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "hyevuy_dnepr/104780",
+    "channel": "hyevuy_dnepr",
+    "post_id": 104780,
+    "published_at": "2026-12-30T07:12:05+00:00",
+    "url": "https://t.me/hyevuy_dnepr/104780",
+    "text": "ДТП на Набережній Заводській в районі «Стану-550»",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "huevuy_nmsk/112762",
+    "channel": "huevuy_nmsk",
+    "post_id": 112762,
+    "published_at": "2026-12-30T07:22:01+00:00",
+    "url": "https://t.me/huevuy_nmsk/112762",
+    "text": "Наслідки влучання в ЖК «Комфорт Таун» у Києві",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "hyevuy_dnepr/104781",
+    "channel": "hyevuy_dnepr",
+    "post_id": 104781,
+    "published_at": "2026-12-30T07:22:59+00:00",
+    "url": "https://t.me/hyevuy_dnepr/104781",
+    "text": "Через екстрені відключення електроенергії в окремих районах Дніпра можливе тимчасово відсутнє водопостачання",
     "source_tier": "secondary"
   }
 ]
