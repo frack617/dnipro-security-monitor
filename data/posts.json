@@ -1,32 +1,5 @@
 [
   {
-    "key": "dnepr_operativ/120559",
-    "channel": "dnepr_operativ",
-    "post_id": 120559,
-    "published_at": "2026-12-27T06:06:37+00:00",
-    "url": "https://t.me/dnepr_operativ/120559",
-    "text": "🟢\nДніпровський район\n— відбій повітряної тривоги",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/105433",
-    "channel": "truexadnepr",
-    "post_id": 105433,
-    "published_at": "2026-12-27T06:07:11+00:00",
-    "url": "https://t.me/truexadnepr/105433",
-    "text": "Відбій\n✅",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "huevuy_nmsk/112537",
-    "channel": "huevuy_nmsk",
-    "post_id": 112537,
-    "published_at": "2026-12-27T06:07:16+00:00",
-    "url": "https://t.me/huevuy_nmsk/112537",
-    "text": "✅\nВІДБІЙ",
-    "source_tier": "secondary"
-  },
-  {
     "key": "dsns_telegram/84076",
     "channel": "dsns_telegram",
     "post_id": 84076,
@@ -6922,6 +6895,42 @@
     "published_at": "2026-12-30T05:50:55+00:00",
     "url": "https://t.me/dnepr_operativ/120747",
     "text": "🚫\nУ Дніпрі повністю зупинили електротранспорт і метро через знеструмлення.\nНе курсують усі трамваї та тролейбуси. Також призупинено рух поїздів метрополітену.\nСтанції метро наразі працюють як укриття.\n❤\nInstagram\n🟥\n👇\n@dnepr_operativbot",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "dnepr_operativ/120748",
+    "channel": "dnepr_operativ",
+    "post_id": 120748,
+    "published_at": "2026-12-30T05:54:07+00:00",
+    "url": "https://t.me/dnepr_operativ/120748",
+    "text": "🔴\nДніпровський район\n— повітряна тривога, червоний рівень",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/105678",
+    "channel": "truexadnepr",
+    "post_id": 105678,
+    "published_at": "2026-12-30T05:57:23+00:00",
+    "url": "https://t.me/truexadnepr/105678",
+    "text": "Екстрена оповістка прийшла на смартфони дніпрян.\nКраще будь-якого будильника.\nТруха\n⚡️\nДніпро\n|",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "dnepr_operativ/120749",
+    "channel": "dnepr_operativ",
+    "post_id": 120749,
+    "published_at": "2026-12-30T06:02:11+00:00",
+    "url": "https://t.me/dnepr_operativ/120749",
+    "text": "⚠️\nПС: Здійснено пуски крилатих ракет Х-101 повітряного базування з літаків стратегічної авіації!\nОрієнтовний час входження ворожих ракет в повітряний простір України - 9:00\n❤\nInstagram\n🟥\n👇\n@dnepr_operativbot",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "dnepr_operativ/120750",
+    "channel": "dnepr_operativ",
+    "post_id": 120750,
+    "published_at": "2026-12-30T06:03:56+00:00",
+    "url": "https://t.me/dnepr_operativ/120750",
+    "text": "⚡️\nУ Дніпрі та області аварійні відключення світла після атаки рф — ДТЕК\nСтабілізаційні графіки наразі\nне діють\n.\nЕнергетики працюють над відновленням електропостачання.\nНасамперед заживлюють об’єкти критичної інфраструктури.\nНагадаємо, вночі у Кривому Розі стався\nповний блекаут\n, а у Дніпрі наразі\nзупинили\nвесь електротранспорт.\n❤\nInstagram\n🟥\n👇\n@dnepr_operativbot",
     "source_tier": "secondary"
   }
 ]
