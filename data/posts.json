@@ -1,68 +1,5 @@
 [
   {
-    "key": "huevuy_nmsk/112535",
-    "channel": "huevuy_nmsk",
-    "post_id": 112535,
-    "published_at": "2026-12-27T04:26:58+00:00",
-    "url": "https://t.me/huevuy_nmsk/112535",
-    "text": "🔴\nТРИВОГА (Самарівський район)",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "dnepr_operativ/120557",
-    "channel": "dnepr_operativ",
-    "post_id": 120557,
-    "published_at": "2026-12-27T04:31:38+00:00",
-    "url": "https://t.me/dnepr_operativ/120557",
-    "text": "🟡\nДніпровський район\n— повітряна тривога, жовтий рівень",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/105427",
-    "channel": "truexadnepr",
-    "post_id": 105427,
-    "published_at": "2026-12-27T04:31:52+00:00",
-    "url": "https://t.me/truexadnepr/105427",
-    "text": "❗️\nПовітряна тривога.\nЗапусти радар загроз для Дніпра та області\n👉\n[ ЗАПУСТИТИ ]",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/105428",
-    "channel": "truexadnepr",
-    "post_id": 105428,
-    "published_at": "2026-12-27T04:33:41+00:00",
-    "url": "https://t.me/truexadnepr/105428",
-    "text": "Реактив транзитом повз Царичанку.\nТруха\n⚡️\nДніпро\n|",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "DniproCityOfficial/18152",
-    "channel": "DniproCityOfficial",
-    "post_id": 18152,
-    "published_at": "2026-12-27T04:46:02+00:00",
-    "url": "https://t.me/DniproCityOfficial/18152",
-    "text": "РАНОК У ДНІПРІ\n🏙\nЗа прогнозами синоптиків очікується\nхмарна погода, без істотних опадів.\nТемпература повітря протягом дня\nвід +1° до +2°.\nСхід сонця відбудеться о 07:31, а захід очікується о 15:51.\nТривалість дня –\n08 год. 20 хв\n.",
-    "source_tier": "primary"
-  },
-  {
-    "key": "truexadnepr/105429",
-    "channel": "truexadnepr",
-    "post_id": 105429,
-    "published_at": "2026-12-27T04:46:13+00:00",
-    "url": "https://t.me/truexadnepr/105429",
-    "text": "Реактив у бік міста.\nТруха\n⚡️\nДніпро\n|",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/105430",
-    "channel": "truexadnepr",
-    "post_id": 105430,
-    "published_at": "2026-12-27T04:51:43+00:00",
-    "url": "https://t.me/truexadnepr/105430",
-    "text": "Гучно.\nТруха\n⚡️\nДніпро\n|",
-    "source_tier": "secondary"
-  },
-  {
     "key": "DniproCityOfficial/18153",
     "channel": "DniproCityOfficial",
     "post_id": 18153,
@@ -6814,6 +6751,51 @@
     "published_at": "2026-12-30T03:52:58+00:00",
     "url": "https://t.me/huevuy_nmsk/112753",
     "text": "🔴\nТРИВОГА (Самарівський район)",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "huevuy_nmsk/112754",
+    "channel": "huevuy_nmsk",
+    "post_id": 112754,
+    "published_at": "2026-12-30T04:25:04+00:00",
+    "url": "https://t.me/huevuy_nmsk/112754",
+    "text": "✅\nВІДБІЙ",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "DniproCityOfficial/18265",
+    "channel": "DniproCityOfficial",
+    "post_id": 18265,
+    "published_at": "2026-12-30T04:46:01+00:00",
+    "url": "https://t.me/DniproCityOfficial/18265",
+    "text": "РАНОК У ДНІПРІ\n🏙\nЗа прогнозами синоптиків очікується хмарна погода.\nТемпература повітря протягом дня від +2° до +4°.\nСхід сонця сьогодні відбувся о 07:31, а захід очікується о 15:52.\nТривалість дня – 08 год. 21 хв.",
+    "source_tier": "primary"
+  },
+  {
+    "key": "truexadnepr/105670",
+    "channel": "truexadnepr",
+    "post_id": 105670,
+    "published_at": "2026-12-30T04:50:24+00:00",
+    "url": "https://t.me/truexadnepr/105670",
+    "text": "Через знеструмлення рух трамваїв і тролейбусів повністю зупинено.\nТакож не працює метро, станції відчинені як укриття.\nПро відновлення руху повідомлять додатково.\nТруха\n⚡️\nДніпро\n|",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "dnepr_operativ/120742",
+    "channel": "dnepr_operativ",
+    "post_id": 120742,
+    "published_at": "2026-12-30T04:53:22+00:00",
+    "url": "https://t.me/dnepr_operativ/120742",
+    "text": "🟡\nДніпровський район\n— повітряна тривога, жовтий рівень",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/105671",
+    "channel": "truexadnepr",
+    "post_id": 105671,
+    "published_at": "2026-12-30T04:53:32+00:00",
+    "url": "https://t.me/truexadnepr/105671",
+    "text": "❗️\n❗️\nПовітряна тривога.",
     "source_tier": "secondary"
   }
 ]
