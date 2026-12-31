@@ -1,41 +1,5 @@
 [
   {
-    "key": "truexadnepr/105504",
-    "channel": "truexadnepr",
-    "post_id": 105504,
-    "published_at": "2026-12-28T00:32:03+00:00",
-    "url": "https://t.me/truexadnepr/105504",
-    "text": "Реактив на Дніпро.\nТ\nруха\n⚡️\nДніпро\n|",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/105505",
-    "channel": "truexadnepr",
-    "post_id": 105505,
-    "published_at": "2026-12-28T00:36:11+00:00",
-    "url": "https://t.me/truexadnepr/105505",
-    "text": "Вибух.\n⏳\n▶️\nПеревірте свій район прямо зараз.\nНа карті видно актуальну повітряну обстановку:\nhttps://t.me/+0Y-PDAS0Lu82Y2Ri",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/105506",
-    "channel": "truexadnepr",
-    "post_id": 105506,
-    "published_at": "2026-12-28T00:52:03+00:00",
-    "url": "https://t.me/truexadnepr/105506",
-    "text": "Реактив на Солоне.\nUPD 03:00:\nчисто.\nUPD 04:12:\nвідбій\n.\nТ\nруха\n⚡️\nДніпро\n|",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "huevuy_nmsk/112593",
-    "channel": "huevuy_nmsk",
-    "post_id": 112593,
-    "published_at": "2026-12-28T00:58:39+00:00",
-    "url": "https://t.me/huevuy_nmsk/112593",
-    "text": "✅\nВІДБІЙ",
-    "source_tier": "secondary"
-  },
-  {
     "key": "dnepr_operativ/120600",
     "channel": "dnepr_operativ",
     "post_id": 120600,
@@ -7231,5 +7195,14 @@
     "url": "https://t.me/truexadnepr/105730",
     "text": "⚡️\nГрафіки відключень на завтра (31.12) для Дніпропетровщини.\nПовідом рідних та близьких!\nПеревірте час відсутності світла для своєї черги на\nDNIPRO.Energy-UA\n.\nТруха\n⚡️\nДніпро",
     "source_tier": "secondary"
+  },
+  {
+    "key": "cek_info/4676",
+    "channel": "cek_info",
+    "post_id": 4676,
+    "published_at": "2026-12-31T00:38:53+00:00",
+    "url": "https://t.me/cek_info/4676",
+    "text": "📢\nШановні споживачі !\nПовідомляємо, що за командою диспетчерського центру НЕК \"Укренерго\" скасовуються ЕКСТРЕНІ АВАРІЙНІ ВІДКЛЮЧЕННЯ\n‼️\nПовертаємося до ГРАФІКІВ ПОГОДИННИХ ВІДКЛЮЧЕНЬ",
+    "source_tier": "primary"
   }
 ]
