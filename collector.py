@@ -932,7 +932,7 @@ def process_morning_report(posts, statuses, checked_at):
     from fact_registry import compile_registry, render_registry, validate_core_text
     from core_review import review_core
     from report_contract import publication_issues, review_input_digest, reusable_review
-    from daily_draft import reserve_report, draft_notice
+    from daily_draft import reserve_report, reserve_from_registry, draft_notice
     production = os.getenv('PRODUCTION_MONITOR', '').lower() in {'1','true','yes'}
     generation_file = DATA_DIR / 'report_generation_status.json'
     try:
@@ -943,6 +943,7 @@ def process_morning_report(posts, statuses, checked_at):
         previous = {}
     generation_error = None
     contract_issues = []
+    registry = None
     try:
         registry = compile_registry(posts, statuses, checked_at)
         report = render_registry(registry)
@@ -996,7 +997,12 @@ def process_morning_report(posts, statuses, checked_at):
         generation_error = type(error).__name__
         reserve_error = None
         try:
-            report = reserve_report(posts, checked_at, reason=generation_error)
+            if registry and registry.get('records') and registry.get('sections'):
+                # Reuse the already compiled registry so reserve and source_core
+                # publish the same factual set and report window.
+                report = reserve_from_registry(registry)
+            else:
+                report = reserve_report(posts, checked_at, reason=generation_error)
         except Exception as reserve_exception:
             reserve_error = type(reserve_exception).__name__
             end_for_emergency = end_local.strftime('%d.%m.%Y')
