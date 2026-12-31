@@ -14,6 +14,7 @@
     "adm_dp/47815",
     "adm_dp/47845",
     "adm_dp/47863",
+    "adm_dp/47886",
     "cek_info/4671",
     "dnipropetrovskaODA/34314",
     "dnipropetrovskaODA/34318",
@@ -34,7 +35,7 @@
     "gunpvdp/39439"
   ],
   "last_daily_report": "2026-12-31",
-  "last_alert_scan_at": "2026-12-31T12:59:35.463689+00:00",
+  "last_alert_scan_at": "2026-12-31T13:29:25.502912+00:00",
   "pending_alert_keys": [],
   "last_daily_delivery": {
     "date": "2026-12-31",
