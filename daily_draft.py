@@ -1,4 +1,5 @@
 """Delivery-first source drafts. Validation concerns remain visible and auditable."""
+import re
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
