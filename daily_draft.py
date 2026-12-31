@@ -30,6 +30,50 @@ def draft_notice(report, issues, review, conflict):
     return report + '\n\n' + notice
 
 
+def reserve_from_registry(registry):
+    """Render the reserve from the already compiled source registry.
+
+    This uses the same selected fact registry and public attack projection as
+    source_core. It is a delivery-only renderer and does not reclassify posts,
+    reread adjacent-window history, or silently drop a compiled section.
+    """
+    from report_layout import PUBLIC_TITLES, polish_body
+    from brief_policy import public_utilities
+    from fact_registry import public_attack_paragraphs
+    from brief_editor import transport_prose
+
+    empty = "Повідомлень за звітний період не виявлено."
+    utility = public_utilities(registry)
+    attack_words = re.compile(
+        r"обстріл|атак\w*|удар\w*|влуч\w*|бпла|безпілотник|"
+        r"загин\w*|поран\w*|постражд\w*|пошкодж\w*|пожеж\w*",
+        re.I,
+    )
+    general = [item for item in utility if not attack_words.search(item)] or [empty]
+
+    transport = [
+        transport_prose(item) for item in registry["sections"].get("3.1", [])
+        if item and item != empty
+    ] or [empty]
+    public = {
+        "1.1": general,
+        "1.2": [polish_body(item, "1.2") for item in registry["sections"].get("1.2", [])
+                if item and item != empty] or [empty],
+        "2.1": public_attack_paragraphs(registry) or [empty],
+        "2.2": [polish_body(item, "2.2") for item in registry["sections"].get("2.2", [])
+                if item and item != empty] or [empty],
+        "2.3": [polish_body(item, "2.3") for item in registry["sections"].get("2.3", [])
+                if item and item != empty] or [empty],
+        "3.1": transport,
+    }
+    from datetime import datetime
+    end = datetime.fromisoformat(registry["window"]["end"])
+    lines = [f"Станом на {end.strftime('%d.%m.%Y %H.%M')}"]
+    for key, title in PUBLIC_TITLES.items():
+        lines += ["", (key + ". " + title).rstrip(),
+                  "\n\n".join(public[key])]
+    return "\n".join(lines).strip()
+
 def reserve_report(posts, checked_at, reason=None):
     """Build a conservative six-section fallback without publishing raw source text.
 
