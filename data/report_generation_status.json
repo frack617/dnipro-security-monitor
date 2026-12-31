@@ -1,21 +1,23 @@
 {
-  "checked_at": "2026-12-30T06:24:14.797181+00:00",
-  "report_date": "2026-12-30",
-  "run_id": "52693956044",
-  "report_sha256": "c1dc63ef1700cbda7d849cad7d8666117112e1b0e7215d02b184ef550c52cd3b",
+  "checked_at": "2026-12-31T06:14:26.723155+00:00",
+  "report_date": "2026-12-31",
+  "run_id": "52913916582",
+  "report_sha256": "337aa70006bf27e590ef18f6544b5ea29ea1592e21b5d3f4d569e726a4c1ce83",
   "report_kind": "source_core",
   "author_failure_type": null,
-  "prepared_posts": 42,
-  "report_words": 464,
+  "prepared_posts": 57,
+  "report_words": 1045,
   "sending_enabled": true,
   "length_policy": "advisory",
-  "editorial_warnings": [],
+  "editorial_warnings": [
+    "over_target_length"
+  ],
   "budget_plan": {
     "limit": 500,
-    "initial_words": 464,
-    "final_words": 464,
+    "initial_words": 1045,
+    "final_words": 1045,
     "operations": [],
-    "status": "fits"
+    "status": "overflow"
   },
   "review": {
     "state": "local_conflict",
@@ -24,17 +26,19 @@
     "issues": [
       "public_format",
       "raw_address_to_readers",
-      "lost_source_claim"
+      "lost_source_claim",
+      "unsupported_incident_clock"
     ]
   },
   "review_required": true,
   "delivery_policy": "draft_then_human_review",
   "report_kind_detail": "source_core",
-  "review_input_sha256": "c03640d157031bca7d1c267324eb34ef3fe25cfc45c76d59a44882bdbf1006c9",
+  "review_input_sha256": "614a8a67f1cb2386df5a46222efaa9b75a3f61ca7d4ce4449554bc3fe2efe43a",
   "publication_issues": [
     "public_format",
     "raw_address_to_readers",
-    "lost_source_claim"
+    "lost_source_claim",
+    "unsupported_incident_clock"
   ],
   "coverage_complete": true,
   "delivery_state": "confirmed"
