@@ -467,13 +467,23 @@ def compile_registry(posts, statuses, checked_at):
                 else:
                     rec['state'], rec['reason'] = 'supplement', 'warehouse_facts_in_dated_bulletin'
             elif post.get('source_tier', 'primary') == 'secondary':
-                # Secondary channels are clarification-only. They may enrich an
-                # episode already established by a primary source, but they must
-                # never create a standalone attack record.
+                # A secondary source must not certify an attack on its own, but
+                # it also must never disappear from the audit trail: otherwise
+                # the public renderer can incorrectly conclude that there were
+                # no attacks at all. Keep an explicit review signal so a human
+                # or independent web check can confirm/refute it.
                 if selected and supplementary_covered(text, selected):
                     rec['state'], rec['reason'] = 'included', 'secondary_detail_enrichment'
                 else:
-                    rec['state'], rec['reason'] = 'excluded', 'secondary_without_primary_episode'
+                    rec['state'], rec['reason'] = 'review', 'secondary_without_primary_episode'
+                    rec['display'] = (
+                        'Уточнювальне джерело повідомляє про атаку: ' +
+                        shorter_attack(text)
+                    )
+                    diagnostics.append({
+                        'reason': 'secondary_attack_without_primary',
+                        'sources': [rec['source_key']],
+                    })
             elif selected and supplementary_covered(text, selected):
                 rec['state'], rec['reason'] = 'included', 'primary_detail_enrichment'
             else:
@@ -731,6 +741,23 @@ def render_registry(registry):
         if t and t != EMPTY
     ]
     attack_public = public_attack_paragraphs(registry)
+
+    # Zero-event firewall: never publish "повідомлень ... не виявлено" when
+    # the source registry contains a current-window secondary attack signal
+    # that has not yet been confirmed by a primary source. The signal is not
+    # promoted to a confirmed attack; it is surfaced as an explicit review
+    # item instead of being silently converted into a false negative.
+    if not attack_public:
+        pending_secondary = [
+            r for r in registry.get('records', [])
+            if r.get('section') == '2.1'
+            and r.get('state') == 'review'
+            and r.get('reason') == 'secondary_without_primary_episode'
+            and r.get('display')
+        ]
+        if pending_secondary:
+            attack_public = list(dict.fromkeys(r['display'] for r in pending_secondary))
+
     previous_report = ''
     try:
         previous_report = (Path(__file__).parent / 'data' / 'previous_morning_report.md').read_text(encoding='utf-8')
