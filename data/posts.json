@@ -1,59 +1,5 @@
 [
   {
-    "key": "huevuy_nmsk/112676",
-    "channel": "huevuy_nmsk",
-    "post_id": 112676,
-    "published_at": "2026-12-29T03:04:42+00:00",
-    "url": "https://t.me/huevuy_nmsk/112676",
-    "text": "🔴\nТРИВОГА (Самарівський район)",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "dnepr_operativ/120673",
-    "channel": "dnepr_operativ",
-    "post_id": 120673,
-    "published_at": "2026-12-29T03:05:17+00:00",
-    "url": "https://t.me/dnepr_operativ/120673",
-    "text": "🟡\nДніпровський район\n— повітряна тривога, жовтий рівень",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "huevuy_nmsk/112677",
-    "channel": "huevuy_nmsk",
-    "post_id": 112677,
-    "published_at": "2026-12-29T03:10:30+00:00",
-    "url": "https://t.me/huevuy_nmsk/112677",
-    "text": "❗️\nГУЧНО",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "dnepr_operativ/120674",
-    "channel": "dnepr_operativ",
-    "post_id": 120674,
-    "published_at": "2026-12-29T03:29:01+00:00",
-    "url": "https://t.me/dnepr_operativ/120674",
-    "text": "🟢\nДніпровський район\n— відбій повітряної тривоги",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/105585",
-    "channel": "truexadnepr",
-    "post_id": 105585,
-    "published_at": "2026-12-29T03:29:42+00:00",
-    "url": "https://t.me/truexadnepr/105585",
-    "text": "Відбій\n✅",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "huevuy_nmsk/112678",
-    "channel": "huevuy_nmsk",
-    "post_id": 112678,
-    "published_at": "2026-12-29T03:30:06+00:00",
-    "url": "https://t.me/huevuy_nmsk/112678",
-    "text": "✅\nВІДБІЙ",
-    "source_tier": "secondary"
-  },
-  {
     "key": "huevuy_nmsk/112679",
     "channel": "huevuy_nmsk",
     "post_id": 112679,
