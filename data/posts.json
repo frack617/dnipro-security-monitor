@@ -1,41 +1,5 @@
 [
   {
-    "key": "DniproCityOfficial/18219",
-    "channel": "DniproCityOfficial",
-    "post_id": 18219,
-    "published_at": "2026-12-29T06:58:57+00:00",
-    "url": "https://t.me/DniproCityOfficial/18219",
-    "text": "09:00. Зупинись. Згадай.",
-    "source_tier": "primary"
-  },
-  {
-    "key": "adm_dp/47767",
-    "channel": "adm_dp",
-    "post_id": 47767,
-    "published_at": "2026-12-29T07:00:10+00:00",
-    "url": "https://t.me/adm_dp/47767",
-    "text": "Загальнонаціональна хвилина мовчання. Вшануймо пам'ять тих, чию долю обірвав ворог. Тих, хто віддав життя за Україну!",
-    "source_tier": "primary"
-  },
-  {
-    "key": "dsns_telegram/84246",
-    "channel": "dsns_telegram",
-    "post_id": 84246,
-    "published_at": "2026-12-29T07:13:12+00:00",
-    "url": "https://t.me/dsns_telegram/84246",
-    "text": "#Вінниччина\n: російський дрон зруйнував житловий будинок\nУнаслідок ворожого удару виникла пожежа, яку рятувальники ліквідували.\nНа момент атаки в будинку перебували троє людей. На щастя, усі вони встигли врятуватися.\nІнформація про наслідки обстрілу уточнюється. На місці працюють усі відповідні служби.\n🆘\nСайт\n•\nFb\n•\nX\n•\nIG\n•\nYT\n•\nTT",
-    "source_tier": "primary"
-  },
-  {
-    "key": "truexadnepr/105590",
-    "channel": "truexadnepr",
-    "post_id": 105590,
-    "published_at": "2026-12-29T07:18:41+00:00",
-    "url": "https://t.me/truexadnepr/105590",
-    "text": "☕️\n48 грн у середньому коштує чашка еспресо в Дніпрі,\n–\nОпендатабот\n.\nЗа рік еспресо подорожчало на 17%, а за п’ять років ціна зросла у 2,3 раза.\nНайвищі ціни в Києві та на Львівщині (по 54 грн за чашку). На Одещині еспресо коштує 51 грн, на Київщині – 50 грн. Найдешевше на Запоріжжі, де середня ціна становить 37 грн.\nЗа скільки гривень ви б уже сказали баристі «дякую, вип’ю вдома»?\nТруха\n⚡️\nДніпро\n|",
-    "source_tier": "secondary"
-  },
-  {
     "key": "huevuy_nmsk/112689",
     "channel": "huevuy_nmsk",
     "post_id": 112689,
@@ -6299,6 +6263,34 @@
     "published_at": "2027-01-01T06:45:01+00:00",
     "url": "https://t.me/hyevuy_dnepr/104837",
     "text": "Торішній контент ще буде?\n😁\n➡\n️Надіслати інформацію",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "DniproCityOfficial/18354",
+    "channel": "DniproCityOfficial",
+    "post_id": 18354,
+    "published_at": "2027-01-01T06:58:57+00:00",
+    "url": "https://t.me/DniproCityOfficial/18354",
+    "text": "09:00. Зупинись. Згадай.",
+    "source_tier": "primary"
+  },
+  {
+    "key": "adm_dp/47901",
+    "channel": "adm_dp",
+    "post_id": 47901,
+    "published_at": "2027-01-01T07:00:09+00:00",
+    "url": "https://t.me/adm_dp/47901",
+    "text": "Загальнонаціональна хвилина мовчання. Вшануймо пам'ять тих, чию долю обірвав ворог. Тих, хто віддав життя за Україну!",
+    "source_tier": "primary"
+  },
+  {
+    "key": "truexadnepr/105762",
+    "channel": "truexadnepr",
+    "post_id": 105762,
+    "published_at": "2027-01-01T07:02:36+00:00",
+    "url": "https://t.me/truexadnepr/105762",
+    "text": "Встановлюють осіб, які запустили салют у новорічну ніч у Дніпрі.\nТруха\n⚡️\nДніпро\n|",
+    "reply_to": "truexadnepr/105761",
     "source_tier": "secondary"
   }
 ]
