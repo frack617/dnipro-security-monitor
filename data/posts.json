@@ -1,50 +1,5 @@
 [
   {
-    "key": "huevuy_nmsk/112754",
-    "channel": "huevuy_nmsk",
-    "post_id": 112754,
-    "published_at": "2026-12-30T04:25:04+00:00",
-    "url": "https://t.me/huevuy_nmsk/112754",
-    "text": "✅\nВІДБІЙ",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "DniproCityOfficial/18265",
-    "channel": "DniproCityOfficial",
-    "post_id": 18265,
-    "published_at": "2026-12-30T04:46:01+00:00",
-    "url": "https://t.me/DniproCityOfficial/18265",
-    "text": "РАНОК У ДНІПРІ\n🏙\nЗа прогнозами синоптиків очікується хмарна погода.\nТемпература повітря протягом дня від +2° до +4°.\nСхід сонця сьогодні відбувся о 07:31, а захід очікується о 15:52.\nТривалість дня – 08 год. 21 хв.",
-    "source_tier": "primary"
-  },
-  {
-    "key": "truexadnepr/105670",
-    "channel": "truexadnepr",
-    "post_id": 105670,
-    "published_at": "2026-12-30T04:50:24+00:00",
-    "url": "https://t.me/truexadnepr/105670",
-    "text": "Через знеструмлення рух трамваїв і тролейбусів повністю зупинено,\n– департамент транспорту.\nТакож не працює метро, станції відчинені як укриття. Про відновлення руху повідомлять додатково.\nТруха\n⚡️\nДніпро\n|",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "dnepr_operativ/120742",
-    "channel": "dnepr_operativ",
-    "post_id": 120742,
-    "published_at": "2026-12-30T04:53:22+00:00",
-    "url": "https://t.me/dnepr_operativ/120742",
-    "text": "🟡\nДніпровський район\n— повітряна тривога, жовтий рівень",
-    "source_tier": "secondary"
-  },
-  {
-    "key": "truexadnepr/105671",
-    "channel": "truexadnepr",
-    "post_id": 105671,
-    "published_at": "2026-12-30T04:53:32+00:00",
-    "url": "https://t.me/truexadnepr/105671",
-    "text": "❗️\n❗️\nПовітряна тривога.",
-    "source_tier": "secondary"
-  },
-  {
     "key": "DniproCityOfficial/18266",
     "channel": "DniproCityOfficial",
     "post_id": 18266,
@@ -4899,7 +4854,52 @@
     "post_id": 105786,
     "published_at": "2027-01-02T04:17:48+00:00",
     "url": "https://t.me/truexadnepr/105786",
-    "text": "Реактив на Солоне.\nТруха\n⚡️\nДніпро\n|",
+    "text": "Реактив на Солоне, Кам'янське.\nUPD 06:37:\nдорозвідка.\nUPD 06:41:\nвідбій.\nТруха\n⚡️\nДніпро\n|",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "dnepr_operativ/120879",
+    "channel": "dnepr_operativ",
+    "post_id": 120879,
+    "published_at": "2027-01-02T04:41:03+00:00",
+    "url": "https://t.me/dnepr_operativ/120879",
+    "text": "🟢\nДніпровський район\n— відбій повітряної тривоги",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/105787",
+    "channel": "truexadnepr",
+    "post_id": 105787,
+    "published_at": "2027-01-02T04:41:32+00:00",
+    "url": "https://t.me/truexadnepr/105787",
+    "text": "Відбій\n✅",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "DniproCityOfficial/18371",
+    "channel": "DniproCityOfficial",
+    "post_id": 18371,
+    "published_at": "2027-01-02T04:46:01+00:00",
+    "url": "https://t.me/DniproCityOfficial/18371",
+    "text": "РАНОК У ДНІПРІ\n🏙\nЗа прогнозами синоптиків очікується хмарна погода, дощитиме.\nТемпература повітря протягом дня від +3° до +7°.\nСхід сонця сьогодні відбувся о 07:31, а захід очікується о 15:55.\nТривалість дня – 08 год. 24 хв.",
+    "source_tier": "primary"
+  },
+  {
+    "key": "dnepr_operativ/120880",
+    "channel": "dnepr_operativ",
+    "post_id": 120880,
+    "published_at": "2027-01-02T04:52:28+00:00",
+    "url": "https://t.me/dnepr_operativ/120880",
+    "text": "🟡\nДніпровський район\n— повітряна тривога, жовтий рівень",
+    "source_tier": "secondary"
+  },
+  {
+    "key": "truexadnepr/105788",
+    "channel": "truexadnepr",
+    "post_id": 105788,
+    "published_at": "2027-01-02T04:52:41+00:00",
+    "url": "https://t.me/truexadnepr/105788",
+    "text": "❗️\n❗️\nПовітряна тривога.",
     "source_tier": "secondary"
   }
 ]
